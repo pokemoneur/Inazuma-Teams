@@ -82,7 +82,7 @@ function migrateState(){
   while(state.teams.length<3)state.teams.push({...DEFAULT_TEAM(),name:`Team ${state.teams.length+1}`});
   state.teams=state.teams.slice(0,3).map(t=>({...DEFAULT_TEAM(),...t,moves:Array.isArray(t.moves)?t.moves:Array(5).fill(null),staff:Array.isArray(t.staff)?t.staff:[null,null],squad:t.squad||{}}));
   if(!Array.isArray(state.cards))state.cards=[];
-  state.cards=state.cards.map((c,i)=>typeof c==='string'?{uid:`legacy-${i}`,ref:c,type:'player'}:c);
+  state.cards=state.cards.map((c,i)=>{const card=typeof c==='string'?{uid:`legacy-${i}`,ref:c,type:'player'}:c;if(card.type==='player'&&ROSTER_MAP[card.ref]){card.stage='early';card.rating=getRating(ROSTER_MAP[card.ref],'early');delete card.special;}return card});
   state.activeTeam=Math.max(0,Math.min(2,Number(state.activeTeam)||0));
 }
 migrateState();
