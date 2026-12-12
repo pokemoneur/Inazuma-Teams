@@ -105,7 +105,8 @@ const SEASON_STAGES={early:{label:'Season 1 · Early',bonus:0},finale:{label:'Se
 function normalizedStats(p){const raw=p?.stats||{},out={};STAT_KEYS.forEach(k=>{out[k]=Math.max(1,Math.min(99,Math.round(((raw[k]||0)-80)*.55+50)))});return out}
 function getRating(p,stage='early'){if(!p||typeof p.total!=='number')return null;const normalized=normalizedStats(p),weights=POSITION_WEIGHTS[p.pos]||POSITION_WEIGHTS.MF;const weighted=Object.entries(weights).reduce((sum,[key,w])=>sum+normalized[key]*w,0);return Math.max(1,Math.min(100,Math.round(weighted+(SEASON_STAGES[stage]?.bonus||0))))}
 function initPlayerData(){PLAYERS.forEach(p=>{p.type='player';p.cardStats=normalizedStats(p);p.rating=getRating(p);p.season=SEASON_STAGES.early.label;p.stats=p.stats||{}});STAFF.forEach(p=>p.type='staff');MOVES.forEach(p=>p.type='move')}
-initPlayerData();migrateState(); state.cards=state.cards.map(card=>{if(card.type==='player'&&ROSTER_MAP[card.ref]){card.stage='early';card.rating=getRating(ROSTER_MAP[card.ref],'early');delete card.special;}return card});
+initPlayerData();
+migrateState();state.cards=state.cards.map(card=>{if(card.type==='player'&&ROSTER_MAP[card.ref]){card.stage='early';card.rating=getRating(ROSTER_MAP[card.ref],'early');delete card.special;}return card});
 function rarityKey(p){return RARITIES.find(r=>r[1]===rarityFor(p))?.[0]||'bronze'}
 function elementIcon(element=''){return ({Fire:'🔥',Wind:'🌀',Forest:'🌿',Mountain:'⛰',Team:'⚡'})[element]||'⚡'}
 function rarityClass(p){if(p.special==='Shining Ruby')return 'special-ruby';if(p.special==='Shining Sapphire')return 'special-sapphire';if(p.special==='Shining Emerald')return 'special-emerald';return Number.isFinite(p.rating)?rarityKey(p):'legacy-unverified'}
