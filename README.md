@@ -16,11 +16,18 @@ Reference attributes are converted using `round((sourceStat - 80) × 0.55 + 50)`
 - Example [Mark Evans API player record](https://inazumaeleven-api.vercel.app/players/id/1?game=IE)
 
 Coach, manager, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
-
 ## Editable player stats
 
-[Download the editable Raimon Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
+[Download the editable Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). It covers all 46 unique Raimon, Royal Academy, and Kirkwood players. Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
 
+## Season 1 opponent teams
 ## Editable player stats
 
-[Download the editable Raimon Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
+[Download the editable Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). It covers all 46 unique Raimon, Royal Academy, and Kirkwood players. Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
+
+## Season 1 opponent teams
+
+Royal Academy and Kirkwood players are included in the Season 1 player pool with official Victory Road level-50 source stats converted by the same card-rating formula used for Raimon. Shared players such as Bobby and Jude remain a single card each. Coach/support cards include Ray Dark, Stephen Black, and Seth Nichols.
+
+- [Royal Academy roster API](https://inazumaeleven-api.vercel.app/teams/royal%20academy/IE)
+- [Kirkwood roster API](https://inazumaeleven-api.vercel.app/teams/kirkwood/IE)
