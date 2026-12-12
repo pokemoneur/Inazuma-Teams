@@ -66,6 +66,8 @@ const SAVE_KEY='inazumaUltimateSave';
 let state;
 let loadedLegacy=false;
 try { const stored=JSON.parse(localStorage.getItem(SAVE_KEY)||'{}');loadedLegacy=!!stored&&!('freePacks' in stored);state={...DEFAULT_STATE(),...stored}; } catch { state=DEFAULT_STATE(); }
+// Rating helpers are function declarations plus initialized constants below;
+// normalize only after their declarations are initialized.
 function migrateState(){
   if(state.squad&&Array.isArray(state.teams)&&state.teams[0]&&!Object.keys(state.teams[0].squad||{}).length){
     state.teams[0].squad={};
@@ -82,7 +84,7 @@ function migrateState(){
   while(state.teams.length<3)state.teams.push({...DEFAULT_TEAM(),name:`Team ${state.teams.length+1}`});
   state.teams=state.teams.slice(0,3).map(t=>({...DEFAULT_TEAM(),...t,moves:Array.isArray(t.moves)?t.moves:Array(5).fill(null),staff:Array.isArray(t.staff)?t.staff:[null,null],squad:t.squad||{}}));
   if(!Array.isArray(state.cards))state.cards=[];
-  state.cards=state.cards.map((c,i)=>{const card=typeof c==='string'?{uid:`legacy-${i}`,ref:c,type:'player'}:c;if(card.type==='player'&&ROSTER_MAP[card.ref]){card.stage='early';card.rating=getRating(ROSTER_MAP[card.ref],'early');delete card.special;}return card});
+  state.cards=state.cards.map((c,i)=>typeof c==='string'?{uid:`legacy-${i}`,ref:c,type:'player'}:c);
   state.activeTeam=Math.max(0,Math.min(2,Number(state.activeTeam)||0));
 }
 migrateState();
@@ -105,6 +107,7 @@ function normalizedStats(p){const raw=p?.stats||{},out={};STAT_KEYS.forEach(k=>{
 function getRating(p,stage='early'){if(!p||typeof p.total!=='number')return null;const normalized=normalizedStats(p),weights=POSITION_WEIGHTS[p.pos]||POSITION_WEIGHTS.MF;const weighted=Object.entries(weights).reduce((sum,[key,w])=>sum+normalized[key]*w,0);return Math.max(1,Math.min(100,Math.round(weighted+(SEASON_STAGES[stage]?.bonus||0))))}
 function initPlayerData(){PLAYERS.forEach(p=>{p.type='player';p.cardStats=normalizedStats(p);p.rating=getRating(p);p.season=SEASON_STAGES.early.label;p.stats=p.stats||{}});STAFF.forEach(p=>p.type='staff');MOVES.forEach(p=>p.type='move')}
 initPlayerData();
+state.cards=state.cards.map(card=>{if(card.type==='player'&&ROSTER_MAP[card.ref]){card.stage='early';card.rating=getRating(ROSTER_MAP[card.ref],'early');delete card.special;}return card});
 function rarityKey(p){return RARITIES.find(r=>r[1]===rarityFor(p))?.[0]||'bronze'}
 function elementIcon(element=''){return ({Fire:'🔥',Wind:'🌀',Forest:'🌿',Mountain:'⛰',Team:'⚡'})[element]||'⚡'}
 function rarityClass(p){if(p.special==='Shining Ruby')return 'special-ruby';if(p.special==='Shining Sapphire')return 'special-sapphire';if(p.special==='Shining Emerald')return 'special-emerald';return Number.isFinite(p.rating)?rarityKey(p):'legacy-unverified'}
