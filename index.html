@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07141d" />
+  <title>Inazuma Eleven — Ultimate Football</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Inazuma Eleven home"><span class="brand-mark">⚡</span><span class="brand-copy">INAZUMA <b>ELEVEN</b></span></a>
+      <div class="club-card"><div class="crest">雷</div><div><span class="eyebrow">YOUR CLUB</span><strong>Raimon United</strong><span class="club-sub">Division 10 · Rookie</span></div><span class="chevron">⌄</span></div>
+      <div class="nav-label">CLUB</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">◫</span>Club overview</button>
+        <button class="nav-item" data-view="squad"><span class="nav-icon">♙</span>Squad builder</button>
+        <button class="nav-item" data-view="collection"><span class="nav-icon">▤</span>My collection <span class="nav-badge" id="collection-count">0</span></button>
+        <button class="nav-item" data-view="shop"><span class="nav-icon">▣</span>Pack shop <span class="free-tag">FREE</span></button>
+      </nav>
+      <div class="nav-label nav-label-lower">COMPETE</div>
+      <nav class="main-nav"><button class="nav-item" data-view="match"><span class="nav-icon">⚔</span>Quick match</button><button class="nav-item" data-view="leaderboard"><span class="nav-icon">♜</span>Leaderboard</button></nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-challenge"><div class="challenge-icon">🏆</div><div><b>New season starts</b><span>Build your dream team</span></div><span class="challenge-arrow">→</span></div>
+      <div class="profile"><div class="avatar">R</div><div class="profile-copy"><b>Rookie Manager</b><span>Level 1 · 0 XP</span></div><button class="settings" title="Settings">⚙</button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumb"><span>MY CLUB</span><span class="crumb-slash">/</span><b id="current-section">OVERVIEW</b></div><div class="top-actions"><div class="wallet"><span class="coin">✦</span><b id="coin-count">2,000</b><span class="wallet-label">COINS</span><button class="plus-btn" title="Get coins">+</button></div><button class="notification" title="Notifications">♧<i></i></button><div class="top-avatar">R</div></div></header>
+      <div id="view-root" class="view-root"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>
