@@ -8,6 +8,8 @@ Open `index.html` in a browser. Profiles, cards, packs, and progress are stored 
 
 The Raimon Season 1 roster uses official Victory Road level-50 values and portraits from the Inazugle character catalog, served through the Inazuma Eleven VR API. Card OVR is an estimate calculated from six displayed stats using position weights, then scaled to the rarity tiers. It is not an official stat. Intelligence is omitted from the game card UI.
 
+For a reproducible estimate: GK weights Agility 30%, Physical 25%, Pressure 20%, Technique 10%, Control 10%, Power 5%; FW weights Power 30%, Control 20%, Technique 20%, Agility 15%, Physical 10%, Pressure 5%; MF weights Control 20%, Technique 20%, Agility 20%, Power 15%, Pressure 10%, Physical 15%; DF weights Pressure 25%, Physical 25%, Agility 15%, Technique 15%, Power 10%, Control 10%. The weighted mean is multiplied by 0.8 and rounded. These are prototype game-design weights, not official Victory Road formulas.
+
 - Official [Level-5 Inazugle Player Codex](https://zukan.inazuma.jp/en/)
 - [Raimon (Inazuma Eleven) API roster](https://inazumaeleven-api.vercel.app/teams/raimon/IE)
 - [Inazuma Eleven VR API documentation and source](https://github.com/Zpidero/InazumaEleven_API)

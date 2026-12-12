@@ -57,6 +57,7 @@
 .player-card:not(.compact) .card-stat-cell b{font-size:13px}
 .player-card:not(.compact) .card-bottom{grid-row:5;gap:4px;min-height:21px;padding-top:5px;font-size:8px}
 .player-card:not(.compact) .card-bottom small{font-size:7px}
+.player-card:not(.compact) .card-stat-pending{position:relative;inset:auto;grid-row:4;align-self:center;text-align:left;font-size:8px}
 .card-foil{z-index:0}
 .player-card:not(.compact) .card-head,.player-card:not(.compact) .player-art-wrap,.player-card:not(.compact) .card-copy,.player-card:not(.compact) .card-stats-grid,.player-card:not(.compact) .card-bottom{z-index:2}
 .player-card.compact{display:block;min-height:0;max-height:none;overflow:hidden}
