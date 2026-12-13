@@ -34,3 +34,7 @@ Manager and coach ranks, tactic power where Victory Road does not publish a valu
 ## Languages
 
 The interface offers English, French, Spanish, German, Italian, and Japanese. Character names and franchise technique names remain in their original form.
+
+## Single-player match simulation
+
+Quick Match plays a real-time simulation with one minute per half. A live battle box shows the score, clock, field animation, and play-by-play. The result is recorded once at full time and awards 50 credits for a win, 25 for a draw, or 0 for a loss. The in-progress match is saved locally, so its clock keeps advancing if the player leaves the match view or reloads.
