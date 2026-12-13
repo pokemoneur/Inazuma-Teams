@@ -25,7 +25,11 @@ Player reference attributes and portraits come from the official [Level-5 Inazug
 
 [Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 171 player cards across the eleven teams. Edit the yellow player-stat and finale-rating cells on `Editable Card Stats`; the `Source Data` sheet contains the original attributes, player record IDs, links, and portrait URLs. Finale-rating cells are blank for players who have no separate finale card.
 
-Manager, coach, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
+[Download the Season 1 hissatsu and tactics power workbook](INAZUMA_TEAMS_HISSATSU_TACTICS_VR_POWER.xlsx). It includes Victory Road base power and editable simulation power for techniques learned by Season 1 player cards, plus the Season 1 anime tactic Ghost Lock. Technique power fields without a published numeric Victory Road value are left blank. Ghost Lock’s Victory Road power is unpublished in the API, so its simulation power is blank; the API’s separate power and cost reference values are included for context.
+
+Manager and coach ranks, tactic power where Victory Road does not publish a value, and simulation balancing are left for the owner to set.
+
+[Download the Season 1 hissatsu and tactics power workbook](INAZUMA_TEAMS_HISSATSU_TACTICS_VR_POWER.xlsx). It lists the Victory Road base power and editable simulation power for 248 hissatsu techniques associated by the API with the current Season 1 player pool. The tactics sheet starts with Ghost Lock; its Victory Road power is not published, so the simulation power is blank and the API's separate reference values are shown for context.
 
 ## Languages
 
