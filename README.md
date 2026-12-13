@@ -4,7 +4,7 @@ A static browser game inspired by Ultimate Team. The app runs in the browser; th
 
 ## Teams and player ratings
 
-The Season 1 player pool includes Raimon, Royal Academy, Kirkwood, Occult Junior High, and Zeus Junior High. Occult has 16 player cards, including substitutes. Zeus has its 11 Season 1 players. Ray Dark is a shared coach card for Royal Academy and Zeus; Hekyll Jyde coaches Occult. Bobby Shearer and Jude Sharp are each represented by one player card despite their team affiliations.
+The Season 1 player pool includes Raimon, Royal Academy, Kirkwood, Occult Junior High, Zeus Junior High, Wild Jr. High, and Farm Jr. High. Wild has 18 player records and Farm has 17, including game roster substitutes. Wild coach Harry Savage and Farm coach Turtle Newfield are also included. Occult has 16 player cards, including substitutes; Zeus has 11. Ray Dark is shared by Royal Academy and Zeus, while Hekyll Jyde coaches Occult. Bobby Shearer and Jude Sharp are each represented by one player card despite their team affiliations.
 
 Player reference attributes and portraits come from the official [Level-5 Inazugle Player Codex](https://zukan.inazuma.jp/en/), accessible through the community [Inazuma Eleven VR API](https://github.com/Zpidero/InazumaEleven_API). The web app links to each included team's roster API. Source values are Victory Road level-50 game attributes, not anime match ratings. Card OVRs are show-informed game ratings on a 40–100 scale. Raimon players, Jude, and Bobby have separate Early and Finale cards. Every other player has one Season 1 card. The displayed attributes start from normalized database values and are calibrated to these show-informed OVRs. These are design estimates, not official publisher ratings. Intelligence remains in the source data but is not displayed on cards.
 
@@ -13,11 +13,13 @@ Player reference attributes and portraits come from the official [Level-5 Inazug
 - [Kirkwood roster](https://inazumaeleven-api.vercel.app/teams/kirkwood/IE)
 - [Occult Junior High roster](https://inazumaeleven-api.vercel.app/teams/occult/IE)
 - [Zeus Junior High roster](https://inazumaeleven-api.vercel.app/teams/zeus/IE)
+- [Wild Jr. High roster](https://inazumaeleven-api.vercel.app/teams/wild/IE)
+- [Farm Jr. High roster](https://inazumaeleven-api.vercel.app/teams/farm/IE)
 - Example [Mark Evans player record](https://inazumaeleven-api.vercel.app/players/id/1?game=IE)
 
 ## Editable player stats
 
-[Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 73 player cards across the five teams. Edit the yellow player-stat and finale-rating cells on `Editable Card Stats`; the `Source Data` sheet contains the original attributes, player record IDs, links, and portrait URLs. Finale-rating cells are blank for players who have no separate finale card.
+[Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 108 player cards across the seven teams. Edit the yellow player-stat and finale-rating cells on `Editable Card Stats`; the `Source Data` sheet contains the original attributes, player record IDs, links, and portrait URLs. Finale-rating cells are blank for players who have no separate finale card.
 
 Manager, coach, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
 
