@@ -4,7 +4,7 @@ A static browser game inspired by Ultimate Team. The app runs in the browser; th
 
 ## Teams and player ratings
 
-The Season 1 player pool includes Raimon, Royal Academy, Kirkwood, Occult Junior High, Zeus Junior High, Wild Jr. High, Farm Jr. High, Shuriken Jr. High, and Brainwashing Jr. High. Wild has 18 player records and Farm has 17, including game roster substitutes. Shuriken and Brainwashing each have 17 unique player cards; the Brainwashing roster deduplicates Neil Turner’s duplicate API entry. Coaches Harry Savage, Turtle Newfield, Sammy Igajima, and Newton Thomas are also included. Occult has 16 player cards, including substitutes; Zeus has 11. Ray Dark is shared by Royal Academy and Zeus, while Hekyll Jyde coaches Occult. Bobby Shearer and Jude Sharp are each represented by one player card despite their team affiliations.
+The Season 1 player pool includes Raimon, Royal Academy, Kirkwood, Occult Junior High, Zeus Junior High, Wild Jr. High, Farm Jr. High, Shuriken Jr. High, Brainwashing Jr. High, Otaku Jr. High, and the Legendary Inazuma Eleven. Wild has 17 player cards and Farm has 16 after their coaches are moved to support cards. Shuriken and Brainwashing each have 16 player cards, with Neil Turner’s duplicate API entry removed. Otaku has 17 player cards, and the original legendary team has 16 player cards represented by the Raimon Veterans API roster. Their coaches Harry Savage, Turtle Newfield, Sammy Igajima, Newton Thomas, Manny Artic, and David Evans are separate support cards. Occult has 16 player cards, including substitutes; Zeus has 11. Ray Dark is shared by Royal Academy and Zeus, while Hekyll Jyde coaches Occult. Bobby Shearer and Jude Sharp are each represented by one player card despite their team affiliations.
 
 Player reference attributes and portraits come from the official [Level-5 Inazugle Player Codex](https://zukan.inazuma.jp/en/), accessible through the community [Inazuma Eleven VR API](https://github.com/Zpidero/InazumaEleven_API). The web app links to each included team's roster API. Source values are Victory Road level-50 game attributes, not anime match ratings. Card OVRs are show-informed game ratings on a 40–100 scale. Raimon players, Jude, and Bobby have separate Early and Finale cards. Every other player has one Season 1 card. The displayed attributes start from normalized database values and are calibrated to these show-informed OVRs. These are design estimates, not official publisher ratings. Intelligence remains in the source data but is not displayed on cards.
 
@@ -17,11 +17,13 @@ Player reference attributes and portraits come from the official [Level-5 Inazug
 - [Farm Jr. High roster](https://inazumaeleven-api.vercel.app/teams/farm/IE)
 - [Shuriken Jr. High roster](https://inazumaeleven-api.vercel.app/teams/shuriken/IE)
 - [Brainwashing Jr. High roster](https://inazumaeleven-api.vercel.app/teams/brainwashing/IE)
+- [Otaku Jr. High roster](https://inazumaeleven-api.vercel.app/teams/otaku/IE)
+- [Legendary Inazuma Eleven roster (Raimon Veterans API)](https://inazumaeleven-api.vercel.app/teams/raimon%20veterans/IE)
 - Example [Mark Evans player record](https://inazumaeleven-api.vercel.app/players/id/1?game=IE)
 
 ## Editable player stats
 
-[Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 142 player cards across the nine teams. Edit the yellow player-stat and finale-rating cells on `Editable Card Stats`; the `Source Data` sheet contains the original attributes, player record IDs, links, and portrait URLs. Finale-rating cells are blank for players who have no separate finale card.
+[Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 171 player cards across the eleven teams. Edit the yellow player-stat and finale-rating cells on `Editable Card Stats`; the `Source Data` sheet contains the original attributes, player record IDs, links, and portrait URLs. Finale-rating cells are blank for players who have no separate finale card.
 
 Manager, coach, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
 
