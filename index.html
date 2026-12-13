@@ -15,27 +15,27 @@
   <div class="app-shell">
     <aside class="sidebar">
       <a class="brand" href="#home" aria-label="Inazuma Eleven home"><span class="brand-mark">⚡</span><span class="brand-copy">INAZUMA <b>TEAMS</b></span></a>
-      <div class="club-card"><div class="crest">雷</div><div><span class="eyebrow">YOUR CLUB</span><strong>Raimon United</strong><span class="club-sub">Division 10 · Rookie</span></div><span class="chevron">⌄</span></div>
-      <div class="nav-label">CLUB</div>
+      <div class="club-card"><div class="crest">雷</div><div><span class="eyebrow" data-i18n="YOUR CLUB">YOUR CLUB</span><strong>Raimon United</strong><span class="club-sub" data-i18n="Division 10 · Rookie">Division 10 · Rookie</span></div><span class="chevron">⌄</span></div>
+      <div class="nav-label" data-i18n="CLUB">CLUB</div>
       <nav class="main-nav" aria-label="Main navigation">
-        <button class="nav-item active" data-view="home"><span class="nav-icon">◫</span>Club overview</button>
-        <button class="nav-item" data-view="squad"><span class="nav-icon">♙</span>Squad builder</button>
-        <button class="nav-item" data-view="collection"><span class="nav-icon">▤</span>My collection <span class="nav-badge" id="collection-count">0</span></button>
-        <button class="nav-item" data-view="shop"><span class="nav-icon">▣</span>Pack shop </button>
+        <button class="nav-item active" data-view="home"><span class="nav-icon">◫</span><span data-i18n="Club overview">Club overview</span></button>
+        <button class="nav-item" data-view="squad"><span class="nav-icon">♙</span><span data-i18n="Squad builder">Squad builder</span></button>
+        <button class="nav-item" data-view="collection"><span class="nav-icon">▤</span><span data-i18n="My collection">My collection</span> <span class="nav-badge" id="collection-count">0</span></button>
+        <button class="nav-item" data-view="shop"><span class="nav-icon">▣</span><span data-i18n="Pack shop">Pack shop</span></button>
       </nav>
-      <div class="nav-label nav-label-lower">COMPETE</div>
-      <nav class="main-nav"><button class="nav-item" data-view="match"><span class="nav-icon">⚔</span>Quick match</button><button class="nav-item" data-view="leaderboard"><span class="nav-icon">♜</span>Leaderboard</button></nav>
+      <div class="nav-label nav-label-lower" data-i18n="COMPETE">COMPETE</div>
+      <nav class="main-nav"><button class="nav-item" data-view="match"><span class="nav-icon">⚔</span><span data-i18n="Quick match">Quick match</span></button><button class="nav-item" data-view="leaderboard"><span class="nav-icon">♜</span><span data-i18n="Leaderboard">Leaderboard</span></button></nav>
       <div class="sidebar-spacer"></div>
       <div class="sidebar-challenge"><div class="challenge-icon">🏆</div><div><b>New season starts</b><span>Build your dream team</span></div><span class="challenge-arrow">→</span></div>
-      <div class="profile"><div class="avatar">R</div><div class="profile-copy"><b>Rookie Manager</b><span>Level 1 · 0 XP</span></div><button class="settings" title="Settings">⚙</button></div>
+      <div class="profile"><div class="avatar">R</div><div class="profile-copy"><b data-i18n="Rookie Manager">Rookie Manager</b><span data-i18n="Level 1 · 0 XP">Level 1 · 0 XP</span></div><button class="settings" title="Settings" data-i18n-title="Settings">⚙</button></div>
     </aside>
     <main class="main-area">
-      <header class="topbar"><div class="breadcrumb"><span>MY CLUB</span><span class="crumb-slash">/</span><b id="current-section">OVERVIEW</b></div><div class="top-actions"><div class="wallet"><span class="coin">✦</span><b id="coin-count">2,000</b><span class="wallet-label">COINS</span><button class="plus-btn" title="Get coins">+</button></div><button class="notification" title="Notifications">♧<i></i></button><div class="top-avatar">R</div></div></header>
+      <header class="topbar"><div class="breadcrumb"><span data-i18n="MY CLUB">MY CLUB</span><span class="crumb-slash">/</span><b id="current-section">OVERVIEW</b></div><div class="top-actions"><select id="language-select" class="language-select" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="es">ES</option><option value="de">DE</option><option value="it">IT</option><option value="ja">日本語</option></select><div class="wallet"><span class="coin">✦</span><b id="coin-count">2,000</b><span class="wallet-label" data-i18n="COINS">COINS</span><button class="plus-btn" title="Get coins" data-i18n-title="Get coins">+</button></div><button class="notification" title="Notifications" data-i18n-title="Notifications">♧<i></i></button><div class="top-avatar">R</div></div></header>
       <div id="view-root" class="view-root"></div>
     </main>
   </div>
   <div id="toast" class="toast" role="status"></div>
   <div id="modal-root"></div>
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

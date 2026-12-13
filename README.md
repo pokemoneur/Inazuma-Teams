@@ -1,33 +1,26 @@
 # Inazuma Teams
 
-Static browser game prototype for GitHub Pages.
+A static browser game inspired by Ultimate Team. The app runs in the browser; this prototype stores cards, packs, teams, and language preference in local storage. It does not have online accounts or shared multiplayer yet.
 
-Open `index.html` in a browser. Profiles, cards, packs, and progress are stored in that browser's local storage; this prototype does not yet have online accounts or shared multiplayer.
+## Teams and player ratings
 
-## Player data
+The Season 1 player pool includes Raimon, Royal Academy, Kirkwood, Occult Junior High, and Zeus Junior High. Occult has 16 player cards, including substitutes. Zeus has its 11 Season 1 players. Ray Dark is a shared coach card for Royal Academy and Zeus; Hekyll Jyde coaches Occult. Bobby Shearer and Jude Sharp are each represented by one player card despite their team affiliations.
 
-The Raimon Season 1 roster uses official Victory Road level-50 values as reference data and portraits from the Inazugle character catalog, served through the Inazuma Eleven VR API. Visible card attributes are normalized to 1–99, and OVR is position-weighted on a 0–100 scale. Early Season 1 cards are intentionally modest to leave clear progression room. These are prototype game ratings, not official anime or game stats. Intelligence is omitted from the card UI.
+Player reference attributes and portraits come from the official [Level-5 Inazugle Player Codex](https://zukan.inazuma.jp/en/), accessible through the community [Inazuma Eleven VR API](https://github.com/Zpidero/InazumaEleven_API). The web app links to each included team's roster API. Source values are Victory Road level-50 attributes, not anime match ratings. The app converts each attribute with `round((sourceStat - 80) × 0.55 + 50)`, clamped to 1–99, then calculates a position-weighted overall on a 0–100 scale. Early Season 1 is deliberately modest to leave room for later seasons. Finale and later-season values are progression projections, not official ratings. Intelligence remains in the source data but is not displayed on cards.
 
-Reference attributes are converted using `round((sourceStat - 80) × 0.55 + 50)`, clamped to 1–99. For reproducible OVR: GK weights Agility 30%, Physical 25%, Pressure 20%, Technique 10%, Control 10%, Power 5%; FW weights Power 30%, Control 20%, Technique 20%, Agility 15%, Physical 10%, Pressure 5%; MF weights Control 20%, Technique 20%, Agility 20%, Power 15%, Pressure 10%, Physical 15%; DF weights Pressure 25%, Physical 25%, Agility 15%, Technique 15%, Power 10%, Control 10%. The early-stage OVR is the rounded weighted mean. The current progression model adds +10 for Season 1 Finale, +20 for the Season 2 projection, and +30 for the Season 3 projection, capped at 100. Pack pulls use Early S1 for Bronze, Finale for Silver, and the S2 projection range for Gold. These stage boosts are a transparent balancing proposal, not official ratings.
+- [Raimon roster](https://inazumaeleven-api.vercel.app/teams/raimon/IE)
+- [Royal Academy roster](https://inazumaeleven-api.vercel.app/teams/royal%20academy/IE)
+- [Kirkwood roster](https://inazumaeleven-api.vercel.app/teams/kirkwood/IE)
+- [Occult Junior High roster](https://inazumaeleven-api.vercel.app/teams/occult/IE)
+- [Zeus Junior High roster](https://inazumaeleven-api.vercel.app/teams/zeus/IE)
+- Example [Mark Evans player record](https://inazumaeleven-api.vercel.app/players/id/1?game=IE)
 
-- Official [Level-5 Inazugle Player Codex](https://zukan.inazuma.jp/en/)
-- [Raimon (Inazuma Eleven) API roster](https://inazumaeleven-api.vercel.app/teams/raimon/IE)
-- [Inazuma Eleven VR API documentation and source](https://github.com/Zpidero/InazumaEleven_API)
-- Example [Mark Evans API player record](https://inazumaeleven-api.vercel.app/players/id/1?game=IE)
-
-Coach, manager, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
 ## Editable player stats
 
-[Download the editable Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). It covers all 46 unique Raimon, Royal Academy, and Kirkwood players. Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
+[Download the Season 1 player stats workbook](INAZUMA_TEAMS_S1_PLAYER_STATS.xlsx). It covers all 73 player cards across the five teams. Edit the yellow 0–100 player-stat cells on `Editable Card Stats`; the `Source Data` sheet contains the source attributes, player record IDs, links, and portrait URLs.
 
-## Season 1 opponent teams
-## Editable player stats
+Manager, coach, and hissatsu/tactic ranks and effects are intentionally left for the owner to set.
 
-[Download the editable Season 1 player stats workbook](RAIMON_PLAYER_STATS.xlsx). It covers all 46 unique Raimon, Royal Academy, and Kirkwood players. Adjust the yellow stat cells on the `Editable Card Stats` sheet and send the workbook back to update the game. The `Source Data` sheet keeps the API reference values and player record links.
+## Languages
 
-## Season 1 opponent teams
-
-Royal Academy and Kirkwood players are included in the Season 1 player pool with official Victory Road level-50 source stats converted by the same card-rating formula used for Raimon. Shared players such as Bobby and Jude remain a single card each. Coach/support cards include Ray Dark, Stephen Black, and Seth Nichols.
-
-- [Royal Academy roster API](https://inazumaeleven-api.vercel.app/teams/royal%20academy/IE)
-- [Kirkwood roster API](https://inazumaeleven-api.vercel.app/teams/kirkwood/IE)
+The interface offers English, French, Spanish, German, Italian, and Japanese. Character names and franchise technique names remain in their original form.
