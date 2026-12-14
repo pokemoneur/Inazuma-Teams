@@ -3,3 +3,37 @@
 @media(max-width:600px){.mode-choice{min-width:0;flex:1;gap:6px;padding:10px 8px;font-size:9px}.tournament-fields,.tournament-team-grid,.auth-grid{grid-template-columns:1fr}.tournament-team-head{align-items:flex-start;flex-direction:column}.tournament-create-row{align-items:flex-start;flex-direction:column}.tournament-create-row .primary-btn{width:100%}.tournament-fixtures{grid-template-columns:1fr}.locked-events article{grid-template-columns:1fr}.difficulty-note{align-items:flex-start;flex-direction:column;gap:5px}.auth-form .primary-btn{width:100%}}
 .primary-btn:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.45)}
 @media(max-height:700px){.sidebar{overflow-y:auto}.sidebar-spacer{min-height:12px;flex:none}}
+
+/* Full-screen sign-in/sign-up gate shown before any club content. */
+body.auth-gate{min-height:100vh;overflow:auto;background:#07141d}
+body.auth-gate .app-shell{display:block;min-height:100vh}
+body.auth-gate .sidebar,body.auth-gate .topbar{display:none!important}
+body.auth-gate .main-area{width:100%;min-height:100vh;margin:0;padding:0}
+body.auth-gate .view-root{min-height:100vh;padding:0}
+.auth-screen{position:relative;display:grid;min-height:100vh;place-items:center;overflow:hidden;padding:38px 20px 70px;background:radial-gradient(ellipse at 50% 30%,#18343b 0,#0a1c24 44%,#07141d 78%)}
+.auth-screen:before,.auth-screen:after{position:absolute;inset:0;pointer-events:none;content:""}
+.auth-screen:before{background:linear-gradient(115deg,transparent 49.8%,#d7f17308 50%,transparent 50.2%),linear-gradient(25deg,transparent 49.8%,#d7f17308 50%,transparent 50.2%);opacity:.7}
+.auth-brand{position:absolute;top:clamp(28px,7vh,65px);display:grid;justify-items:center;gap:4px;color:#eaf1dc}
+.auth-brand>span{display:grid;place-items:center;width:47px;height:53px;clip-path:polygon(50% 0,95% 16%,88% 72%,50% 100%,12% 72%,5% 16%);background:linear-gradient(145deg,#d9f572,#688c3e);color:#14261b;font-size:25px}
+.auth-brand>b{font:900 19px var(--display);letter-spacing:.1em}
+.auth-brand>b i{color:var(--lime);font-style:normal}
+.auth-brand>small{color:#819795;font-size:8px;font-weight:800;letter-spacing:.2em}
+.auth-card{position:relative;width:min(100%,440px);padding:30px;border:1px solid #d5e5dd22;border-radius:10px;background:linear-gradient(150deg,#10242eF2,#091922F5);box-shadow:0 28px 90px #0008,0 0 50px #c8f34a08}
+.auth-card>.eyebrow-small{color:var(--lime);letter-spacing:.16em}
+.auth-card h1{margin:8px 0 5px;color:#f0f5e9;font:800 31px var(--display);letter-spacing:-.02em}
+.auth-intro{margin:0 0 21px;color:#9badad;font-size:11px;line-height:1.6}
+.auth-mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:19px;padding:4px;border:1px solid #d5e5dd14;border-radius:6px;background:#07151d}
+.auth-mode-switch button{min-height:36px;border:0;border-radius:4px;background:transparent;color:#8da2a1;font:800 9px var(--font);letter-spacing:.08em;cursor:pointer}
+.auth-mode-switch button.active{background:#c8f34a;color:#142319;box-shadow:0 3px 14px #c8f34a28}
+.auth-form-gated{display:grid;gap:14px}
+.auth-form-gated .field-label{gap:7px;color:#b5c5c1;font-size:10px}
+.auth-form-gated input{min-height:44px;padding:0 12px;border:1px solid #d5e5dd24;border-radius:5px;background:#07151d;color:#eef5eb;font:500 12px var(--font)}
+.auth-form-gated input::placeholder{color:#667c7d}
+.auth-form-gated input:focus{outline:1px solid #c8f34a77;border-color:#c8f34a77}
+.auth-submit{width:100%;min-height:44px;margin-top:3px;font-size:10px;letter-spacing:.08em}
+.auth-submit:disabled{opacity:.42;cursor:not-allowed}
+.auth-note{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:17px;color:#7e9492;font-size:9px;text-align:center}
+.auth-status-dot{width:6px;height:6px;border-radius:50%;background:#c8f34a;box-shadow:0 0 9px #c8f34a88}
+.auth-footer{position:absolute;bottom:22px;color:#536969;font-size:8px;font-weight:800;letter-spacing:.16em}
+.auth-footer span{padding:0 7px;color:var(--lime)}
+@media(max-width:520px){.auth-screen{padding:125px 15px 64px}.auth-brand{top:26px}.auth-card{padding:23px 19px}.auth-card h1{font-size:27px}}
