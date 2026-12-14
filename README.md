@@ -43,3 +43,5 @@ Technique cards show Victory Road power and an app-specific tier based on that p
 
 
 The single-player opponent list also includes Raimon (Season 1 Finale), using the 16-player Season 1 game roster and a designated starting XI. Paul Peabody (Tamano Gorou) is included in the collectible player pool with official Victory Road Codex Level 50 attributes and portrait; his OVR of 55 is an app rating estimate, not an official stat. Shadow Cimmerian is excluded from this Season 1 anime roster because his anime debut is in Season 2.
+
+SP Fixers and Gemini Storm are now available as Season 2 opponents and collectible players. SP Fixers has its 16-player roster, with the anime starting XI selected for matches; Gemini Storm has its 11-player anime roster. OVR values are show-informed app estimates, while positions, elements, level-50 attributes, and portraits use the [official Player Codex](https://zukan.inazuma.jp/en/). Gemini Storm is rated as the stronger matchup, with Janus highest in the team. Season 2 hissatsu names are available to opponent simulations, with power left unrated until verified.
