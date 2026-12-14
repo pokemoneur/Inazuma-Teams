@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=2" />
   <link rel="stylesheet" href="enhancements.css?v=7" />
+  <link rel="stylesheet" href="features.css?v=1" />
 </head>
 <body>
   <div class="app-shell">
@@ -22,9 +23,10 @@
         <button class="nav-item" data-view="squad"><span class="nav-icon">♙</span><span data-i18n="Squad builder">Squad builder</span></button>
         <button class="nav-item" data-view="collection"><span class="nav-icon">▤</span><span data-i18n="My collection">My collection</span> <span class="nav-badge" id="collection-count">0</span></button>
         <button class="nav-item" data-view="shop"><span class="nav-icon">▣</span><span data-i18n="Pack shop">Pack shop</span></button>
+        <button class="nav-item" data-view="account"><span class="nav-icon">♙</span><span>Sign in / Sign up</span></button>
       </nav>
       <div class="nav-label nav-label-lower" data-i18n="COMPETE">COMPETE</div>
-      <nav class="main-nav"><button class="nav-item" data-view="match"><span class="nav-icon">⚔</span><span data-i18n="Quick match">Quick match</span></button><button class="nav-item" data-view="leaderboard"><span class="nav-icon">♜</span><span data-i18n="Leaderboard">Leaderboard</span></button></nav>
+      <nav class="main-nav"><button class="nav-item" data-view="match"><span class="nav-icon">⚔</span><span data-i18n="Quick match">Quick match</span></button><button class="nav-item" data-view="tournaments"><span class="nav-icon">🏆</span><span>Tournaments</span></button><button class="nav-item" data-view="leagues"><span class="nav-icon">♜</span><span>Leagues</span></button><button class="nav-item" data-view="teams"><span class="nav-icon">⚑</span><span>Teams</span><span class="nav-badge">LOCKED</span></button><button class="nav-item" data-view="leaderboard"><span class="nav-icon">♜</span><span data-i18n="Leaderboard">Leaderboard</span></button></nav>
       <div class="sidebar-spacer"></div>
       <div class="sidebar-challenge"><div class="challenge-icon">🏆</div><div><b>New season starts</b><span>Build your dream team</span></div><span class="challenge-arrow">→</span></div>
       <div class="profile"><div class="avatar">R</div><div class="profile-copy"><b data-i18n="Rookie Manager">Rookie Manager</b><span data-i18n="Level 1 · 0 XP">Level 1 · 0 XP</span></div><button class="settings" title="Settings" data-i18n-title="Settings">⚙</button></div>
@@ -36,6 +38,8 @@
   </div>
   <div id="toast" class="toast" role="status"></div>
   <div id="modal-root"></div>
+  <script src="auth-config.js?v=1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js?v=18"></script>
 </body>
 </html>
