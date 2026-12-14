@@ -214,20 +214,48 @@
 .player-card:not(.compact).limited-edition .card-bottom small{color:#fff3bd;background:#68491d;padding:3px 4px;border-radius:3px;text-shadow:0 1px 3px #241400}
 @media(max-width:760px){.player-card:not(.compact){height:auto;min-height:0;max-height:none}.player-card:not(.compact) .card-stats-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 2px}.player-card:not(.compact) .card-stat-cell{display:flex;gap:3px}.player-card:not(.compact) .card-stat-cell span{font-size:6px}}
 
-/* Keep the existing card face, but reserve distinct space for portrait, name and stats. */
-.collection-card-grid .player-card:not(.compact){min-height:340px}
-.collection-card-grid .player-card:not(.compact) .player-art-wrap{inset:13% 3% auto;height:46%;overflow:hidden;mask-image:none;-webkit-mask-image:none}
+/* Preserve the original card face and place each information block in its own row. */
+.collection-card-grid .player-card:not(.compact){display:grid;grid-template-rows:38px minmax(100px,1fr) 38px 54px 24px;gap:3px;box-sizing:border-box;height:auto;min-height:320px;max-height:none;padding:26px 9px 11px;overflow:hidden}
+.collection-card-grid .player-card:not(.compact) .card-foil{position:absolute;inset:0;z-index:1;pointer-events:none}
+.collection-card-grid .player-card:not(.compact) .card-head,.collection-card-grid .player-card:not(.compact) .player-art-wrap,.collection-card-grid .player-card:not(.compact) .card-copy,.collection-card-grid .player-card:not(.compact) .card-stats-grid,.collection-card-grid .player-card:not(.compact) .card-bottom,.collection-card-grid .player-card:not(.compact) .card-stat-pending{position:relative;inset:auto;top:auto;right:auto;bottom:auto;left:auto;width:auto;height:auto;min-width:0;max-width:100%;margin:0;z-index:2}
+.collection-card-grid .player-card:not(.compact) .card-head{grid-row:1;display:flex;align-items:flex-start;gap:5px;padding:0 2px;pointer-events:none}
+.collection-card-grid .player-card:not(.compact) .card-rating{position:relative;inset:auto;min-width:36px;line-height:.9}
+.collection-card-grid .player-card:not(.compact) .card-rating b{font-size:27px;line-height:.9}
+.collection-card-grid .player-card:not(.compact) .card-rating span{font-size:7px}
+.collection-card-grid .player-card:not(.compact) .card-pos-box{position:relative;inset:auto;display:grid;gap:1px;margin:2px 0 0;text-align:center}
+.collection-card-grid .player-card:not(.compact) .card-pos-box b{font-size:12px}
+.collection-card-grid .player-card:not(.compact) .card-crest{position:relative;inset:auto;width:22px;height:24px;margin-left:auto;flex:none}
+.collection-card-grid .player-card:not(.compact) .player-art-wrap{grid-row:2;display:grid;place-items:center;min-height:0;overflow:hidden;mask-image:none;-webkit-mask-image:none}
 .collection-card-grid .player-card:not(.compact) .player-art{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center bottom}
-.collection-card-grid .player-card:not(.compact) .card-copy{inset:auto 9px 31%}
-.collection-card-grid .player-card:not(.compact) .card-copy b{line-height:1.05}
-.collection-card-grid .player-card:not(.compact) .card-stats-grid{inset:auto 9px 10%;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(17px,auto));align-content:center;gap:6px 3px;padding-top:7px}
+.collection-card-grid .player-card:not(.compact) .card-copy{grid-row:3;display:grid;align-content:center;justify-items:center;gap:3px;overflow:hidden;text-align:center}
+.collection-card-grid .player-card:not(.compact) .card-copy b{width:100%;overflow:hidden;font-size:clamp(12px,1.15vw,16px);line-height:1.05;text-overflow:ellipsis;white-space:nowrap}
+.collection-card-grid .player-card:not(.compact) .card-copy span{width:100%;overflow:hidden;font-size:6px;line-height:1.1;letter-spacing:.35px;text-overflow:ellipsis;white-space:nowrap}
+.collection-card-grid .player-card:not(.compact) .card-stats-grid{grid-row:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(17px,auto));align-content:center;gap:4px 2px;padding:5px 0 0;border-top:1px solid #263a3755}
 .collection-card-grid .player-card:not(.compact) .card-stat-cell{display:grid;justify-items:center;align-content:center;gap:2px;min-width:0;line-height:1}
-.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:7px;letter-spacing:.3px}
-.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:13px}
-.collection-card-grid .player-card:not(.compact) .card-bottom{inset:auto 10px 5px}
-.full-card-layout .player-card:not(.compact){min-height:0;height:330px}
-.full-card-layout .player-card:not(.compact) .player-art-wrap{inset:13% 3% auto;height:47%;overflow:visible;mask-image:none;-webkit-mask-image:none}
-.full-card-layout .player-card:not(.compact) .player-art{object-fit:contain;object-position:center bottom}
-.full-card-layout .player-card:not(.compact) .card-stats-grid{inset:auto 9px 10%;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(17px,auto));gap:5px 2px}
-@media(max-width:760px){.collection-card-grid .player-card:not(.compact){min-height:300px;max-height:390px}.collection-card-grid .player-card:not(.compact) .card-stats-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(16px,auto));gap:5px 2px}.collection-card-grid .player-card:not(.compact) .card-stat-cell{display:grid;gap:2px}.full-card-layout .player-card:not(.compact){height:300px}}
-@media(max-width:430px){.collection-card-grid .player-card:not(.compact){min-height:285px}.collection-card-grid .player-card:not(.compact) .player-art-wrap{inset:14% 3% auto;height:44%}.collection-card-grid .player-card:not(.compact) .card-copy{inset:auto 7px 32%}.collection-card-grid .player-card:not(.compact) .card-stats-grid{inset:auto 7px 10%;grid-template-rows:repeat(2,minmax(15px,auto));gap:4px 1px}.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:6px}.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:11px}}
+.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:7px;letter-spacing:.25px}
+.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:13px;font-variant-numeric:tabular-nums}
+.collection-card-grid .player-card:not(.compact) .card-bottom{grid-row:5;display:flex;align-items:center;justify-content:space-between;gap:3px;min-height:0;padding:4px 1px 0;border-top:1px solid #263a3738;font-size:7px}
+.collection-card-grid .player-card:not(.compact) .card-bottom span,.collection-card-grid .player-card:not(.compact) .card-bottom small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.collection-card-grid .player-card:not(.compact) .card-bottom small{max-width:50%;font-size:5px}
+.collection-card-grid .player-card:not(.compact) .card-stat-pending{grid-row:4;align-self:center;text-align:center;font-size:7px}
+.collection-card-grid .player-card:not(.compact) .duplicate-dot{z-index:5;top:48px;right:7px}
+.full-card-layout .player-card:not(.compact){display:grid;grid-template-rows:35px minmax(102px,1fr) 37px 52px 23px;gap:3px;box-sizing:border-box;width:100%;height:330px;min-height:0;max-height:none;padding:25px 8px 10px;overflow:hidden}
+.full-card-layout .player-card:not(.compact) .card-head,.full-card-layout .player-card:not(.compact) .player-art-wrap,.full-card-layout .player-card:not(.compact) .card-copy,.full-card-layout .player-card:not(.compact) .card-stats-grid,.full-card-layout .player-card:not(.compact) .card-bottom,.full-card-layout .player-card:not(.compact) .card-stat-pending{position:relative;inset:auto;top:auto;right:auto;bottom:auto;left:auto;width:auto;height:auto;min-width:0;margin:0;z-index:2}
+.full-card-layout .player-card:not(.compact) .card-head{grid-row:1;display:flex;align-items:flex-start;gap:4px}
+.full-card-layout .player-card:not(.compact) .card-rating{position:relative;inset:auto;min-width:34px}
+.full-card-layout .player-card:not(.compact) .card-rating b{font-size:25px}
+.full-card-layout .player-card:not(.compact) .card-pos-box{position:relative;inset:auto;display:grid;margin:2px 0 0}
+.full-card-layout .player-card:not(.compact) .card-crest{position:relative;inset:auto;width:20px;height:22px;margin-left:auto}
+.full-card-layout .player-card:not(.compact) .player-art-wrap{grid-row:2;display:grid;place-items:center;min-height:0;overflow:visible;mask-image:none;-webkit-mask-image:none}
+.full-card-layout .player-card:not(.compact) .player-art{width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.full-card-layout .player-card:not(.compact) .card-copy{grid-row:3;display:grid;align-content:center;justify-items:center;gap:2px;overflow:hidden;text-align:center}
+.full-card-layout .player-card:not(.compact) .card-copy b{width:100%;overflow:hidden;font-size:14px;text-overflow:ellipsis;white-space:nowrap}
+.full-card-layout .player-card:not(.compact) .card-copy span{width:100%;overflow:hidden;font-size:5px;text-overflow:ellipsis;white-space:nowrap}
+.full-card-layout .player-card:not(.compact) .card-stats-grid{grid-row:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(16px,auto));align-content:center;gap:3px 1px;padding:5px 0 0;border-top:1px solid #263a3755}
+.full-card-layout .player-card:not(.compact) .card-stat-cell{display:grid;justify-items:center;gap:2px;padding:0;line-height:1}
+.full-card-layout .player-card:not(.compact) .card-stat-cell span{font-size:6px}
+.full-card-layout .player-card:not(.compact) .card-stat-cell b{font-size:12px}
+.full-card-layout .player-card:not(.compact) .card-bottom{grid-row:5;display:flex;align-items:center;justify-content:space-between;gap:2px;padding:4px 0 0;font-size:6px}
+.full-card-layout .player-card:not(.compact) .card-bottom small{max-width:50%;font-size:5px}
+@media(max-width:760px){.collection-card-grid .player-card:not(.compact){grid-template-rows:34px minmax(95px,1fr) 36px 50px 22px;min-height:300px;max-height:none;padding:23px 7px 9px}.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:6px}.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:12px}.full-card-layout .player-card:not(.compact){height:300px;grid-template-rows:32px minmax(90px,1fr) 34px 48px 21px;padding:22px 7px 8px}}
+@media(max-width:430px){.collection-card-grid .player-card:not(.compact){grid-template-rows:30px minmax(80px,1fr) 34px 47px 21px;min-height:285px;padding:22px 6px 8px}.collection-card-grid .player-card:not(.compact) .card-rating{min-width:31px}.collection-card-grid .player-card:not(.compact) .card-rating b{font-size:22px}.collection-card-grid .player-card:not(.compact) .card-pos-box b{font-size:10px}.collection-card-grid .player-card:not(.compact) .card-crest{width:18px;height:20px}.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:5px}.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:11px}.full-card-layout .player-card:not(.compact){height:285px;grid-template-rows:29px minmax(82px,1fr) 32px 45px 20px;padding:20px 6px 7px}}
