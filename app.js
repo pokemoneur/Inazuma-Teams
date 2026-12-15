@@ -233,7 +233,7 @@ const MOVES = [
   ,{id:'the-wall',name:'The Wall',kind:'Block hissatsu',role:'Defense',element:'Mountain',season:'Season 1'}
   ,{id:'inazuma-drop',name:'Inazuma Drop',kind:'Combination hissatsu',role:'Attack',element:'Wind',season:'Season 1'}
   ,{id:'fire-rooster',name:'Firebird (Honoo no Kazamidori)',kind:'Combination hissatsu',role:'Attack',element:'Fire',season:'Season 1'}
-  ,{id:'twin-boost-f',name:'Twin Boost F',kind:'Combination hissatsu',role:'Attack',element:'Fire',season:'Season 1'},
+  ,{id:'twin-boost-f',name:'Twin Boost F',kind:'Combination hissatsu',role:'Attack',element:'Fire',season:'Season 1'}
   ,{id:'mugen-no-kabe',name:'Mugen no Kabe (Infinite Wall)',kind:'Combination hissatsu',role:'Defense',element:'Mountain',season:'Season 1'}
   ,{id:'the-phoenix',name:'The Phoenix',kind:'Combination hissatsu',role:'Attack',element:'Fire',season:'Season 1'}
   ,{id:'inazuma-no-1',name:'Inazuma No. 1',kind:'Combination hissatsu',role:'Attack',element:'Wind',season:'Season 1'}
