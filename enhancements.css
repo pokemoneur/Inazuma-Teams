@@ -259,3 +259,34 @@
 .full-card-layout .player-card:not(.compact) .card-bottom small{max-width:50%;font-size:5px}
 @media(max-width:760px){.collection-card-grid .player-card:not(.compact){grid-template-rows:34px minmax(95px,1fr) 36px 50px 22px;min-height:300px;max-height:none;padding:23px 7px 9px}.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:6px}.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:12px}.full-card-layout .player-card:not(.compact){height:300px;grid-template-rows:32px minmax(90px,1fr) 34px 48px 21px;padding:22px 7px 8px}}
 @media(max-width:430px){.collection-card-grid .player-card:not(.compact){grid-template-rows:30px minmax(80px,1fr) 34px 47px 21px;min-height:285px;padding:22px 6px 8px}.collection-card-grid .player-card:not(.compact) .card-rating{min-width:31px}.collection-card-grid .player-card:not(.compact) .card-rating b{font-size:22px}.collection-card-grid .player-card:not(.compact) .card-pos-box b{font-size:10px}.collection-card-grid .player-card:not(.compact) .card-crest{width:18px;height:20px}.collection-card-grid .player-card:not(.compact) .card-stat-cell span{font-size:5px}.collection-card-grid .player-card:not(.compact) .card-stat-cell b{font-size:11px}.full-card-layout .player-card:not(.compact){height:285px;grid-template-rows:29px minmax(82px,1fr) 32px 45px 20px;padding:20px 6px 7px}}
+/* Center the expanded player profile and keep its stat labels separate from values. */
+.card-detail-modal{grid-template-columns:minmax(205px,245px) minmax(0,1fr);justify-items:center;align-content:center;column-gap:28px;row-gap:20px}
+.full-card-layout{width:min(100%,225px);justify-self:center;align-self:center}
+.full-card-layout .player-card:not(.compact){margin-inline:auto}
+.full-card-details{width:100%;max-width:520px;justify-self:center;align-self:center;text-align:center}
+.full-card-details .eyebrow-small{text-align:center}
+.full-card-details h2{margin:8px 0 10px;text-align:center}
+.full-card-details>p{text-align:center;margin-inline:auto;max-width:58ch}
+.full-card-meta{justify-content:center;align-items:center}
+.full-card-stat-list{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:stretch;gap:8px}
+.full-card-stat-list div{min-width:0;min-height:54px;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;padding:8px 5px}
+.full-card-stat-list div span{font-size:8px;line-height:1.15;letter-spacing:.25px}
+.full-card-stat-list b{display:block;line-height:1}
+@media(max-width:700px){.card-detail-modal{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:16px;width:min(760px,100%);padding:24px 18px}.full-card-layout{width:min(205px,80vw)}.full-card-details{max-width:560px}.full-card-details>p{max-width:48ch}.full-card-stat-list{max-width:430px;gap:7px}.full-card-stat-list div{min-height:50px}}
+@media(max-width:430px){.card-detail-modal{padding:22px 12px}.full-card-layout{width:min(190px,72vw)}.full-card-details h2{font-size:27px}.full-card-stat-list{gap:5px}.full-card-stat-list div{min-height:47px;padding:7px 3px}.full-card-stat-list div span{font-size:7px}.full-card-stat-list b{font-size:12px}}
+
+/* Keep the expanded card and profile centered even when the browser is zoomed. */
+.card-detail-modal{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:18px;width:min(760px,95vw);max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contain;padding:28px 30px;box-sizing:border-box}
+.card-detail-modal>.modal-close{position:absolute;top:12px;right:12px}
+.card-detail-modal>.full-card-layout,.card-detail-modal>.full-other-card{grid-column:1;justify-self:center;align-self:center;margin:0 auto}
+.card-detail-modal>.full-card-details{grid-column:1;justify-self:center;align-self:start;width:min(100%,520px);margin:0 auto;text-align:center}
+.card-detail-modal .full-card-details .eyebrow-small,.card-detail-modal .full-card-details h2,.card-detail-modal .full-card-details>p{text-align:center}
+.card-detail-modal .full-card-details h2{margin:5px 0 8px}
+.card-detail-modal .full-card-details>p{margin:0 auto 10px;max-width:58ch}
+.card-detail-modal .full-card-meta{justify-content:center}
+.card-detail-modal .full-card-stat-list{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.card-detail-modal .full-card-stat-list>div{display:grid;justify-items:center;align-content:center;gap:5px;min-width:0;min-height:54px;padding:8px 5px;text-align:center}
+.card-detail-modal .full-card-stat-list>div span{font-size:8px;line-height:1.2;letter-spacing:.25px}
+.card-detail-modal .full-card-stat-list>div b{display:block;line-height:1}
+@media(max-width:700px){.card-detail-modal{gap:15px;padding:25px 18px}.card-detail-modal>.full-card-layout{width:min(205px,80vw)}.card-detail-modal>.full-card-details{width:min(100%,520px)}.card-detail-modal .full-card-details>p{max-width:48ch}}
+@media(max-width:430px){.card-detail-modal{gap:13px;padding:23px 12px}.card-detail-modal>.full-card-layout{width:min(190px,72vw)}.card-detail-modal .full-card-details h2{font-size:27px}.card-detail-modal .full-card-stat-list{gap:5px}.card-detail-modal .full-card-stat-list>div{min-height:48px;padding:7px 3px}.card-detail-modal .full-card-stat-list>div span{font-size:7px}.card-detail-modal .full-card-stat-list>div b{font-size:12px}}
