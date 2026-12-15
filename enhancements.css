@@ -327,3 +327,7 @@
 .card-detail-modal>.full-card-layout{width:min(310px,78vw)}
 .full-card-layout .player-card:not(.compact){min-height:430px;max-height:450px;grid-template-rows:36px minmax(180px,1fr) 44px 58px 25px}
 @media(max-width:430px){.card-detail-modal>.full-card-layout{width:min(270px,76vw)}.full-card-layout .player-card:not(.compact){min-height:360px;max-height:395px;grid-template-rows:34px minmax(145px,1fr) 41px 55px 23px}}
+
+
+/* Restore a crisp angular rectangle while retaining the current foil and card finish. */
+.player-card:not(.compact),.player-card.compact{border-radius:0;clip-path:polygon(5% 0,95% 0,100% 5%,100% 95%,95% 100%,5% 100%,0 95%,0 5%)}
