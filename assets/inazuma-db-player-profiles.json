@@ -1,0 +1,2438 @@
+{
+  "mark": {
+    "name": "Mark Evans",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/d/w/dwho-wi8ruk.png",
+    "move": {
+      "name": "Majin the Hand",
+      "type": "KEEP",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "axel": {
+    "name": "Axel Blaze",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/1/f1kh7d67sbs.png",
+    "move": {
+      "name": "Inazuma-1 Drop",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "jack": {
+    "name": "Jack Wallside",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/r/mrvaa0xojh8.png",
+    "move": {
+      "name": "Jumbo Sandwich",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "nathan": {
+    "name": "Nathan Swift",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/9/5/95k7tlx0k0u.png",
+    "move": {
+      "name": "Angel Ball",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "kevin": {
+    "name": "Kevin Dragonfly",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/0/d/0dvmw8cb_ye.png",
+    "move": {
+      "name": "Devil Ball",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "tod": {
+    "name": "Tod Ironside",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/_/y/_yjndsfyhyu.png",
+    "move": {
+      "name": "The Ikaros",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "steve": {
+    "name": "Steve Grim",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/3/f3asqpwqusk.png",
+    "move": {
+      "name": "Dawnrise",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "max": {
+    "name": "Maxwell Carson",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/d/rd_khczyztm.png",
+    "move": {
+      "name": "Dash Storm",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "timmy": {
+    "name": "Tim Saunders",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/f/ufxz9wwq5hm.png",
+    "move": {
+      "name": "Duskfall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "sam": {
+    "name": "Sam Kincaid",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/1/a1orm9vieek.png",
+    "move": {
+      "name": "Dawnrise",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "jim": {
+    "name": "Jim Wraith",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/w/owsgutjimb8.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "william": {
+    "name": "William Glass",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/y/uy2tfhpjks0.png",
+    "move": {
+      "name": "Devil Ball",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "erik": {
+    "name": "Erik Eagle",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/4/e4qtt3lwf_m.png",
+    "move": {
+      "name": "The Phoenix",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "bobby": {
+    "name": "Bobby Shearer",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/-/x/-xzmaq-eqf8.png",
+    "move": {
+      "name": "Hurricane Arrows",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "jude": {
+    "name": "Jude Sharp",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/1/l1wbplzhm4k.png",
+    "move": {
+      "name": "Field of Force",
+      "type": "DRIB",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "joseph-king": {
+    "name": "Joseph King",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/9/w/9wtikebapts.png",
+    "move": {
+      "name": "Infinite Wall",
+      "type": "KEEP",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "peter": {
+    "name": "Peter Drent",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/d/5/d5w9zd0i6nc.png",
+    "move": {
+      "name": "Mega Quake",
+      "type": "DEFF",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "ben-simmons": {
+    "name": "Ben Simmons",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/s/r/srbc08syx-0.png",
+    "move": {
+      "name": "Dual Storm",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "alan-master": {
+    "name": "Alan Master",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/w/uwgaalaes40.png",
+    "move": {
+      "name": "Dual Storm",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "gus-martin": {
+    "name": "Gus Martin",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/y/fy3h3amk_lc.png",
+    "move": {
+      "name": "Sigma Zone",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "herman-waldon": {
+    "name": "Herman Waldon",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/_/3/_3uukhtskrs.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "john-bloom": {
+    "name": "John Bloom",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/f/ofl1j41wnye.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "derek-swing": {
+    "name": "Derek Swing",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/6/1/61at4120ans.png",
+    "move": {
+      "name": "Death Zone",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "daniel-hatch": {
+    "name": "Daniel Hatch",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/d/ldrmvkqotue.png",
+    "move": {
+      "name": "Emperor Penguin No. 2",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "david-samford": {
+    "name": "David Samford",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/d/udbgi0_9hlm.png",
+    "move": {
+      "name": "Emperor Penguin No. 2",
+      "type": "SHOT",
+      "power": 85,
+      "level": 20
+    }
+  },
+  "bob-carlton": {
+    "name": "Bob Carlton",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/0/y/0yivxpk1ur8.png",
+    "move": {
+      "name": "Full Power Shield",
+      "type": "KEEP",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "cliff-tomlinson": {
+    "name": "Cliff Tomlinson",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/a/fat0cwsp5yu.png",
+    "move": {
+      "name": "Twin Boost F",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "jim-lawrenson": {
+    "name": "Jim Lawrenson",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/h/7/h7uoyp-j8eu.png",
+    "move": {
+      "name": "Illusory Ball",
+      "type": "DRIB",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "barry-potts": {
+    "name": "Barry Potts",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/2/t/2tljfwyzrt8.png",
+    "move": {
+      "name": "Twin Boost",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "steve-ingham": {
+    "name": "Steve Ingham",
+    "databaseTeam": "Royal Academy",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/w/8/w8g8mttrknm.png",
+    "move": {
+      "name": "Death Zone",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "john-neville": {
+    "name": "John Neville",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/x/fxn30donyam.png",
+    "move": {
+      "name": "Gigant Wall",
+      "type": "KEEP",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "malcolm-night": {
+    "name": "Malcolm Night",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/_/4/_4ecna7ft68.png",
+    "move": {
+      "name": "The Ikaros",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "alfred-meenan": {
+    "name": "Alfred Meenan",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/q/oq1jk_d_aju.png",
+    "move": {
+      "name": "Ultra Moon",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "dan-mirthful": {
+    "name": "Dan Mirthful",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/x/mxy_kmptfpu.png",
+    "move": {
+      "name": "Earthquake",
+      "type": "DEFF",
+      "power": 50,
+      "level": 20
+    }
+  },
+  "ricky-clover": {
+    "name": "Ricky Clover",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/9/z/9zdejzppo88.png",
+    "move": {
+      "name": "Iron Wall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "toby-damian": {
+    "name": "Toby Damian",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/d/2/d2graechdcm.png",
+    "move": {
+      "name": "Triangle Z",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "york-nashmith": {
+    "name": "York Nashmith",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/s/e/serk376bwvk.png",
+    "move": {
+      "name": "Triangle Z",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "zachary-moore": {
+    "name": "Zachary Moore",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/y/0/y0usg255xqm.png",
+    "move": {
+      "name": "Twin Boost",
+      "type": "SHOT",
+      "power": 70,
+      "level": 20
+    }
+  },
+  "marvin-murdock": {
+    "name": "Marvin Murdock",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/c/pcfzrjfd6jk.png",
+    "move": {
+      "name": "Boost Glider",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "thomas-murdock": {
+    "name": "Thomas Murdock",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/h/0/h0e-xiwkbpe.png",
+    "move": {
+      "name": "Boost Glider",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "tyler-murdock": {
+    "name": "Tyler Murdock",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/2/c/2c1fc3ww28s.png",
+    "move": {
+      "name": "Triple Boost",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "simon-calier": {
+    "name": "Simon Calier",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/w/z/wzwqpqf4dcc.png",
+    "move": {
+      "name": "Full Power Shield",
+      "type": "KEEP",
+      "power": 70,
+      "level": 13
+    }
+  },
+  "brody-gloom": {
+    "name": "Brody Gloom",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/b/nbnlivjcuv0.png",
+    "move": {
+      "name": "Unicorn Boost",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "victor-talis": {
+    "name": "Victor Talis",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/6/l6gxmmxurp0.png",
+    "move": {
+      "name": "Fire Tornado",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "eren-middleton": {
+    "name": "Eren Middleton",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/s/usr2hzxugac.png",
+    "move": {
+      "name": "Hurricane Arrows",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "peter-wells": {
+    "name": "Peter Wells",
+    "databaseTeam": "Kirkwood",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/0/9/09ydyuicz6s.png",
+    "move": {
+      "name": "Cyclone",
+      "type": "DEFF",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "nathan-jones": {
+    "name": "Nathan Jones",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/a/vaeuza7dvs8.png",
+    "move": {
+      "name": "Shadow Catch",
+      "type": "KEEP",
+      "power": 50,
+      "level": 38
+    }
+  },
+  "russell-walk": {
+    "name": "Russell Walk",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/v/pv9hgholaym.png",
+    "move": {
+      "name": "Shadow Stitch",
+      "type": "DEFF",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "jason-jones": {
+    "name": "Jason Jones",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/-/h/-hman4ox3bk.png",
+    "move": {
+      "name": "Duskfall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "ken-furan": {
+    "name": "Ken Furan",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/8/m/8mlcjh6dyhk.png",
+    "move": {
+      "name": "No Escape",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "jerry-fulton": {
+    "name": "Jerry Fulton",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/o/no69oecnf0m.png",
+    "move": {
+      "name": "Duskfall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "ray-mannings": {
+    "name": "Ray Mannings",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/h/thziddpvqu8.png",
+    "move": {
+      "name": "Perfect Tower",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "robert-mayer": {
+    "name": "Robert Mayer",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/j/cjopw8pvhnu.png",
+    "move": {
+      "name": "Duskfall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "alexander-brave": {
+    "name": "Alexander Brave",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/j/ojxxbxm3gy8.png",
+    "move": {
+      "name": "Diabolical Cut",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "johan-tassman": {
+    "name": "Johan Tassman",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/z/l/zlmqsoqnnru.png",
+    "move": {
+      "name": "Will-o'-the-Wisp Shot",
+      "type": "SHOT",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "troy-moon": {
+    "name": "Troy Moon",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/3/j/3j9d2pjesh0.png",
+    "move": {
+      "name": "Ultra Moon",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "burt-wolf": {
+    "name": "Burt Wolf",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/l/glm8bwf-b0c.png",
+    "move": {
+      "name": "Diabolical Cut",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "rob-crombie": {
+    "name": "Rob Crombie",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/k/mkvjitw20us.png",
+    "move": {
+      "name": "Rocket Kobushi",
+      "type": "KEEP",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "chuck-dollman": {
+    "name": "Chuck Dollman",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/m/xmeolswmzne.png",
+    "move": {
+      "name": "Aikido",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "uxley-allen": {
+    "name": "Uxley Allen",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/t/vtz0llegche.png",
+    "move": {
+      "name": "Cosmic Blast",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "phil-noir": {
+    "name": "Phil Noir",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/f/kfovm0iaxss.png",
+    "move": {
+      "name": "Ultra Moon",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "mick-askley": {
+    "name": "Mick Askley",
+    "databaseTeam": "Occult",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/q/eqlg1pxseyc.png",
+    "move": {
+      "name": "Duskfall",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "paul-siddon": {
+    "name": "Paul Siddon",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/b/7/b7piycz2hdk.png",
+    "move": {
+      "name": "Gigant Wall",
+      "type": "KEEP",
+      "power": 70,
+      "level": 20
+    }
+  },
+  "apollo-light": {
+    "name": "Apollo Light",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/7/u/7uk9hbs-y9u.png",
+    "move": {
+      "name": "Dawnrise",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "jeff-iron": {
+    "name": "Jeff Iron",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/8/k87cm-kefo8.png",
+    "move": {
+      "name": "Dawnrise",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "lane-war": {
+    "name": "Lane War",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/i/d/id8ainyoai8.png",
+    "move": {
+      "name": "Heaven's Time",
+      "type": "DRIB",
+      "power": 85,
+      "level": 20
+    }
+  },
+  "danny-wood": {
+    "name": "Danny Wood",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/5/1/51nhpy-s37u.png",
+    "move": {
+      "name": "Aikido",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "artie-mishman": {
+    "name": "Artie Mishman",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/z/a/zauucflacbk.png",
+    "move": {
+      "name": "Heaven's Time",
+      "type": "DRIB",
+      "power": 85,
+      "level": 13
+    }
+  },
+  "arion-matlock": {
+    "name": "Arion Matlock",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/y/oyf1x6tgvom.png",
+    "move": {
+      "name": "Heaven's Time",
+      "type": "DRIB",
+      "power": 85,
+      "level": 13
+    }
+  },
+  "wesley-knox": {
+    "name": "Wesley Knox",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/y/cygta3ucixk.png",
+    "move": {
+      "name": "Sigma Zone",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "jonas-demetrius": {
+    "name": "Jonas Demetrius",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/w/twrmtii4lkm.png",
+    "move": {
+      "name": "The Ikaros",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "byron-love": {
+    "name": "Byron Love",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/d/y/dykb3jbxeis.png",
+    "move": {
+      "name": "Chaos Break",
+      "type": "SHOT",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "henry-house": {
+    "name": "Henry House",
+    "databaseTeam": "Zeus",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/y/w/yw7ga2nlp7e.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "charlie-boardfield": {
+    "name": "Charlie Boardfield",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/a/pakshsy_xr0.png",
+    "move": {
+      "name": "Burnout",
+      "type": "KEEP",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "hugo-tallgeese": {
+    "name": "Hugo Tallgeese",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/v/vvpnupt3ele.png",
+    "move": {
+      "name": "Fire Rooster",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "wilson-fishman": {
+    "name": "Wilson Fishman",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/h/ehyg5wlnp4s.png",
+    "move": {
+      "name": "Water Veil",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "peter-johnson": {
+    "name": "Peter Johnson",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/m/cmfaxpzhs-s.png",
+    "move": {
+      "name": "Spider Web",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "cham-lion": {
+    "name": "Cham Lion",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/h/nhnoplkt0t0.png",
+    "move": {
+      "name": "Harvest",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "steve-eagle": {
+    "name": "Steve Eagle",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/8/j/8j8ve0spzec.png",
+    "move": {
+      "name": "Eagle Buster",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "bruce-monkey": {
+    "name": "Bruce Monkey",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/i/j/ijd315vl-h0.png",
+    "move": {
+      "name": "Kangaroo Kick",
+      "type": "DRIB",
+      "power": 50,
+      "level": 38
+    }
+  },
+  "gary-lancaster": {
+    "name": "Gary Lancaster",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/5/l/5lywygjxtsc.png",
+    "move": {
+      "name": "Utter Gutsiness Bat",
+      "type": "SHOT",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "harry-snake": {
+    "name": "Harry Snake",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/j/xjpbcha4y-8.png",
+    "move": {
+      "name": "Lightning Bolt",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "adrian-speed": {
+    "name": "Adrian Speed",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/l/mly6v4mcfnu.png",
+    "move": {
+      "name": "Southern Cross",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "alan-coe": {
+    "name": "Alan Coe",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/k/gk7p8ltkqtk.png",
+    "move": {
+      "name": "Illusory Ball",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "philip-anders": {
+    "name": "Philip Anders",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/3/m/3mkura1whem.png",
+    "move": {
+      "name": "Kung Fu Fighting",
+      "type": "SHOT",
+      "power": 50,
+      "level": 38
+    }
+  },
+  "rocky-rackham": {
+    "name": "Rocky Rackham",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/1/t/1tny_dnccym.png",
+    "move": {
+      "name": "Circus Block",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "matt-mouseman": {
+    "name": "Matt Mouseman",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/f/ef8ts8bmvrk.png",
+    "move": {
+      "name": "The Mountain",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "chad-bullford": {
+    "name": "Chad Bullford",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/q/kqfmbh0ualu.png",
+    "move": {
+      "name": "Gigant Wall",
+      "type": "KEEP",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "harry-savage": {
+    "name": "Harry Savage",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/-/e-qruphieye.png",
+    "move": {
+      "name": "Perfect Tower",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "flammie-gonzalez": {
+    "name": "Flammie Gonzalez",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/z/nz2ghxvgpic.png",
+    "move": {
+      "name": "Boost Glider",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "albert-green": {
+    "name": "Albert Green",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/_/x/_xzxavtxgje.png",
+    "move": {
+      "name": "Infinite Wall",
+      "type": "KEEP",
+      "power": 85,
+      "level": 20
+    }
+  },
+  "seward-hayseed": {
+    "name": "Seward Hayseed",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/4/f4qetiy5zd0.png",
+    "move": {
+      "name": "No Escape",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "kent-work": {
+    "name": "Kent Work",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/q/uqhl-3-dewc.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 20
+    }
+  },
+  "herb-sherman": {
+    "name": "Herb Sherman",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/d/z/dzxy9rkv2f0.png",
+    "move": {
+      "name": "Harvest",
+      "type": "DEFF",
+      "power": 60,
+      "level": 13
+    }
+  },
+  "joe-small": {
+    "name": "Joe Small",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/9/2/920tum_ddle.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "ike-steiner": {
+    "name": "Ike Steiner",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/e/mefmdzznuws.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "orville-newman": {
+    "name": "Orville Newman",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/4/0/406uy-afjpe.png",
+    "move": {
+      "name": "Rising Dragon",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "tom-walters": {
+    "name": "Tom Walters",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/j/c/jcl1fb8_kas.png",
+    "move": {
+      "name": "Shine Drive",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "daniel-dawson": {
+    "name": "Daniel Dawson",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/0/n0q4fa12f2m.png",
+    "move": {
+      "name": "Blade Attack",
+      "type": "DEFF",
+      "power": 50,
+      "level": 38
+    }
+  },
+  "stuart-racoonfur": {
+    "name": "Stuart Racoonfur",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/w/c/wchzo_tmofk.png",
+    "move": {
+      "name": "Afterimage",
+      "type": "DRIB",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "lorne-mower": {
+    "name": "Lorne Mower",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/2/z/2zcs7imedlu.png",
+    "move": {
+      "name": "Toughness Block",
+      "type": "KEEP",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "homer-grower": {
+    "name": "Homer Grower",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/h/b/hbznwda-ww8.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "rolf-howells": {
+    "name": "Rolf Howells",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/6/f60r4ess1q8.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "luke-lively": {
+    "name": "Luke Lively",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/0/s/0sfwv70oyju.png",
+    "move": {
+      "name": "No Escape",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "ben-nevis": {
+    "name": "Ben Nevis",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/9/u9mfgmbgtdk.png",
+    "move": {
+      "name": "Clone Defence",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "turtle-newfield": {
+    "name": "Turtle Newfield",
+    "databaseTeam": "Farm",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/1/u/1u_foarz1sk.png",
+    "move": {
+      "name": "Wind God's Dance",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "morgan-sanders": {
+    "name": "Morgan Sanders",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/b/tb-t5rxymcu.png",
+    "move": {
+      "name": "Wormhole",
+      "type": "KEEP",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "newton-flust": {
+    "name": "Newton Flust",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/u/nudyqmi6t8k.png",
+    "move": {
+      "name": "Afterimage",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "jim-hillfort": {
+    "name": "Jim Hillfort",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/8/g/8gs5hzea-pm.png",
+    "move": {
+      "name": "Shadow Stitch",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "galen-thunderbird": {
+    "name": "Galen Thunderbird",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/-/n/-nrlpqws7jm.png",
+    "move": {
+      "name": "Afterimage",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "finn-stoned": {
+    "name": "Finn Stoned",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/p/ppaeevwww6k.png",
+    "move": {
+      "name": "Afterimage",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "phil-wingate": {
+    "name": "Phil Wingate",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/g/vg5xxifejau.png",
+    "move": {
+      "name": "Whirlwind Drop",
+      "type": "SHOT",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "jez-shell": {
+    "name": "Jez Shell",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/i/eiiq63jkop8.png",
+    "move": {
+      "name": "Deceptor Dribble",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "jupiter-jumper": {
+    "name": "Jupiter Jumper",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/q/i/qi3il6ggpwu.png",
+    "move": {
+      "name": "Deceptor Dribble",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "sam-samurai": {
+    "name": "Sam Samurai",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/b/k/bkgpmfg8el8.png",
+    "move": {
+      "name": "Shine Drive",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "hank-sullivan": {
+    "name": "Hank Sullivan",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/1/i/1idk8ep1ljc.png",
+    "move": {
+      "name": "Bamboo Pattern",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "sail-bluesea": {
+    "name": "Sail Bluesea",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/k/eksfr7ppi60.png",
+    "move": {
+      "name": "Fire Rooster",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "john-reynolds": {
+    "name": "John Reynolds",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/l/klpwcmch9ae.png",
+    "move": {
+      "name": "Aikido",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "dan-hopper": {
+    "name": "Dan Hopper",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/n/vn-rvz69qps.png",
+    "move": {
+      "name": "Meteor Shower",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "cal-trops": {
+    "name": "Cal Trops",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/s/xs5nbaorvvs.png",
+    "move": {
+      "name": "Twin Boost",
+      "type": "SHOT",
+      "power": 70,
+      "level": 20
+    }
+  },
+  "winston-falls": {
+    "name": "Winston Falls",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/e/meiss_or4ce.png",
+    "move": {
+      "name": "Shadow Stitch",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "kevin-castle": {
+    "name": "Kevin Castle",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/r/grrz_i7jn80.png",
+    "move": {
+      "name": "Power Shield",
+      "type": "KEEP",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "sammy-igajima": {
+    "name": "Sammy Igajima",
+    "databaseTeam": "Shuriken",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/8/e8o-flnjyhm.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 30
+    }
+  },
+  "thomas-feldt": {
+    "name": "Thomas Feldt",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/s/lsetbtpeusc.png",
+    "move": {
+      "name": "Double Rocket",
+      "type": "KEEP",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "harry-leading": {
+    "name": "Harry Leading",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/d/rdnyso6mbms.png",
+    "move": {
+      "name": "Tornado Tunnel",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "terry-stronger": {
+    "name": "Terry Stronger",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/r/arw5_xc22_e.png",
+    "move": {
+      "name": "Volcano Cut",
+      "type": "DEFF",
+      "power": 60,
+      "level": 13
+    }
+  },
+  "philip-marvel": {
+    "name": "Philip Marvel",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/y/k/ykrlrooaz5e.png",
+    "move": {
+      "name": "No Escape",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "noel-good": {
+    "name": "Noel Good",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/i/pige8xogeks.png",
+    "move": {
+      "name": "Gravitation",
+      "type": "DEFF",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "tyron-rock": {
+    "name": "Tyron Rock",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/j/n/jndxvkdorqc.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 30
+    }
+  },
+  "francis-tell": {
+    "name": "Francis Tell",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/4/l/4lyqc17sgz0.png",
+    "move": {
+      "name": "Accelerator Gears",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "samuel-buster": {
+    "name": "Samuel Buster",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/p/mpniz44whmc.png",
+    "move": {
+      "name": "Ganymede Ray",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "jonathan-seller": {
+    "name": "Jonathan Seller",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/9/n/9n8pehekmv0.png",
+    "move": {
+      "name": "Frosticle",
+      "type": "DRIB",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "victor-kind": {
+    "name": "Victor Kind",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/p/tpnkegxdt5u.png",
+    "move": {
+      "name": "Twin Boost",
+      "type": "SHOT",
+      "power": 70,
+      "level": 13
+    }
+  },
+  "neil-turner": {
+    "name": "Neil Turner",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/i/n/inwfp5x5ak8.png",
+    "move": {
+      "name": "Gungnir",
+      "type": "SHOT",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "reg-underwood": {
+    "name": "Reg Underwood",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/i/ci1w6kex1qm.png",
+    "move": {
+      "name": "Double Rocket",
+      "type": "KEEP",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "patrick-stiller": {
+    "name": "Patrick Stiller",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/z/g/zgerxbilyzk.png",
+    "move": {
+      "name": "Meteor Shower",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "charles-oughtry": {
+    "name": "Charles Oughtry",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/b/xbdn5cwndfk.png",
+    "move": {
+      "name": "Meteor Shower",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "clive-mooney": {
+    "name": "Clive Mooney",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/p/apysu9wdwsm.png",
+    "move": {
+      "name": "Foul Offence 3",
+      "type": "DRIB",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "neil-waters": {
+    "name": "Neil Waters",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/g/ggrzhgjvfm8.png",
+    "move": {
+      "name": "Shadow Stitch",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "newton-thomas": {
+    "name": "Newton Thomas",
+    "databaseTeam": "Brainwashing",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/w/vwbkdwhyzbs.png",
+    "move": {
+      "name": "Devil Ball",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "sam-idol": {
+    "name": "Sam Idol",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/b/nbqrnz0o4lc.png",
+    "move": {
+      "name": "Gigant Wall",
+      "type": "KEEP",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "marcus-train": {
+    "name": "Marcus Train",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/u/tujeeebgnfs.png",
+    "move": {
+      "name": "Hurricane Arrows",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "light-nobel": {
+    "name": "Light Nobel",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/g/cg4_z7n8g2e.png",
+    "move": {
+      "name": "Utter Gutsiness Bat",
+      "type": "SHOT",
+      "power": 60,
+      "level": 20
+    }
+  },
+  "walter-valiant": {
+    "name": "Walter Valiant",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/n/en_jdi1qlwe.png",
+    "move": {
+      "name": "Utter Gutsiness Bat",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "spencer-gates": {
+    "name": "Spencer Gates",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/p/vpocwdtqids.png",
+    "move": {
+      "name": "Super Sumo Stomp",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "josh-spear": {
+    "name": "Josh Spear",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/g/pgt3jami9jc.png",
+    "move": {
+      "name": "Swallow Counter",
+      "type": "DRIB",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "gaby-farmer": {
+    "name": "Gaby Farmer",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/-/i/-icwo_ayqq0.png",
+    "move": {
+      "name": "Inazuma Drop",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "a-woodbridge": {
+    "name": "A. Woodbridge",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/i/kijo_yd63vc.png",
+    "move": {
+      "name": "Whirlwind Drop",
+      "type": "SHOT",
+      "power": 85,
+      "level": 30
+    }
+  },
+  "gus-gamer": {
+    "name": "Gus Gamer",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/7/k/7ksvsnlaac0.png",
+    "move": {
+      "name": "Shine Drive",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "mark-gambling": {
+    "name": "Mark Gambling",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/i/vijiimsj7wu.png",
+    "move": {
+      "name": "Utter Gutsiness Bat",
+      "type": "SHOT",
+      "power": 60,
+      "level": 20
+    }
+  },
+  "theodore-master": {
+    "name": "Theodore Master",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/k/kk4dlzkzwd8.png",
+    "move": {
+      "name": "Revolution V",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "ham-signalman": {
+    "name": "Ham Signalman",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/l/elb22u_7jjm.png",
+    "move": {
+      "name": "Perfect Tower",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "bill-formby": {
+    "name": "Bill Formby",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/1/n/1nqxbrzboqk.png",
+    "move": {
+      "name": "Jumbo Sandwich",
+      "type": "DEFF",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "grant-eldorado": {
+    "name": "Grant Eldorado",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/3/s/3stl1iltlwk.png",
+    "move": {
+      "name": "Capable Hands",
+      "type": "KEEP",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "mike-vox": {
+    "name": "Mike Vox",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/e/gecqy3txmlm.png",
+    "move": {
+      "name": "Fake Bomber",
+      "type": "DEFF",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "ollie-webb": {
+    "name": "Ollie Webb",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/r/mr_flqyftf8.png",
+    "move": {
+      "name": "Scorching Tackle",
+      "type": "DRIB",
+      "power": 60,
+      "level": 13
+    }
+  },
+  "manny-artic": {
+    "name": "Manny Artic",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/b/8/b8ksybiqu-e.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "meina-maiden": {
+    "name": "Meina Maiden",
+    "databaseTeam": "Otaku",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/q/u/quvzfkeq5ns.png",
+    "move": {
+      "name": "Sigma Zone",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "seymour-hillman": {
+    "name": "Seymour Hillman",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/v/vvrzhm1aiie.png",
+    "move": {
+      "name": "Majin the Hand",
+      "type": "KEEP",
+      "power": 85,
+      "level": 30
+    }
+  },
+  "charles-island": {
+    "name": "Charles Island",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/a/paysyrasxo0.png",
+    "move": {
+      "name": "Double Cyclone",
+      "type": "DEFF",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "garret-hairtown": {
+    "name": "Garret Hairtown",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/-/o/-odnfumo6bc.png",
+    "move": {
+      "name": "Spinning Cut",
+      "type": "DEFF",
+      "power": 50,
+      "level": 13
+    }
+  },
+  "arthur-sweet": {
+    "name": "Arthur Sweet",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/8/j/8jerx30e_dc.png",
+    "move": {
+      "name": "Cyclone",
+      "type": "DEFF",
+      "power": 60,
+      "level": 13
+    }
+  },
+  "peter-mildred": {
+    "name": "Peter Mildred",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/n/h/nh1wcis-su0.png",
+    "move": {
+      "name": "Aikido",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "josh-nathaniel": {
+    "name": "Josh Nathaniel",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/o/towfpvn2noe.png",
+    "move": {
+      "name": "Flame Dance",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "edward-gladstone": {
+    "name": "Edward Gladstone",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/c/m/cmnkiqbmk9s.png",
+    "move": {
+      "name": "Twin Boost",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "tyler-thomas": {
+    "name": "Tyler Thomas",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/m/omy8tncutce.png",
+    "move": {
+      "name": "Slingshot",
+      "type": "SHOT",
+      "power": 85,
+      "level": 30
+    }
+  },
+  "joseph-yosemite": {
+    "name": "Joseph Yosemite",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/z/k/zkpd-ykuaxs.png",
+    "move": {
+      "name": "Inazuma Drop",
+      "type": "SHOT",
+      "power": 70,
+      "level": 20
+    }
+  },
+  "ian-suffolk": {
+    "name": "Ian Suffolk",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/3/m/3myqkztdhdm.png",
+    "move": {
+      "name": "Dough Ray Me",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "constant-builder": {
+    "name": "Constant Builder",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/k/gkdxjmlnmuk.png",
+    "move": {
+      "name": "Inazuma-1",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "ted-poe": {
+    "name": "Ted Poe",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/m/l/mlgea7-v5ou.png",
+    "move": {
+      "name": "Devil Ball",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "marshall-heart": {
+    "name": "Marshall Heart",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/j/xjrl3eyvu98.png",
+    "move": {
+      "name": "Aikido",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "dom-foreman": {
+    "name": "Dom Foreman",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/v/c/vcw5zdk5r78.png",
+    "move": {
+      "name": "Mega Quake",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "slot-machines": {
+    "name": "Slot MacHines",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/k/q/kqny0isd8iu.png",
+    "move": {
+      "name": "The Ikaros",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "bill-steakspear": {
+    "name": "Bill Steakspear",
+    "databaseTeam": "Raimon Veterans",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/e/f/efetn_zljok.png",
+    "move": {
+      "name": "The Ikaros",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "paul-peabody": {
+    "name": "Paul Peabody",
+    "databaseTeam": "Raimon",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/_/p_chtvykhsu.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "gemini-galileo": {
+    "name": "Galileo",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/4/n/4nterayuxru.png",
+    "move": {
+      "name": "Drill Smasher",
+      "type": "KEEP",
+      "power": 85,
+      "level": 30
+    }
+  },
+  "gemini-coral": {
+    "name": "Coral",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/y/i/yioxcdtmilk.png",
+    "move": {
+      "name": "Asteroid Belt",
+      "type": "DEFF",
+      "power": 70,
+      "level": 13
+    }
+  },
+  "gemini-gigs": {
+    "name": "Gigs",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/p/k/pk_qvilcp4m.png",
+    "move": {
+      "name": "Gravitation",
+      "type": "DEFF",
+      "power": 70,
+      "level": 13
+    }
+  },
+  "gemini-ganymede": {
+    "name": "Ganymede",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/r/rr4mb7zwk-m.png",
+    "move": {
+      "name": "Mega Quake",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "gemini-charon": {
+    "name": "Charon",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/d/adjtse_knnk.png",
+    "move": {
+      "name": "Asteroid Belt",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "gemini-pandora": {
+    "name": "Pandora",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/6/s/6sqy_zkcstu.png",
+    "move": {
+      "name": "Asteroid Belt",
+      "type": "DEFF",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "gemini-grengo": {
+    "name": "Grengo",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/e/leb5sms4_e8.png",
+    "move": {
+      "name": "Sigma Zone",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "gemini-io": {
+    "name": "Io",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/_/u/_ukhjrvayhu.png",
+    "move": {
+      "name": "Meteor Blade",
+      "type": "SHOT",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "gemini-rihm": {
+    "name": "Rihm",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/o/g/ogvaoujg1s8.png",
+    "move": {
+      "name": "Space Penguin",
+      "type": "SHOT",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "gemini-janus": {
+    "name": "Janus",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/u/guonuvapu-c.png",
+    "move": {
+      "name": "Supernova",
+      "type": "SHOT",
+      "power": 100,
+      "level": 38
+    }
+  },
+  "gemini-diam": {
+    "name": "Diam",
+    "databaseTeam": "Gemini Storm",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/g/rg_s5qmt5n0.png",
+    "move": {
+      "name": "Cosmic Blast",
+      "type": "SHOT",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "sp-ken-ironwall": {
+    "name": "Ken Ironwall",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/y/i/yi2p3e1leik.png",
+    "move": {
+      "name": "Gigant Wall",
+      "type": "KEEP",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "sp-timothy-western": {
+    "name": "Timothy Western",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/4/n/4nv6kdadxou.png",
+    "move": {
+      "name": "Sigma Zone",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "sp-wallace-hammond": {
+    "name": "Wallace Hammond",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/j/l/jlkbj8m5cb8.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "sp-shirley-stevens": {
+    "name": "Shirley Stevens",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/l/e/lejhnl0vzd8.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "sp-ian-smith": {
+    "name": "Ian Smith",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/6/s/6ssmkasv0uu.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 13
+    }
+  },
+  "sp-taylor-firepool": {
+    "name": "Taylor Firepool",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/d/adxtzhnnbok.png",
+    "move": {
+      "name": "Flame Dance",
+      "type": "DEFF",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "sp-marge-fielding": {
+    "name": "Marge Fielding",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/r/rray04bds9m.png",
+    "move": {
+      "name": "Wind God's Dance",
+      "type": "DRIB",
+      "power": 70,
+      "level": 30
+    }
+  },
+  "sp-marshall-firsthand": {
+    "name": "Marshall Firsthand",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/f/b/fb_qf1c_lck.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "sp-holly-mirror": {
+    "name": "Holly Mirror",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/u/p/upolokkfmxm.png",
+    "move": {
+      "name": "Revolution V",
+      "type": "SHOT",
+      "power": 60,
+      "level": 38
+    }
+  },
+  "sp-victoria-vanguard": {
+    "name": "Victoria Vanguard",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/a/b/abvgyltmhds.png",
+    "move": {
+      "name": "Perfect Tower",
+      "type": "DEFF",
+      "power": 85,
+      "level": 38
+    }
+  },
+  "sp-joe-kenneddy": {
+    "name": "Joe Kenneddy",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/x/p/xpknf0l2que.png",
+    "move": {
+      "name": "Security Shot",
+      "type": "SHOT",
+      "power": 60,
+      "level": 30
+    }
+  },
+  "sp-ian-sights": {
+    "name": "Ian Sights",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/r/g/rghsmp--fo0.png",
+    "move": {
+      "name": "Rocket Kobushi",
+      "type": "KEEP",
+      "power": 60,
+      "level": 13
+    }
+  },
+  "sp-greene-beray": {
+    "name": "Greene Beray",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/g/u/gu2zhwyey9c.png",
+    "move": {
+      "name": "Perimeter Zone",
+      "type": "DEFF",
+      "power": 50,
+      "level": 38
+    }
+  },
+  "sp-ryan-tappin": {
+    "name": "Ryan Tappin",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/i/p/ipxvppko37c.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 30
+    }
+  },
+  "sp-linda-shadey": {
+    "name": "Linda Shadey",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/n/tnaoiwssai0.png",
+    "move": {
+      "name": "Tornado Tunnel",
+      "type": "DRIB",
+      "power": 70,
+      "level": 38
+    }
+  },
+  "sp-sid-safehouse": {
+    "name": "Sid Safehouse",
+    "databaseTeam": "Secret Service",
+    "game": "ie2",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/z/i/zij7xtzavoe.png",
+    "move": {
+      "name": "Body Shield",
+      "type": "DEFF",
+      "power": 85,
+      "level": 20
+    }
+  },
+  "leonard-o-shea": {
+    "name": "Leonard O'Shea",
+    "databaseTeam": "Wild",
+    "game": "ie1",
+    "image": "https://dxi4wb638ujep.cloudfront.net/1/k/t/o/tou76w_bbne.png",
+    "move": {
+      "name": "No Escape",
+      "type": "DEFF",
+      "power": 85,
+      "level": 20
+    }
+  }
+}
