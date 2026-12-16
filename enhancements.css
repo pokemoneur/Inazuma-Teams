@@ -357,4 +357,3 @@ Warning: p was declared with const; use let for reassignable variables.
 .assign-list.player-slider-track>.assign-item{flex:0 0 225px;min-width:0;scroll-snap-align:start}
 @media(max-width:760px){.collection-card-grid.card-slider-track>.player-card{flex-basis:160px;width:160px}.collection-card-grid.card-slider-track>.other-card{flex-basis:155px;width:155px}.bench-row.card-slider-track>.slot-card-mini{flex-basis:112px;width:112px}.assign-list.player-slider-track>.assign-item{flex-basis:min(78vw,230px)}.card-slider-controls>span{font-size:8px}.bench-heading{align-items:flex-start}.bench-heading .card-slider-controls{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.card-slide-btn{transition:none}}
-
