@@ -346,6 +346,12 @@ const LEGACY_DEFS={
   simon:{id:'simon',name:'Simon Zeal',nick:'Simon',pos:'MF',element:'Unknown',image:'https://ui-avatars.com/api/?name=Simon+Zeal&background=19343a&color=e8f5b5&bold=true',description:'Legacy card retained from the earlier prototype. No matching record was found in the linked Victory Road API.',stats:null,total:null,rating:null,type:'player',season:'Legacy · unverified'},
   scotty:{id:'scotty',name:'Scotty Banyan',nick:'Scotty',pos:'DF',element:'Unknown',image:'https://ui-avatars.com/api/?name=Scotty+Banyan&background=19343a&color=e8f5b5&bold=true',description:'Legacy card retained from the earlier prototype. No matching record was found in the linked Victory Road API.',stats:null,total:null,rating:null,type:'player',season:'Legacy · unverified'}
 };
+// Reconcile legacy saved cards with verified roster entries. Simon Zeal was
+// an invalid prototype record; preserve the saved-card key while replacing it
+// with a real Victory Road player. Scott Banyan's portrait is from the official
+// Player Codex; his Cloister Divinity assignment is retained for old saves.
+LEGACY_DEFS.simon={...PLAYERS.find(p=>p.id==='steve-eagle'),id:'simon',name:'Steve Eagle',nick:'Eagle',description:'Replacement for the invalid Simon Zeal prototype entry. Wild Jr. High midfielder.'};
+LEGACY_DEFS.scotty={...PLAYERS.find(p=>p.id==='cloister-scott'),id:'scotty',name:'Scott Banyan',nick:'Scotty',team:'Cloister Divinity',image:'https://dxi4wb638ujep.cloudfront.net/1/k/e/z/ezhm1s-hjak_r0_fullbody.webp',description:'Cloister Divinity defender. Portrait from the official Victory Road Player Codex.'};
 const DAILY_REWARDS=[{kind:'coins',amount:50},{kind:'coins',amount:75},{kind:'coins',amount:100},{kind:'coins',amount:150},{kind:'coins',amount:200},{kind:'pack',pack:'bronze'},{kind:'pack',pack:'silver'}];
 const DEFAULT_TEAM=()=>({name:'Raimon United',formation:'4-3-3',squad:{},moves:Array(5).fill(null),staff:[null,null]});
 const starterPacks=()=>[{type:'bronze',source:'starter'},{type:'bronze',source:'starter'},{type:'bronze',source:'starter'},{type:'silver',source:'starter'},{type:'gold',source:'starter'}].map((p,i)=>({...p,uid:`gift-${i}-${Math.random().toString(36).slice(2,7)}`}));
