@@ -355,3 +355,13 @@
 .assign-list.player-slider-track>.assign-item{flex:0 0 225px;min-width:0;scroll-snap-align:start}
 @media(max-width:760px){.collection-card-grid.card-slider-track>.player-card{flex-basis:160px;width:160px}.collection-card-grid.card-slider-track>.other-card{flex-basis:155px;width:155px}.bench-row.card-slider-track>.slot-card-mini{flex-basis:112px;width:112px}.assign-list.player-slider-track>.assign-item{flex-basis:min(78vw,230px)}.card-slider-controls>span{font-size:8px}.bench-heading{align-items:flex-start}.bench-heading .card-slider-controls{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.card-slide-btn{transition:none}}
+
+/* Keep Squad Builder fixed-width; only the bench cards swipe horizontally. */
+.squad-layout,.squad-layout>section,.squad-side,.bench-area{min-width:0;max-width:100%;width:100%}
+.bench-area{overflow:hidden}
+.bench-row.card-slider-track{display:flex;flex-flow:row nowrap;width:100%;max-width:100%;min-width:0;box-sizing:border-box;gap:8px;overflow-x:auto;overflow-y:hidden;padding:5px 2px 10px;overscroll-behavior-x:contain;touch-action:pan-x;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#b9da5866 transparent}
+.bench-row.card-slider-track>.slot-card-mini{flex:0 0 82px;width:82px;height:118px;min-width:82px;aspect-ratio:auto;scroll-snap-align:start}
+.bench-row.card-slider-track>.slot-card-mini .player-card.compact{width:100%;height:100%;min-height:0;max-height:none}
+.assign-list{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
+.assign-list>.assign-item{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+@media(max-width:760px){.squad-layout,.squad-layout>section,.squad-side{min-width:0;width:100%;max-width:100%}.bench-row.card-slider-track>.slot-card-mini{flex-basis:72px;width:72px;height:104px;min-width:72px}.assign-list{max-height:300px;overflow-y:auto}}
