@@ -1,5 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
-Warning: p was declared with const; use let for reassignable variables.
 /* Player cards, data panels, team slots and daily rewards. */
 .card-grid{grid-template-columns:repeat(4,minmax(155px,1fr));gap:16px}
 .player-card{--tier:#c6e956;aspect-ratio:.69;min-height:320px;max-height:390px;padding:12px 11px 10px;border-radius:11px;isolation:isolate;cursor:pointer;transform-style:preserve-3d;box-shadow:0 12px 30px rgba(0,0,0,.24),inset 0 0 0 1px rgba(255,255,255,.32)}
