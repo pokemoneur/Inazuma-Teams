@@ -335,4 +335,26 @@ Warning: p was declared with const; use let for reassignable variables.
 
 /* Restore a crisp angular rectangle while retaining the current foil and card finish. */
 .player-card:not(.compact),.player-card.compact{border-radius:0;clip-path:polygon(5% 0,95% 0,100% 5%,100% 95%,95% 100%,5% 100%,0 95%,0 5%)}
+/* Horizontal card browsing for touch screens and desktop. */
+.card-slider-shell{min-width:0;position:relative}
+.card-slider-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#8da7a6;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.card-slider-controls>div{display:flex;gap:6px}
+.card-slide-btn{width:34px;height:30px;border:1px solid #d5f57536;border-radius:6px;background:#10252c;color:#e8f7a4;font-size:23px;line-height:1;cursor:pointer;transition:background .16s,transform .16s}
+.card-slide-btn:hover{background:#d5f57520;transform:translateY(-1px)}
+.collection-slider{margin:0 0 12px}
+.collection-slider>.card-slider-controls{margin:0 0 8px}
+.card-grid.card-slider-track{display:flex;grid-template-columns:none;align-items:stretch;overflow-x:auto;overflow-y:hidden;gap:14px;padding:8px 3px 16px;scroll-snap-type:x mandatory;scroll-padding-inline:3px;overscroll-behavior-inline:contain;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#b9da5866 transparent}
+.collection-card-grid.card-slider-track>.player-card{flex:0 0 190px;width:190px;scroll-snap-align:start}
+.collection-card-grid.card-slider-track>.other-card{flex:0 0 180px;width:180px;scroll-snap-align:start}
+.bench-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 6px}
+.bench-heading .bench-title{margin:0}
+.bench-row.card-slider-track{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:7px 2px 14px;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#b9da5866 transparent}
+.bench-row.card-slider-track>.slot-card-mini{flex:0 0 126px;width:126px;scroll-snap-align:start}
+.assign-panel-actions{display:flex;align-items:center;gap:14px}
+#assign-panel[data-kind="player"] .card-slider-controls{display:flex}
+#assign-panel:not([data-kind="player"]) .card-slider-controls{display:none}
+.assign-list.player-slider-track{display:flex;gap:9px;overflow-x:auto;overflow-y:hidden;padding:8px 2px 14px;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;touch-action:pan-x;scrollbar-width:thin;scrollbar-color:#b9da5866 transparent}
+.assign-list.player-slider-track>.assign-item{flex:0 0 225px;min-width:0;scroll-snap-align:start}
+@media(max-width:760px){.collection-card-grid.card-slider-track>.player-card{flex-basis:160px;width:160px}.collection-card-grid.card-slider-track>.other-card{flex-basis:155px;width:155px}.bench-row.card-slider-track>.slot-card-mini{flex-basis:112px;width:112px}.assign-list.player-slider-track>.assign-item{flex-basis:min(78vw,230px)}.card-slider-controls>span{font-size:8px}.bench-heading{align-items:flex-start}.bench-heading .card-slider-controls{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.card-slide-btn{transition:none}}
 
