@@ -1,3 +1,5 @@
+Warning: fs was declared with const; use let for reassignable variables.
+Warning: p was declared with const; use let for reassignable variables.
 /* Player cards, data panels, team slots and daily rewards. */
 .card-grid{grid-template-columns:repeat(4,minmax(155px,1fr));gap:16px}
 .player-card{--tier:#c6e956;aspect-ratio:.69;min-height:320px;max-height:390px;padding:12px 11px 10px;border-radius:11px;isolation:isolate;cursor:pointer;transform-style:preserve-3d;box-shadow:0 12px 30px rgba(0,0,0,.24),inset 0 0 0 1px rgba(255,255,255,.32)}
@@ -251,6 +253,7 @@
 .full-card-layout .player-card:not(.compact) .card-copy{grid-row:3;display:grid;align-content:center;justify-items:center;gap:2px;overflow:hidden;text-align:center}
 .full-card-layout .player-card:not(.compact) .card-copy b{width:100%;overflow:hidden;font-size:14px;text-overflow:ellipsis;white-space:nowrap}
 .full-card-layout .player-card:not(.compact) .card-copy span{width:100%;overflow:hidden;font-size:5px;text-overflow:ellipsis;white-space:nowrap}
+.player-hissatsu-detail{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;margin:10px 0;padding:11px 13px;border:1px solid rgba(201,245,65,.2);border-radius:10px;background:rgba(201,245,65,.055)}.player-hissatsu-detail>span{grid-column:1/-1;color:var(--lime);font-size:9px;font-weight:800;letter-spacing:1.2px}.player-hissatsu-detail>b{min-width:0;font:700 16px var(--display);overflow-wrap:anywhere}.player-hissatsu-detail>strong{color:var(--lime);font-size:13px;white-space:nowrap}.player-hissatsu-detail>small{grid-column:1/-1;color:#92a9ac;font-size:10px;line-height:1.45}.player-hissatsu-detail.unverified{border-color:rgba(255,190,92,.25);background:rgba(255,190,92,.06)}.player-hissatsu-detail.unverified>span{color:#ffcb78}
 .full-card-layout .player-card:not(.compact) .card-stats-grid{grid-row:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(16px,auto));align-content:center;gap:3px 1px;padding:5px 0 0;border-top:1px solid #263a3755}
 .full-card-layout .player-card:not(.compact) .card-stat-cell{display:grid;justify-items:center;gap:2px;padding:0;line-height:1}
 .full-card-layout .player-card:not(.compact) .card-stat-cell span{font-size:6px}
