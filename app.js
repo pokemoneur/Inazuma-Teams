@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 // Season 1 player records and portraits come from the official Victory Road
 // Player Codex, accessed through the community Inazuma Eleven VR API.
 const PLAYERS = [
