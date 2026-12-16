@@ -1,0 +1,19 @@
+Genesis portrait sources
+
+The portrait files in this folder are local copies of the character portraits served on InazumaMasters. They are used to keep the Genesis roster visible when third-party wiki redirects are unavailable.
+
+Character page sources:
+- Nero / Nelson Rockwell: https://inazumasters.com/en/characters/nemuro-kimiyuki
+- Zohen / Zack Cummings: https://inazumasters.com/en/characters/ishidaira-hanzou
+- Hauser / Hunt Mercer: https://inazumasters.com/en/characters/hanezaki-gouta
+- Kiburn / Kim Powell: https://inazumasters.com/en/characters/kii-fumiko
+- Gele / Gail Baker: https://inazumasters.com/en/characters/kujirai-takanori
+- Bellatrix / Isabelle Trick: https://inazumasters.com/en/characters/yagami-reina
+- Kormer / Connor Murray: https://inazumasters.com/en/characters/komazawa-kyouma
+- Ark / Ashton Malone: https://inazumasters.com/en/characters/akutsu-kiyoshi
+- Kiwill / Katie Brown: https://inazumasters.com/en/characters/kui-lulu
+- Wittz / Wilbur Watkins: https://inazumasters.com/en/characters/izuno-yuu
+- Xene / Hiroto Kiyama: https://inazumasters.com/en/characters/kiyama-hiroto
+
+Genesis roster reference: https://inazuma-eleven.fandom.com/wiki/The_Genesis
+
