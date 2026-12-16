@@ -1,0 +1,50 @@
+/* Full-pitch match view: a tactical broadcast instead of a tiny mini-pitch. */
+.battle-box{padding:clamp(12px,2vw,22px)}
+.battle-pitch{position:relative;isolation:isolate;width:100%;height:auto;min-height:220px;max-height:490px;aspect-ratio:1.76;margin:15px 0 12px;overflow:hidden;border:1px solid rgba(226,246,214,.56);border-radius:8px;background:#1a6947;box-shadow:inset 0 0 70px #06190c75,0 13px 30px #0005}
+.battle-pitch:before,.battle-pitch:after{display:none}
+.pitch-grass{position:absolute;inset:0;z-index:0;background:repeating-linear-gradient(90deg,#ffffff06 0 6.25%,#061d1111 6.25% 12.5%),linear-gradient(180deg,#1d704c 0%,#287a52 48%,#1d704c 100%)}
+.pitch-grass:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 36%,#05180b2b 100%),linear-gradient(90deg,#062b1940,transparent 15%,transparent 85%,#062b1940)}
+.pitch-markings{position:absolute;inset:0;z-index:1;pointer-events:none;color:rgba(245,255,234,.76)}
+.pitch-boundary{position:absolute;inset:4% 2.4%;border:1.5px solid currentColor;border-radius:2px}
+.pitch-halfway{position:absolute;left:50%;top:4%;height:92%;border-left:1.5px solid currentColor}
+.pitch-center-circle{position:absolute;left:50%;top:50%;width:17%;aspect-ratio:1;transform:translate(-50%,-50%);border:1.5px solid currentColor;border-radius:50%}
+.pitch-center-spot{position:absolute;left:50%;top:50%;width:5px;height:5px;transform:translate(-50%,-50%);border-radius:50%;background:#f6ffe9}
+.pitch-box{position:absolute;top:24%;width:16%;height:52%;border:1.5px solid currentColor}
+.pitch-box-left{left:2.4%;border-left:0}.pitch-box-right{right:2.4%;border-right:0}
+.pitch-small-box{position:absolute;top:36%;width:7%;height:28%;border:1.5px solid currentColor}
+.pitch-small-left{left:2.4%;border-left:0}.pitch-small-right{right:2.4%;border-right:0}
+.pitch-goal{position:absolute;top:43%;width:2.4%;height:14%;border:1.5px solid currentColor;background:#e8f4dc16}
+.pitch-goal.left{left:0;border-left:0;transform:translateX(-1px)}.pitch-goal.right{right:0;border-right:0;transform:translateX(1px)}
+.pitch-penalty-spot{position:absolute;top:50%;width:4px;height:4px;transform:translateY(-50%);border-radius:50%;background:#f6ffe9}
+.pitch-penalty-spot.left{left:13%}.pitch-penalty-spot.right{right:13%}
+.pitch-end-label,.pitch-shape-badge{position:absolute;z-index:5;top:7%;max-width:31%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px 8px;border:1px solid #e8f3da2d;border-radius:4px;background:#071e1cc7;color:#eaf4da;font:800 clamp(7px,.8vw,10px) var(--display);letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(4px)}
+.pitch-home-label{left:4%}.pitch-away-label{right:4%;text-align:right}.pitch-shape-badge{left:50%;top:7%;max-width:35%;transform:translateX(-50%);color:#e7f78f;border-color:#e7f78f55}
+.pitch-players{position:absolute;inset:0;z-index:3;pointer-events:none}
+.pitch-player{position:absolute;display:grid;place-items:center;width:clamp(19px,2.4vw,31px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;font:900 clamp(7px,.8vw,10px) var(--display);transition:left .85s cubic-bezier(.2,.72,.24,1),top .8s cubic-bezier(.2,.72,.24,1),scale .2s,box-shadow .25s,filter .25s;will-change:left,top;box-shadow:0 3px 8px #06190c8c}
+.pitch-player.home{border:2px solid #e8f393;background:#102e2a;color:#f4ffca}
+.pitch-player.away{border:2px solid #ffe7df;background:#d3564b;color:#fff}
+.pitch-player b{font:inherit;line-height:1}
+.pitch-player-label{position:absolute;top:calc(100% + 3px);left:50%;max-width:88px;overflow:hidden;text-overflow:ellipsis;padding:2px 4px;transform:translateX(-50%);border-radius:3px;background:#07191dde;color:white;font:700 8px var(--font);opacity:0;transition:opacity .15s;white-space:nowrap}
+.pitch-player:hover .pitch-player-label,.pitch-player.is-active .pitch-player-label,.pitch-player.is-support .pitch-player-label{opacity:1}
+.pitch-player.has-possession{filter:brightness(1.13)}
+.pitch-player.is-active{z-index:5;scale:1.45;box-shadow:0 0 0 5px #ddf58035,0 0 20px #eaff91;animation:player-focus .6s ease-in-out infinite alternate}
+.pitch-player.is-support{z-index:4;scale:1.2;box-shadow:0 0 0 4px #73dfff35,0 0 15px #8befff}
+.battle-ball-trail{position:absolute;z-index:4;left:50%;top:50%;width:4.7%;height:12px;transform:translate(-50%,-50%);border-radius:50%;background:linear-gradient(90deg,transparent,#eafc9e8a);filter:blur(5px);opacity:.74;transition:left .65s linear,top .65s ease}
+.battle-ball-trail.is-fast{width:8%;height:18px;filter:blur(7px);opacity:.92}
+.battle-ball{position:absolute;left:50%;top:50%;z-index:6;display:grid;place-items:center;width:clamp(24px,3vw,36px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;font-size:clamp(19px,2.5vw,29px);line-height:1;filter:drop-shadow(0 3px 4px #031109);transition:left .65s cubic-bezier(.22,.75,.22,1),top .62s cubic-bezier(.22,.75,.22,1),filter .2s}
+.battle-ball:after{content:"";position:absolute;inset:-9px;border:1px solid #eaffaa62;border-radius:50%;opacity:.55;animation:ball-orbit 1.8s linear infinite}
+.battle-pitch[data-action="pass"] .battle-ball,.battle-pitch[data-action="throughball"] .battle-ball,.battle-pitch[data-action="counter"] .battle-ball{animation:ball-flight .7s ease-in-out infinite alternate}
+.battle-pitch[data-action="dribbleMove"] .battle-ball{filter:drop-shadow(0 0 12px #9efaff);animation:ball-flight .35s ease-in-out infinite alternate}
+.battle-pitch[data-action="shot"] .battle-ball,.battle-pitch[data-action="goal"] .battle-ball{filter:drop-shadow(0 0 16px #fff274);animation:shot-flight .45s ease-in-out infinite alternate}
+.battle-pitch[data-action="keeperMove"] .battle-ball,.battle-pitch[data-action="blockMove"] .battle-ball{filter:drop-shadow(0 0 14px #9edbff);animation:save-impact .45s ease 2}
+.battle-pitch.is-goal .pitch-grass{animation:goal-flash .5s ease 2 alternate}
+.battle-pitch.is-goal .pitch-goal{border-color:#fff8ad;box-shadow:0 0 22px #f4ff87}
+.battle-pitch.home-possession .pitch-home-label,.battle-pitch.away-possession .pitch-away-label{border-color:#e9ff99a3;color:#f2ffbe}
+@keyframes player-focus{to{filter:brightness(1.28);box-shadow:0 0 0 7px #ddf58012,0 0 24px #eaff91}}
+@keyframes ball-orbit{to{transform:rotate(360deg) scale(.8);opacity:.15}}
+@keyframes ball-flight{to{translate:0 -4px;scale:1.12}}
+@keyframes shot-flight{to{translate:0 -7px;scale:1.24}}
+@keyframes save-impact{50%{scale:.72;rotate:18deg}}
+@keyframes goal-flash{to{filter:brightness(1.48) saturate(1.2)}}
+@media(max-width:700px){.battle-pitch{aspect-ratio:1.48;min-height:205px;margin:12px 0}.pitch-player{width:clamp(18px,4vw,25px)}.pitch-player-label{display:none}.pitch-end-label,.pitch-shape-badge{top:6%;padding:4px 5px;font-size:7px}.pitch-shape-badge{max-width:42%}.pitch-center-circle{width:19%}.pitch-box{width:17%}}
+@media(prefers-reduced-motion:reduce){.pitch-player,.battle-ball,.battle-ball-trail{transition:none!important;animation:none!important}.battle-ball:after{animation:none!important}}
