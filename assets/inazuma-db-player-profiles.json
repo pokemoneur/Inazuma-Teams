@@ -2632,5 +2632,137 @@
     "image": "assets/chaos/chaos-gazelle.webp",
     "game": "ie2",
     "databaseTeam": "Chaos"
+  },
+  "epsilon-titan": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-titan.webp",
+    "name": "Titan"
+  },
+  "epsilon-metron": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-metron.webp",
+    "name": "Metron"
+  },
+  "epsilon-keison": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-keison.webp",
+    "name": "Keison"
+  },
+  "epsilon-mole": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-mole.webp",
+    "name": "Mole"
+  },
+  "epsilon-swarm": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-swarm.webp",
+    "name": "Swarm"
+  },
+  "epsilon-krypto": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-krypto.webp",
+    "name": "Krypto"
+  },
+  "epsilon-fadra": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-fadra.webp",
+    "name": "Fa Dra"
+  },
+  "epsilon-kenvil": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-kenvil.webp",
+    "name": "Kenvil"
+  },
+  "epsilon-macure": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-macure.webp",
+    "name": "Macure"
+  },
+  "epsilon-desarm": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-desarm.webp",
+    "name": "Dvalin (Desarm)"
+  },
+  "epsilon-zel": {
+    "game": "ie2",
+    "databaseTeam": "Epsilon",
+    "image": "assets/epsilon/epsilon-zel.webp",
+    "name": "Zel"
+  },
+  "hakuren-retsuto": {
+    "name": "Hyoujou Retsuto",
+    "image": "assets/hakuren/hakuren-retsuto.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-fubuki": {
+    "name": "Fubuki Shirou",
+    "image": "assets/hakuren/hakuren-fubuki.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-rebun": {
+    "name": "Sorano Rebun",
+    "image": "assets/hakuren/hakuren-rebun.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-hakoda": {
+    "name": "Hakoda Tetsu",
+    "image": "assets/hakuren/hakuren-hakoda.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-mafuru": {
+    "name": "Iya Mafuru",
+    "image": "assets/hakuren/hakuren-mafuru.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-seiya": {
+    "name": "Yukino Seiya",
+    "image": "assets/hakuren/hakuren-seiya.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-mabuka": {
+    "name": "Mabuka Souji",
+    "image": "assets/hakuren/hakuren-mabuka.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-matoro": {
+    "name": "Matoro Juka",
+    "image": "assets/hakuren/hakuren-matoro.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-kitami": {
+    "name": "Kitami Ryuu",
+    "image": "assets/hakuren/hakuren-kitami.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-manbe": {
+    "name": "Oshiya Manbe",
+    "image": "assets/hakuren/hakuren-manbe.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
+  },
+  "hakuren-konko": {
+    "name": "Araya Konko",
+    "image": "assets/hakuren/hakuren-konko.webp",
+    "databaseTeam": "Hakuren",
+    "game": "ie2"
   }
 }

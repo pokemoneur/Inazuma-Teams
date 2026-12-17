@@ -799,20 +799,21 @@ async function loadAccountSave(user){if(!user||activeUser?.id===user.id)return;c
 function initAccountAuth(){const cfg=window.INAZUMA_AUTH_CONFIG;if(!cfg?.url||!cfg?.anonKey||!window.supabase?.createClient)return;try{authClient=window.supabase.createClient(cfg.url,cfg.anonKey);const hashParams=new URLSearchParams(location.hash.replace(/^#/,''));let confirmationCallbackPending=new URLSearchParams(location.search).get('email-confirmed')==='1'||hashParams.get('type')==='signup';authClient.auth.getSession().then(async({data})=>{if(confirmationCallbackPending){authEmailHint=data.session?.user?.email||authEmailHint;authMode='signin';authNotice={type:'verified',email:authEmailHint};if(data.session)await authClient.auth.signOut({scope:'local'});confirmationCallbackPending=false;history.replaceState(null,'',location.pathname);go('account');return}if(data.session?.user)loadAccountSave(data.session.user);else go('account')}).catch(error=>{console.warn('Could not restore the sign-in session',error);go('account')});authClient.auth.onAuthStateChange((_event,session)=>{if(confirmationCallbackPending||authSignupInProgress)return;if(session?.user)loadAccountSave(session.user);else if(activeUser)loadGuestSave()})}catch(error){console.error('Account service could not start',error)}}
 const GENESIS_PORTRAIT_FILES=Object.freeze({'genesis-nero':'genesis-nero.webp','genesis-zohen':'genesis-zohen.webp','genesis-zohan':'genesis-zohen.webp','genesis-hauser':'genesis-hauser.webp','genesis-kiburn':'genesis-kiburn.webp','genesis-gele':'genesis-gele.webp','genesis-bellatrix':'genesis-bellatrix.png','genesis-kormer':'genesis-kormer.webp','genesis-ark':'genesis-ark.webp','genesis-kiwill':'genesis-kiwill.webp','genesis-wittz':'genesis-wittz.webp','genesis-xene':'genesis-xene.png'});
 const EPSILON_PORTRAIT_URLS={
-  'epsilon-desarm':'https://static.wikia.nocookie.net/inazuma-eleven/images/b/b2/%28E%29_Desarm_sprite.png/revision/latest?cb=20230628141052',
-  'epsilon-kenvil':'https://static.wikia.nocookie.net/inazuma-eleven/images/1/19/%28E%29_Hiruma_Kenichi_sprite.png/revision/latest?cb=20230628141703',
-  'epsilon-mole':'https://static.wikia.nocookie.net/inazuma-eleven/images/4/40/%28E%29_Morino_Rumi_sprite.png/revision/latest?cb=20230628142151',
-  'epsilon-fadra':'https://static.wikia.nocookie.net/inazuma-eleven/images/7/7d/%28E%29_Hatou_Torahiko_sprite.png/revision/latest?cb=20230628143716',
-  'epsilon-titan':'https://static.wikia.nocookie.net/inazuma-eleven/images/4/4d/%28E%29_Tanba_Taiji_sprite.png/revision/latest?cb=20230628143103',
-  'epsilon-keison':'https://static.wikia.nocookie.net/inazuma-eleven/images/6/6c/%28E%29_Murata_Keisuke_sprite.png/revision/latest?cb=20230628142651',
-  'epsilon-krypto':'https://static.wikia.nocookie.net/inazuma-eleven/images/2/2a/%28E%29_Kuri_Fuuko_sprite.png/revision/latest?cb=20230628144212',
-  'epsilon-swarm':'https://static.wikia.nocookie.net/inazuma-eleven/images/c/c5/%28E%29_Mureta_Hachirou_sprite.png/revision/latest?cb=20230628144715',
-  'epsilon-macure':'https://static.wikia.nocookie.net/inazuma-eleven/images/9/90/%28E%29_Sumeragi_Maki_sprite.png/revision/latest?cb=20230628145023',
-  'epsilon-metron':'https://static.wikia.nocookie.net/inazuma-eleven/images/9/93/%28E%29_Mutou_Satoshi_sprite.png/revision/latest?cb=20230628145532',
-  'epsilon-zel':'https://static.wikia.nocookie.net/inazuma-eleven/images/4/43/%28E%29_Segata_Ryuuichirou_sprite.png/revision/latest?cb=20230628150154'
+  'epsilon-desarm':'assets/epsilon/epsilon-desarm.webp',
+  'epsilon-kenvil':'assets/epsilon/epsilon-kenvil.webp',
+  'epsilon-mole':'assets/epsilon/epsilon-mole.webp',
+  'epsilon-fadra':'assets/epsilon/epsilon-fadra.webp',
+  'epsilon-titan':'assets/epsilon/epsilon-titan.webp',
+  'epsilon-keison':'assets/epsilon/epsilon-keison.webp',
+  'epsilon-krypto':'assets/epsilon/epsilon-krypto.webp',
+  'epsilon-swarm':'assets/epsilon/epsilon-swarm.webp',
+  'epsilon-macure':'assets/epsilon/epsilon-macure.webp',
+  'epsilon-metron':'assets/epsilon/epsilon-metron.webp',
+  'epsilon-zel':'assets/epsilon/epsilon-zel.webp'
 };
 function epsilonPortraitUrl(player){const baseId=Object.keys(EPSILON_PORTRAIT_URLS).find(id=>player?.id===id||player?.id?.startsWith(`${id}-`));return baseId?EPSILON_PORTRAIT_URLS[baseId]:null}
 const TEAM_PORTRAIT_FILES={
+ 'hakuren-manbe':'assets/hakuren/hakuren-manbe.webp','hakuren-hakoda':'assets/hakuren/hakuren-hakoda.webp','hakuren-matoro':'assets/hakuren/hakuren-matoro.webp','hakuren-mabuka':'assets/hakuren/hakuren-mabuka.webp','hakuren-seiya':'assets/hakuren/hakuren-seiya.webp','hakuren-konko':'assets/hakuren/hakuren-konko.webp','hakuren-mafuru':'assets/hakuren/hakuren-mafuru.webp','hakuren-rebun':'assets/hakuren/hakuren-rebun.webp','hakuren-fubuki':'assets/hakuren/hakuren-fubuki.webp','hakuren-retsuto':'assets/hakuren/hakuren-retsuto.webp','hakuren-kitami':'assets/hakuren/hakuren-kitami.webp',
  'dd-beluga':'assets/diamond-dust/dd-beluga.webp','dd-arkew':'assets/diamond-dust/dd-arkew.webp','dd-clear':'assets/diamond-dust/dd-clear.webp','dd-gocker':'assets/diamond-dust/dd-gocker.webp','dd-icer':'assets/diamond-dust/dd-icer.webp','dd-balen':'assets/diamond-dust/dd-balen.webp','dd-droll':'assets/diamond-dust/dd-droll.webp','dd-rhine':'assets/diamond-dust/dd-rhine.webp','dd-gazelle':'assets/diamond-dust/dd-gazelle.webp','dd-blown':'assets/diamond-dust/dd-blown.webp','dd-frost':'assets/diamond-dust/dd-frost.webp',
  'prom-grent':'assets/prominence/prom-grent.webp','prom-baller':'assets/prominence/prom-baller.webp','prom-balcke':'assets/prominence/prom-balcke.webp','prom-seats':'assets/prominence/prom-seats.webp','prom-bomber':'assets/prominence/prom-bomber.webp','prom-heat':'assets/prominence/prom-heat.webp','prom-lean':'assets/prominence/prom-lean.webp','prom-bountine':'assets/prominence/prom-bountine.webp','prom-torch':'assets/prominence/prom-torch.webp','prom-sidern':'assets/prominence/prom-sidern.webp','prom-neppten':'assets/prominence/prom-neppten.webp',
  'chaos-grent':'assets/chaos/chaos-grent.webp','chaos-gocker':'assets/chaos/chaos-gocker.webp','chaos-bomber':'assets/chaos/chaos-bomber.webp','chaos-clear':'assets/chaos/chaos-clear.webp','chaos-baller':'assets/chaos/chaos-baller.webp','chaos-neppten':'assets/chaos/chaos-neppten.webp','chaos-heat':'assets/chaos/chaos-heat.webp','chaos-rhine':'assets/chaos/chaos-rhine.webp','chaos-droll':'assets/chaos/chaos-droll.webp','chaos-torch':'assets/chaos/chaos-torch.webp','chaos-gazelle':'assets/chaos/chaos-gazelle.webp'
