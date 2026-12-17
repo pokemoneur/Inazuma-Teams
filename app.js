@@ -791,9 +791,9 @@ function render(){if(currentView==='home')renderHome();else if(currentView==='co
 document.addEventListener('click',e=>{
   const target=e.target instanceof Element?e.target:e.target?.parentElement;
   if(!target)return;
-  const openNow=target.closest('#pack-open-now');if(openNow){e.preventDefault();openOwnedPack(openNow.dataset.packUid);return}
-  const breakSeal=target.closest('#pack-break-seal');if(breakSeal){e.preventDefault();revealOwnedPack(breakSeal.dataset.packUid);return}
-  const openLater=target.closest('#pack-open-later');if(openLater){e.preventDefault();closeModal();go('collection');toast('Pack saved in My Collection.');return}
+  
+  
+  
   const slide=target.closest('[data-slide-target]');if(slide){const track=document.getElementById(slide.dataset.slideTarget);if(track)track.scrollBy({left:Number(slide.dataset.slideDir||1)*track.clientWidth*.78,behavior:'smooth'});return}
   const authModeButton=e.target.closest('[data-auth-mode]');if(authModeButton&&!activeUser){authMode=authModeButton.dataset.authMode;if(authMode==='signup')authNotice=null;renderAccount();return}
   const resendButton=e.target.closest('[data-auth-resend]');if(resendButton){resendSignupConfirmation(resendButton);return}
