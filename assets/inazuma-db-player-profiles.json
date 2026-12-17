@@ -2434,5 +2434,203 @@
       "power": 85,
       "level": 20
     }
+  },
+  "dd-beluga": {
+    "name": "Beluga",
+    "image": "assets/diamond-dust/dd-beluga.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-arkew": {
+    "name": "Arkew",
+    "image": "assets/diamond-dust/dd-arkew.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-clear": {
+    "name": "Clear",
+    "image": "assets/diamond-dust/dd-clear.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-gocker": {
+    "name": "Gocker",
+    "image": "assets/diamond-dust/dd-gocker.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-icer": {
+    "name": "Icer",
+    "image": "assets/diamond-dust/dd-icer.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-balen": {
+    "name": "Balen",
+    "image": "assets/diamond-dust/dd-balen.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-droll": {
+    "name": "Droll",
+    "image": "assets/diamond-dust/dd-droll.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-rhine": {
+    "name": "Rhine",
+    "image": "assets/diamond-dust/dd-rhine.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-gazelle": {
+    "name": "Gazelle",
+    "image": "assets/diamond-dust/dd-gazelle.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-blown": {
+    "name": "Blown",
+    "image": "assets/diamond-dust/dd-blown.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "dd-frost": {
+    "name": "Frost",
+    "image": "assets/diamond-dust/dd-frost.webp",
+    "game": "ie2",
+    "databaseTeam": "Diamond Dust"
+  },
+  "prom-grent": {
+    "name": "Grent",
+    "image": "assets/prominence/prom-grent.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-baller": {
+    "name": "Baller",
+    "image": "assets/prominence/prom-baller.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-balcke": {
+    "name": "Balcke",
+    "image": "assets/prominence/prom-balcke.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-seats": {
+    "name": "Seats",
+    "image": "assets/prominence/prom-seats.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-bomber": {
+    "name": "Bomber",
+    "image": "assets/prominence/prom-bomber.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-heat": {
+    "name": "Heat",
+    "image": "assets/prominence/prom-heat.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-lean": {
+    "name": "Lean",
+    "image": "assets/prominence/prom-lean.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-bountine": {
+    "name": "Bountine",
+    "image": "assets/prominence/prom-bountine.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-torch": {
+    "name": "Torch",
+    "image": "assets/prominence/prom-torch.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-sidern": {
+    "name": "Sidern",
+    "image": "assets/prominence/prom-sidern.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "prom-neppten": {
+    "name": "Neppten",
+    "image": "assets/prominence/prom-neppten.webp",
+    "game": "ie2",
+    "databaseTeam": "Prominence"
+  },
+  "chaos-grent": {
+    "name": "Grent",
+    "image": "assets/chaos/chaos-grent.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-gocker": {
+    "name": "Gocker",
+    "image": "assets/chaos/chaos-gocker.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-bomber": {
+    "name": "Bomber",
+    "image": "assets/chaos/chaos-bomber.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-clear": {
+    "name": "Clear",
+    "image": "assets/chaos/chaos-clear.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-baller": {
+    "name": "Baller",
+    "image": "assets/chaos/chaos-baller.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-neppten": {
+    "name": "Neppten",
+    "image": "assets/chaos/chaos-neppten.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-heat": {
+    "name": "Heat",
+    "image": "assets/chaos/chaos-heat.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-rhine": {
+    "name": "Rhine",
+    "image": "assets/chaos/chaos-rhine.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-droll": {
+    "name": "Droll",
+    "image": "assets/chaos/chaos-droll.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-torch": {
+    "name": "Torch",
+    "image": "assets/chaos/chaos-torch.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
+  },
+  "chaos-gazelle": {
+    "name": "Gazelle",
+    "image": "assets/chaos/chaos-gazelle.webp",
+    "game": "ie2",
+    "databaseTeam": "Chaos"
   }
 }
