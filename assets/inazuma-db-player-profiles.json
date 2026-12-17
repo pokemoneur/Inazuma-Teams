@@ -2764,5 +2764,47 @@
     "image": "assets/hakuren/hakuren-konko.webp",
     "databaseTeam": "Hakuren",
     "game": "ie2"
+  },
+  "fubuki-atsuya-hakuren": {
+    "image": "assets/fubuki-special/fubuki-atsuya-hakuren.webp",
+    "game": "ie2",
+    "databaseTeam": "Hakuren",
+    "name": "Atsuya Froste"
+  },
+  "fubuki-unstable": {
+    "image": "assets/fubuki-special/fubuki-unstable.webp",
+    "game": "ie2",
+    "databaseTeam": "Raimon",
+    "name": "Shawn Froste · Unstable"
+  },
+  "fubuki-hakuren-perfect": {
+    "image": "assets/fubuki-special/fubuki-hakuren-perfect.webp",
+    "game": "ie2",
+    "databaseTeam": "Hakuren",
+    "name": "Shawn Froste · Perfect"
+  },
+  "fubuki-raimon-finale": {
+    "image": "assets/fubuki-special/fubuki-raimon-finale.webp",
+    "game": "ie2",
+    "databaseTeam": "Raimon",
+    "name": "Shawn Froste · Finale"
+  },
+  "fubuki-raimon-atsuya": {
+    "image": "assets/fubuki-special/fubuki-raimon-atsuya.webp",
+    "game": "ie2",
+    "databaseTeam": "Raimon",
+    "name": "Atsuya Froste"
+  },
+  "fubuki-go-movie": {
+    "image": "assets/fubuki-special/fubuki-go-movie.webp",
+    "game": "ie2",
+    "databaseTeam": "Inazuma Eleven GO Movie",
+    "name": "Shawn Froste · GO Movie"
+  },
+  "fubuki-raimon-regular": {
+    "image": "assets/fubuki-special/fubuki-raimon-regular.webp",
+    "game": "ie2",
+    "databaseTeam": "Raimon",
+    "name": "Shawn Froste"
   }
 }
