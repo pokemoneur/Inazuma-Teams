@@ -349,3 +349,35 @@ Total output lines: 367
 /* Keep animated pack art below hit targets; decorative rays were covering the seal button. */
 .pack-opening-stage>*{pointer-events:none}
 .pack-opening-modal button{position:relative;z-index:3;pointer-events:auto}
+
+/* Pack modals: keep the artwork, copy and actions centered inside the viewport. */
+#modal-root .modal-backdrop{z-index:100;display:grid;place-items:center;overflow-y:auto;padding:clamp(10px,3vh,28px)}
+#modal-root .pack-choice-modal,#modal-root .pack-opening-modal{position:relative;box-sizing:border-box;width:min(500px,calc(100vw - 24px));max-width:100%;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;border-radius:12px;padding:24px clamp(16px,4vw,26px) 22px}
+#modal-root .pack-opening-modal>.modal-close,#modal-root .pack-choice-modal>.modal-close{position:absolute;top:10px;right:10px;margin:0}
+#modal-root .pack-opening-modal>.eyebrow-small{padding-inline:34px;font-size:10px;letter-spacing:.13em}
+#modal-root .pack-opening-modal h2{margin:6px 0 2px;font-size:clamp(25px,6vw,32px);line-height:1.05}
+#modal-root .pack-opening-stage{height:clamp(150px,30dvh,230px);min-height:150px;margin:4px -6px 0;overflow:hidden;isolation:isolate}
+#modal-root .opening-rays{inset:-28%;z-index:0}
+#modal-root .opening-ring,#modal-root .opening-sparks{z-index:1;pointer-events:none}
+#modal-root .opening-pack{z-index:2;width:clamp(96px,25vw,124px);height:clamp(136px,26vh,172px)}
+#modal-root .pack-opening-modal>p{margin:3px 0 10px;font-size:12px}
+#modal-root .pack-opening-modal .opening-action{min-height:44px;margin:4px 0 0;padding:12px 20px;justify-content:center}
+#modal-root .pack-opening-modal>.text-link{display:block;min-height:40px;margin:4px auto 0;padding:11px 16px}
+#modal-root .pack-reveal-modal{width:min(980px,calc(100vw - 24px));padding:24px clamp(12px,3vw,26px);}
+#modal-root .pack-reveal-modal .card-grid{max-height:min(56dvh,520px);overflow-y:auto;overscroll-behavior:contain;padding:5px 5px 12px}
+@media(max-width:600px){
+  #modal-root .modal-backdrop{padding:10px}
+  #modal-root .pack-opening-modal,#modal-root .pack-choice-modal{width:min(440px,calc(100vw - 20px));max-height:calc(100dvh - 20px);padding:19px 16px 14px}
+  #modal-root .pack-opening-stage{height:clamp(140px,25dvh,190px);min-height:140px;margin:0 -4px}
+  #modal-root .opening-pack{height:clamp(120px,22vh,150px)}
+  #modal-root .pack-choice-art{height:clamp(130px,22vh,165px);margin:-19px -16px 14px}
+  #modal-root .pack-opening-modal>p{max-width:34ch;margin:2px auto 8px}
+  #modal-root .pack-reveal-modal{padding:22px 12px 14px}
+  #modal-root .pack-reveal-modal .card-grid{max-height:50dvh;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px auto}
+}
+@media(max-height:650px){
+  #modal-root .pack-opening-modal,#modal-root .pack-choice-modal{padding-top:14px;padding-bottom:10px}
+  #modal-root .pack-opening-stage{height:clamp(118px,26dvh,170px);min-height:118px}
+  #modal-root .opening-pack{height:clamp(106px,21vh,136px)}
+  #modal-root .pack-choice-art{height:128px;margin-top:-14px}
+}
