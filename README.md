@@ -29,6 +29,23 @@ Player reference attributes and portraits come from the official [Level-5 Inazug
 
 Manager and coach ranks, tactic power where Victory Road does not publish a value, and simulation balancing are left for the owner to set.
 
+### Edit all player cards in Notepad (Windows)
+
+The editable [all-player ratings sheet](Inazuma_Teams_All_Player_Ratings.tsv) includes every current player card, each with a unique Player ID, team, season, six stats, and OVR columns. It is tab-separated so Notepad can edit it without importing a CSV. The optional local helper watches the saved file and serves the game on your computer. It does not need an Excel add-in, does not upload the file to a third-party service, and does not store a password or Supabase key.
+
+1. Install Node.js if it is not already installed.
+2. Open `Inazuma_Teams_All_Player_Ratings.tsv` in Notepad. Edit the six stats and OVR values, keeping the first row and tab-separated columns in place.
+3. In PowerShell, run this from the repository folder:
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File ".\Start-Ratings-Sync.ps1"
+   ```
+
+4. Open `http://127.0.0.1:8765`, sign into the game using the account allowed to edit shared ratings, and leave the helper window open.
+5. Save the TSV from Notepad. The local game checks for edits every four seconds, publishes the changed ratings to the shared ratings table, and other signed-in accounts refresh those ratings automatically.
+
+The normal hosted website cannot read files on your computer; use the local address above while the helper is running. The hosted site also supports one-time **Settings → Ratings import** for the shared ratings editor.
+
 [Download the Season 1 hissatsu and tactics power workbook](INAZUMA_TEAMS_HISSATSU_TACTICS_VR_POWER.xlsx). It lists the Victory Road base power and editable simulation power for 248 hissatsu techniques associated by the API with the current Season 1 player pool. The tactics sheet starts with Ghost Lock; its Victory Road power is not published, so the simulation power is blank and the API's separate reference values are shown for context.
 
 ## Languages
@@ -52,4 +69,4 @@ Hakuren and Epsilon have also been added as Season 2 opponents and player cards.
 
 Single-player tournaments support 4- and 8-team knockouts, selected entrants or a randomized draw, and Easy/Medium/Difficult settings. Sixteen- and 32-team sizes remain locked until enough teams are included in a selected pool. Football Frontier Season 1 is playable; Aliea Academy Season 2 and Season 3 custom events remain locked until their full team sets are in the game. Online tournaments, Leagues, and the separate Teams mode are currently locked.
 
-A dedicated sign-in/sign-up gate appears before the game and requires an authenticated Supabase session to access club pages. It supports email/password registration, confirmation links, sign-in, and sign-out when configured. Create a dedicated Supabase project, enable email sign-up and **Confirm email**, and set the Site URL plus allowed redirect URL to the deployed app address. Run [`supabase/schema.sql`](supabase/schema.sql) in that project's SQL Editor to create the account-owned game-save table and row-level security policies. Then put the project's URL and public anon/publishable key in `auth-config.js`. Never put a `service_role` or secret key there. The app caches saves locally and syncs them to the signed-in user's `game_saves` row. Supabase's hosted test mailer may be restricted; use a custom SMTP provider to send to arbitrary addresses. See the [Supabase sign-up reference](https://supabase.com/docs/reference/javascript/auth-signup), [email confirmation guidance](https://supabase.com/docs/guides/auth/auth-email-templates), and [redirect URL setup](https://supabase.com/docs/guides/auth/redirect-urls). Until configured, the form stays disabled and sends no credentials.
+A dedicated sign-in/sign-up gate appears before the game and requires an authenticated Supabase session to access club pages. It supports email/password registration, confirmation links, sign-in, and sign-out when configured. Create a dedicated Supabase project, enable email sign-up and **Confirm email**, and set the Site URL plus allowed redirect URL to the deployed app address. Run [`supabase/schema.sql`](supabase/schema.sql) in that project's SQL Editor to create account-owned game saves, then run [`supabase/shared_player_ratings.sql`](supabase/shared_player_ratings.sql) to create the game-wide player rating table and access policies. Add the rating editor account's sign-in email to `shared_rating_editors` using the seed statement at the end of that SQL file. All authenticated accounts can read the shared ratings; only the designated editor can publish changes. Coins, packs, squads, and match progress remain account-specific. Then put the project's URL and public anon/publishable key in `auth-config.js`. Never put a `service_role` or secret key there. Supabase's hosted test mailer may be restricted; use a custom SMTP provider to send to arbitrary addresses. See the [Supabase sign-up reference](https://supabase.com/docs/reference/javascript/auth-signup), [email confirmation guidance](https://supabase.com/docs/guides/auth/auth-email-templates), and [redirect URL setup](https://supabase.com/docs/guides/auth/redirect-urls). Until configured, the form stays disabled and sends no credentials.
