@@ -425,7 +425,7 @@ function migrateState(){
   state.teams=state.teams.map(t=>({...t,moves:(t.moves||[]).map(uid=>removedMoveUids.has(uid)?null:uid)}));
   const validPlayerUids=new Set(state.cards.filter(c=>c.type==='player').map(c=>c.uid));
   state.teams=state.teams.map(t=>({...t,squad:Object.fromEntries(Object.entries(t.squad||{}).filter(([,uid])=>validPlayerUids.has(uid)))}));
-  if(!savedHadOwnedPacks)state.ownedPacks=hasSavedState?[]:starterPacks();if(!Array.isArray(state.ownedPacks))state.ownedPacks=[];
+  if(!savedHadOwnedPacks)state.ownedPacks=hasSavedState?[]:starterPacks();if(!Array.isArray(state.ownedPacks))state.ownedPacks=[];const seenPackUids=new Set();let repairedPackUid=false;state.ownedPacks=state.ownedPacks.map((pack,i)=>{const item=pack&&typeof pack==='object'?{...pack}:{};let uid=typeof item.uid==='string'?item.uid.trim():'';if(!uid||seenPackUids.has(uid)){uid=`recovered-pack-${Date.now().toString(36)}-${i}-${Math.random().toString(36).slice(2,8)}`;repairedPackUid=true}seenPackUids.add(uid);item.uid=uid;if(!PACKS[item.type])item.type='bronze';return item});if(repairedPackUid)needsSave=true;
   for(let i=0;i<(Number(state.freePacks)||0);i++)state.ownedPacks.push({uid:`legacy-pack-${i}-${Math.random().toString(36).slice(2,7)}`,type:'bronze',source:'gift'});
   state.freePacks=0;
   state.activeTeam=Math.max(0,Math.min(2,Number(state.activeTeam)||0));
