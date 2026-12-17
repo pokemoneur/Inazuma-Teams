@@ -2706,10 +2706,17 @@
     "game": "ie2"
   },
   "hakuren-fubuki": {
-    "name": "Fubuki Shirou",
-    "image": "assets/hakuren/hakuren-fubuki.webp",
+    "name": "Shawn Froste",
     "databaseTeam": "Hakuren",
-    "game": "ie2"
+    "game": "ie2",
+    "image": "assets/hakuren/hakuren-fubuki.webp",
+    "position": "DF",
+    "rating": 70,
+    "move": {
+      "power": 60,
+      "type": "DEFF",
+      "name": "Ice Ground"
+    }
   },
   "hakuren-rebun": {
     "name": "Sorano Rebun",
@@ -2766,45 +2773,111 @@
     "game": "ie2"
   },
   "fubuki-atsuya-hakuren": {
-    "image": "assets/fubuki-special/fubuki-atsuya-hakuren.webp",
-    "game": "ie2",
+    "name": "Atsuya Froste",
     "databaseTeam": "Hakuren",
-    "name": "Atsuya Froste"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-atsuya-hakuren.webp",
+    "position": "FW",
+    "rating": 72,
+    "move": {
+      "power": 60,
+      "type": "SHOT",
+      "name": "Eternal Blizzard"
+    }
   },
   "fubuki-unstable": {
-    "image": "assets/fubuki-special/fubuki-unstable.webp",
-    "game": "ie2",
+    "name": "Shawn Froste · Unstable",
     "databaseTeam": "Raimon",
-    "name": "Shawn Froste · Unstable"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-unstable.webp",
+    "position": "FW",
+    "rating": 75,
+    "move": {
+      "power": 60,
+      "type": "SHOT",
+      "name": "Eternal Blizzard"
+    },
+    "special": "Shining Emerald"
   },
   "fubuki-hakuren-perfect": {
-    "image": "assets/fubuki-special/fubuki-hakuren-perfect.webp",
-    "game": "ie2",
+    "name": "Shawn Froste · Perfect (Attack)",
     "databaseTeam": "Hakuren",
-    "name": "Shawn Froste · Perfect"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-hakuren-perfect.webp",
+    "position": "FW",
+    "rating": 85,
+    "move": {
+      "power": 70,
+      "type": "SHOT",
+      "name": "Wolf Legend"
+    },
+    "special": "Shining Sapphire"
   },
   "fubuki-raimon-finale": {
-    "image": "assets/fubuki-special/fubuki-raimon-finale.webp",
-    "game": "ie2",
+    "name": "Shawn Froste · Finale",
     "databaseTeam": "Raimon",
-    "name": "Shawn Froste · Finale"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-raimon-finale.webp",
+    "position": "FW",
+    "rating": 80,
+    "move": {
+      "power": 70,
+      "type": "SHOT",
+      "name": "Wolf Legend"
+    }
   },
   "fubuki-raimon-atsuya": {
-    "image": "assets/fubuki-special/fubuki-raimon-atsuya.webp",
-    "game": "ie2",
+    "name": "Atsuya Froste",
     "databaseTeam": "Raimon",
-    "name": "Atsuya Froste"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-raimon-atsuya.webp",
+    "position": "FW",
+    "rating": 77,
+    "move": {
+      "power": 60,
+      "type": "SHOT",
+      "name": "Eternal Blizzard"
+    }
   },
   "fubuki-go-movie": {
-    "image": "assets/fubuki-special/fubuki-go-movie.webp",
-    "game": "ie2",
+    "name": "Shawn Froste · GO Movie",
     "databaseTeam": "Inazuma Eleven GO Movie",
-    "name": "Shawn Froste · GO Movie"
+    "game": "go-movie",
+    "image": "assets/fubuki-special/fubuki-go-movie.webp",
+    "position": "FW",
+    "rating": 90,
+    "move": {
+      "power": 60,
+      "type": "SHOT",
+      "name": "Eternal Blizzard V3"
+    },
+    "special": "Shining Emerald"
   },
   "fubuki-raimon-regular": {
-    "image": "assets/fubuki-special/fubuki-raimon-regular.webp",
-    "game": "ie2",
+    "name": "Shawn Froste",
     "databaseTeam": "Raimon",
-    "name": "Shawn Froste"
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-raimon-regular.webp",
+    "position": "DF",
+    "rating": 75,
+    "move": {
+      "power": 60,
+      "type": "DEFF",
+      "name": "Ice Ground"
+    }
+  },
+  "fubuki-hakuren-perfect-defense": {
+    "name": "Shawn Froste · Perfect (Defense)",
+    "databaseTeam": "Hakuren",
+    "game": "ie2",
+    "image": "assets/fubuki-special/fubuki-hakuren-perfect.webp",
+    "position": "DF",
+    "rating": 85,
+    "move": {
+      "power": 60,
+      "type": "DEFF",
+      "name": "Ice Ground"
+    },
+    "special": "Shining Sapphire"
   }
 }
