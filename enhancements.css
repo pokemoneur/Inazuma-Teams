@@ -499,6 +499,38 @@ Total output lines: 367
 @media(max-width:760px){.pitch{height:430px}.pitch-slots{inset:10px 3%}.formation-slot.filled{width:56px;height:76px}.formation-slot.filled .slot-card-mini{width:52px;height:74px}.formation-slot.filled .player-card.compact{padding:4px}.formation-slot.filled .player-card.compact .card-rating b{font-size:15px}.formation-slot.filled .player-card.compact .card-copy b{font-size:7px}.player-card:not(.compact).gold,.player-card:not(.compact).platinum,.player-card:not(.compact).diamond,.player-card:not(.compact).special-card{grid-template-rows:34px minmax(140px,1fr) 38px 55px 23px}}
 @media(prefers-reduced-motion:reduce){.formation-slot.filled .player-card.compact .card-foil,.player-card:not(.compact) .card-foil{animation:none!important}}
 
+/* Hakuren Wolf Legend: premium full-art finish, isolated to Shawn's Hakuren attack card. */
+.player-card.wolf-legend-full-art:not(.compact){--tier-glow:#b8eaff;background:linear-gradient(145deg,#effaff 0%,#6aa8e8 28%,#324b9d 66%,#10152d 100%);box-shadow:0 20px 46px #000b,inset 0 0 0 2px #f7fdff,inset 0 0 0 5px #93d9ff,0 0 42px #71caffaa}
+.player-card.wolf-legend-full-art:not(.compact)::before{background:repeating-linear-gradient(128deg,transparent 0 20px,#e6fbff35 21px 22px,transparent 23px 43px),radial-gradient(ellipse at 50% 32%,#b5eaff52,transparent 58%),linear-gradient(118deg,#fff8,transparent 18%,#8fe6ff18 49%,transparent 73%,#fff5);z-index:2;mix-blend-mode:screen}
+.player-card.wolf-legend-full-art:not(.compact)::after{height:48%;background:linear-gradient(180deg,transparent,#08122c66 86%)}
+.player-card.wolf-legend-full-art:not(.compact):not(.full-card) .player-art-wrap{position:absolute;top:12%;left:7%;right:7%;width:auto;height:45%;overflow:hidden;border:1px solid #e8faff9c;border-radius:12px;background:linear-gradient(145deg,#152344,#426fae 54%,#121b3b);box-shadow:0 0 0 2px #bdeaff66,inset 0 0 28px #d9faff38,0 0 22px #68c7ff8c}
+.player-card.wolf-legend-full-art:not(.compact) .player-art{object-fit:cover;object-position:center center;filter:saturate(1.12) contrast(1.06)}
+.player-card.wolf-legend-full-art:not(.compact) .card-foil{z-index:4;opacity:.76;background:linear-gradient(116deg,transparent 0 18%,#fff9 28%,#7fe4ff9c 33%,#d1aaff7d 39%,#fff59b88 44%,transparent 53%);background-size:230% 100%;animation:full-art-holo 5.2s ease-in-out infinite}
+.player-card.wolf-legend-full-art:not(.compact) .card-head,.player-card.wolf-legend-full-art:not(.compact) .card-copy,.player-card.wolf-legend-full-art:not(.compact) .card-stats-grid,.player-card.wolf-legend-full-art:not(.compact) .card-bottom{z-index:5}
+.player-card.wolf-legend-full-art:not(.compact):not(.full-card) .card-copy{position:absolute;top:58%;color:#fff;text-shadow:0 2px 6px #0a163a}
+.player-card.wolf-legend-full-art:not(.compact) .card-copy span{color:#eaf8ff}
+.full-card-layout .player-card.wolf-legend-full-art .player-art-wrap{position:relative;inset:auto;width:auto;height:auto;min-height:0;grid-row:2}
+.full-card-layout .player-card.wolf-legend-full-art .card-copy{position:relative;inset:auto;width:auto;color:#fff}
+.player-card.wolf-legend-full-art.compact .player-art{object-fit:contain;object-position:center bottom}
+@media(prefers-reduced-motion:reduce){.player-card.wolf-legend-full-art .card-foil{animation:none!important}}
+
+/* User-supplied full-bleed art variants keep the regular card stats and labels readable. */
+.player-card.premium-art-card{color:#fff!important;background-color:#10182b!important;background-image:linear-gradient(180deg,#07142618 0%,#07142608 43%,#0714269c 59%,#071426f2 100%),var(--full-art-image)!important;background-size:100% 100%,cover!important;background-position:center,center 28%!important;background-repeat:no-repeat!important;box-shadow:0 18px 42px #000b,inset 0 0 0 2px #fff,inset 0 0 0 5px #fff7,0 0 34px #90cfff77}
+.player-card.premium-art-card::before{z-index:1;background:linear-gradient(135deg,#fff3,transparent 28%,#fff1 58%,transparent 75%,#fff4);mix-blend-mode:screen}
+.player-card.premium-art-card::after{z-index:2;height:52%;background:linear-gradient(180deg,transparent 0%,#07142642 38%,#071426d9 100%)}
+.player-card.premium-art-card .player-art-wrap{visibility:hidden}
+.player-card.premium-art-card .card-head,.player-card.premium-art-card .card-copy,.player-card.premium-art-card .card-stats-grid,.player-card.premium-art-card .card-bottom{z-index:5;color:#fff;text-shadow:0 2px 6px #000b}
+.player-card.premium-art-card .card-rating,.player-card.premium-art-card .card-pos-box,.player-card.premium-art-card .card-crest{filter:drop-shadow(0 2px 5px #000d)}
+.player-card.premium-art-card .card-copy{padding:6px 8px;border:1px solid #ffffff55;border-radius:6px;background:#071426bf;backdrop-filter:blur(5px)}
+.player-card.premium-art-card .card-copy span{color:#eaf7ff;opacity:.95}
+.player-card.premium-art-card .card-stats-grid{padding:8px 9px;border:1px solid #ffffff54;border-radius:7px;background:#071426d9;backdrop-filter:blur(6px)}
+.player-card.premium-art-card .card-stat-cell span{color:#d8eaff;opacity:1}
+.player-card.premium-art-card .card-stat-cell b,.player-card.premium-art-card .card-rating b{color:#fff;text-shadow:0 0 9px #8bdcffb5}
+.player-card.premium-art-card .card-bottom{padding:6px 7px;border:1px solid #ffffff45;border-radius:5px;background:#071426d9;backdrop-filter:blur(5px)}
+.player-card.premium-art-card .card-bottom small{color:#eaf7ff;opacity:.95}
+.player-card.premium-art-card .card-foil{z-index:4;opacity:.58;background:linear-gradient(118deg,transparent 0 19%,#fff9 29%,#86e7ff8f 34%,#f0aaff78 39%,#fff69678 44%,transparent 54%);background-size:230% 100%;animation:full-art-holo 5.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.player-card.premium-art-card .card-foil{animation:none!important}}
+
 /* Expanded card portraits get a tall, uncropped stage so the torso stays visible. */
 .card-detail-modal>.full-card-layout{width:min(360px,84vw)}
 .full-card-layout .player-card:not(.compact){width:100%;min-height:500px;max-height:560px;aspect-ratio:.72;grid-template-rows:40px minmax(230px,1fr) 46px 62px 25px;gap:5px;padding:20px 14px 11px}
