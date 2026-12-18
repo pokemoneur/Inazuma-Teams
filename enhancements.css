@@ -452,6 +452,62 @@ Total output lines: 367
 @media(max-width:760px){.player-card:not(.compact){min-height:315px;max-height:390px;grid-template-rows:34px minmax(128px,1fr) 38px 55px 23px;padding:13px 10px 9px}.formation-slot.filled{width:60px;height:68px}.field-player-portrait{width:40px;height:42px}.field-player-chip b{font-size:8px}.field-player-chip small{font-size:6px}.pitch:before{background:linear-gradient(90deg,transparent 49.7%,#ecffd66b 49.9% 50.1%,transparent 50.3%),radial-gradient(circle at center,transparent 0 42px,#ecffd65c 43px 44px,transparent 45px),radial-gradient(circle at center,#ecffd68a 0 2px,transparent 3px),linear-gradient(90deg,transparent 15%,#ecffd64a 15.1% 15.25%,transparent 15.35% 84.65%,#ecffd64a 84.75% 84.9%,transparent 85%)}}
 @media(prefers-reduced-motion:reduce){.player-card .card-foil,.pack-card,.pack-visual:after,.pack-art,.pack-choice-art:before,.pack-choice-foil,.opening-pack{animation:none!important;transition:none!important}}
 
+/* Formation cards stay collectible-looking and remain usable as drag sources. */
+.formation-slot.filled{width:70px;height:94px;border:0;background:transparent;overflow:visible}
+.pitch{height:500px}
+.pitch-slots{inset:10px 12%}
+.formation-slot.filled .slot-card-mini{width:66px;height:92px;transform:none;transform-origin:center;cursor:grab}
+.formation-slot.filled .slot-card-mini:active{cursor:grabbing}
+.formation-slot.filled .player-card.compact{width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto;padding:5px;border:1px solid #fff9;box-shadow:0 6px 15px #000b,inset 0 0 0 2px #ffffff66,inset 0 0 0 4px #17243399}
+.formation-slot.filled .player-card.compact .card-head{z-index:4}
+.formation-slot.filled .player-card.compact .card-rating b{font-size:17px}
+.formation-slot.filled .player-card.compact .card-rating span{font-size:6px}
+.formation-slot.filled .player-card.compact .card-crest{width:13px;height:15px;font-size:8px}
+.formation-slot.filled .player-card.compact .player-art-wrap{top:13%;height:55%;left:4%;right:4%;overflow:hidden;mask-image:none;-webkit-mask-image:none}
+.formation-slot.filled .player-card.compact .player-art{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 3px 4px #07101cbb) saturate(1.12) contrast(1.04);transform:scale(1.08);transform-origin:center bottom}
+.formation-slot.filled .player-card.compact .card-copy{top:70%;left:3px;right:3px;text-align:center;text-shadow:0 1px 3px #fff9}
+.formation-slot.filled .player-card.compact .card-copy b{font-size:8px;line-height:1;text-align:center}
+.formation-slot.filled .player-card.compact .card-copy span,.formation-slot.filled .player-card.compact .card-stats-grid,.formation-slot.filled .player-card.compact .card-bottom,.formation-slot.filled .player-card.compact .card-stat-pending{display:none}
+.formation-slot.filled .player-card.compact::before{z-index:0;opacity:.85;background:repeating-linear-gradient(135deg,transparent 0 10px,#ffffff27 11px 12px,transparent 13px 22px),radial-gradient(ellipse at 75% 20%,#fff8,transparent 42%)}
+.formation-slot.filled .player-card.compact::after{inset:0;height:auto;z-index:1;background:linear-gradient(180deg,transparent 35%,#07132112 50%,#081321bd 100%),linear-gradient(120deg,transparent 24%,#ffffff38 32%,transparent 40%);opacity:.86;pointer-events:none}
+.formation-slot.filled .player-card.compact .card-foil{position:absolute;inset:0;z-index:2;opacity:.65;mix-blend-mode:screen;background:linear-gradient(115deg,transparent 19%,#ffffffa6 28%,#80edff70 31%,#f2a4ff64 35%,transparent 43%);background-size:230% 100%;animation:formation-card-holo 4.2s ease-in-out infinite;pointer-events:none}
+.formation-slot.filled .player-card.compact.gold{--field-foil:#ffe58a;box-shadow:0 0 0 1px #fff8,0 0 10px #ffc84d8a,inset 0 0 0 2px #fff9,inset 0 0 0 4px #e6a843}
+.formation-slot.filled .player-card.compact.platinum{--field-foil:#d8ffff;box-shadow:0 0 0 1px #fff,0 0 12px #aeeaff99,inset 0 0 0 2px #fff,inset 0 0 0 4px #bde2ed}
+.formation-slot.filled .player-card.compact.diamond{--field-foil:#d5c7ff;box-shadow:0 0 0 1px #fff,0 0 13px #b99cffaa,inset 0 0 0 2px #fff,inset 0 0 0 4px #a495e7}
+.formation-slot.filled .player-card.compact.special-ruby{--field-foil:#ff6f97;box-shadow:0 0 0 1px #fff,0 0 14px #ff3f76bb,inset 0 0 0 2px #fff,inset 0 0 0 4px #f7678d}
+.formation-slot.filled .player-card.compact.special-sapphire{--field-foil:#62d8ff;box-shadow:0 0 0 1px #fff,0 0 14px #39baffbb,inset 0 0 0 2px #fff,inset 0 0 0 4px #79c7ff}
+.formation-slot.filled .player-card.compact.special-emerald{--field-foil:#6dffc1;box-shadow:0 0 0 1px #fff,0 0 14px #31e694bb,inset 0 0 0 2px #fff,inset 0 0 0 4px #68e4a0}
+.formation-slot.filled .player-card.compact.special-card .card-copy{color:#fff;text-shadow:0 1px 5px #061326}
+.formation-slot.filled .player-card.compact.special-card .card-copy b{background:#0715269c;padding:3px 2px;border-radius:3px}
+.formation-slot.filled .player-card.compact.is-dragging{opacity:.55;scale:.96}
+.formation-slot.filled.drop-target .player-card.compact{outline:2px solid #efff9d;outline-offset:3px;filter:brightness(1.2)}
+
+/* Rare faces get a bigger portrait stage and richer full-art foil treatment. */
+.player-card:not(.compact).gold,.player-card:not(.compact).platinum,.player-card:not(.compact).diamond,.player-card:not(.compact).special-card{grid-template-rows:34px minmax(170px,1fr) 40px 58px 24px}
+.player-card:not(.compact).gold .player-art-wrap,.player-card:not(.compact).platinum .player-art-wrap,.player-card:not(.compact).diamond .player-art-wrap,.player-card:not(.compact).special-card .player-art-wrap{background:radial-gradient(ellipse at 50% 57%,#ffffff75,transparent 68%),linear-gradient(180deg,#ffffff22,transparent 72%);box-shadow:inset 0 -18px 24px #ffffff10}
+.player-card:not(.compact).gold .card-foil,.player-card:not(.compact).platinum .card-foil,.player-card:not(.compact).diamond .card-foil,.player-card:not(.compact).special-card .card-foil{opacity:.82;background:linear-gradient(112deg,transparent 0 20%,#ffffffa0 29%,#8fe9ff86 33%,#f5c2ff83 38%,#ffe78386 43%,transparent 52%);background-size:240% 100%;animation:full-art-holo 6s ease-in-out infinite}
+.player-card:not(.compact).gold::before,.player-card:not(.compact).platinum::before,.player-card:not(.compact).diamond::before,.player-card:not(.compact).special-card::before{background:repeating-linear-gradient(132deg,transparent 0 25px,#ffffff24 26px 27px,transparent 28px 51px),radial-gradient(ellipse at 75% 12%,#fff9,transparent 40%),linear-gradient(115deg,#ffffff42,transparent 20%,#ffffff13 49%,transparent 76%,#ffffff48)}
+.player-card:not(.compact).gold{--tier-glow:#ffe292;background:linear-gradient(145deg,#fffbe9 0%,#f7d66e 25%,#bd7b24 66%,#4a2d28 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #f5d875,0 0 27px #f2bd4b66}
+.player-card:not(.compact).platinum{--tier-glow:#f2ffff;background:linear-gradient(145deg,#fff 0%,#eefaff 24%,#9dc8d9 61%,#364d74 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #e5ffff,0 0 29px #aeeaff77}
+.player-card:not(.compact).diamond{--tier-glow:#d5c7ff;background:linear-gradient(145deg,#fff 0%,#d9d3ff 24%,#8b7bda 62%,#29234f 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #d5c7ff,0 0 31px #a58aff80}
+.player-card:not(.compact).special-ruby{background:linear-gradient(145deg,#fff0f3 0%,#ed6f90 24%,#a52049 61%,#291023 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #ff91ad,0 0 34px #ff477788}
+.player-card:not(.compact).special-sapphire{background:linear-gradient(145deg,#f3fbff 0%,#73bded 24%,#3658b1 61%,#131832 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #90dcff,0 0 34px #4fc4ff88}
+.player-card:not(.compact).special-emerald{background:linear-gradient(145deg,#edfff4 0%,#5bd395 24%,#0b8057 61%,#0c292b 100%);box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px #8df2b3,0 0 34px #31e99588}
+.player-card:not(.compact).limited-edition{box-shadow:0 18px 42px #000a,inset 0 0 0 2px #fff,inset 0 0 0 5px var(--tier-glow),0 0 34px color-mix(in srgb,var(--tier-glow) 58%,transparent)}
+@keyframes formation-card-holo{0%,100%{background-position:140% 0;opacity:.32}50%{background-position:-80% 0;opacity:.9}}
+@keyframes full-art-holo{0%,100%{background-position:140% 0;filter:hue-rotate(0)}50%{background-position:-80% 0;filter:hue-rotate(20deg)}}
+@media(max-width:760px){.pitch{height:430px}.pitch-slots{inset:10px 3%}.formation-slot.filled{width:56px;height:76px}.formation-slot.filled .slot-card-mini{width:52px;height:74px}.formation-slot.filled .player-card.compact{padding:4px}.formation-slot.filled .player-card.compact .card-rating b{font-size:15px}.formation-slot.filled .player-card.compact .card-copy b{font-size:7px}.player-card:not(.compact).gold,.player-card:not(.compact).platinum,.player-card:not(.compact).diamond,.player-card:not(.compact).special-card{grid-template-rows:34px minmax(140px,1fr) 38px 55px 23px}}
+@media(prefers-reduced-motion:reduce){.formation-slot.filled .player-card.compact .card-foil,.player-card:not(.compact) .card-foil{animation:none!important}}
+
+/* Expanded card portraits get a tall, uncropped stage so the torso stays visible. */
+.card-detail-modal>.full-card-layout{width:min(360px,84vw)}
+.full-card-layout .player-card:not(.compact){width:100%;min-height:500px;max-height:560px;aspect-ratio:.72;grid-template-rows:40px minmax(230px,1fr) 46px 62px 25px;gap:5px;padding:20px 14px 11px}
+.full-card-layout .player-card:not(.compact) .player-art-wrap{min-height:0;overflow:hidden;border-radius:44% 44% 8px 8px;background:radial-gradient(ellipse at 50% 56%,#ffffff8c,transparent 71%);mask-image:none;-webkit-mask-image:none}
+.full-card-layout .player-card:not(.compact) .player-art{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center bottom;transform:none;filter:drop-shadow(0 10px 9px #1119) saturate(1.08) contrast(1.03)}
+.full-card-layout .player-card:not(.compact).gold,.full-card-layout .player-card:not(.compact).platinum,.full-card-layout .player-card:not(.compact).diamond,.full-card-layout .player-card:not(.compact).special-card{grid-template-rows:38px minmax(250px,1fr) 46px 62px 25px}
+@media(max-width:700px){.card-detail-modal>.full-card-layout{width:min(330px,84vw)}.full-card-layout .player-card:not(.compact){min-height:470px;max-height:520px;grid-template-rows:36px minmax(205px,1fr) 43px 58px 24px;padding:18px 12px 10px}.full-card-layout .player-card:not(.compact).gold,.full-card-layout .player-card:not(.compact).platinum,.full-card-layout .player-card:not(.compact).diamond,.full-card-layout .player-card:not(.compact).special-card{grid-template-rows:36px minmax(225px,1fr) 43px 58px 24px}}
+@media(max-width:430px){.card-detail-modal>.full-card-layout{width:min(290px,82vw)}.full-card-layout .player-card:not(.compact){min-height:440px;max-height:485px;grid-template-rows:34px minmax(185px,1fr) 41px 55px 23px;padding:17px 10px 9px}.full-card-layout .player-card:not(.compact).gold,.full-card-layout .player-card:not(.compact).platinum,.full-card-layout .player-card:not(.compact).diamond,.full-card-layout .player-card:not(.compact).special-card{grid-template-rows:34px minmax(205px,1fr) 41px 55px 23px}}
+
 /* Pack modals: keep the artwork, copy and actions centered inside the viewport. */
 #modal-root .modal-backdrop{z-index:100;display:grid;place-items:center;overflow-y:auto;padding:clamp(10px,3vh,28px)}
 #modal-root .pack-choice-modal,#modal-root .pack-opening-modal{position:relative;box-sizing:border-box;width:min(500px,calc(100vw - 24px));max-width:100%;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;border-radius:12px;padding:24px clamp(16px,4vw,26px) 22px}
