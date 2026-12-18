@@ -592,3 +592,45 @@ Total output lines: 367
   #modal-root .opening-pack{height:clamp(106px,21vh,136px)}
   #modal-root .pack-choice-art{height:128px;margin-top:-14px}
 }
+
+/* Manager display preference — easy to revisit or restore after feedback.
+   Rollback: remove this block. It restores card panels, field duplicate counts,
+   and the regular portrait layer on the Shawn full-art profile. */
+/* Special-card names and stats remain legible directly over the card artwork. */
+.player-card.special-card .card-copy,
+.player-card.premium-art-card .card-copy {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  text-shadow: 0 2px 4px #07111de8, 0 0 8px #07111dcc !important;
+}
+.player-card.special-card .card-stats-grid,
+.player-card.premium-art-card .card-stats-grid {
+  padding: 5px 0 0 !important;
+  border: 0 !important;
+  border-top: 1px solid #ffffff70 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  text-shadow: 0 2px 4px #07111de8, 0 0 8px #07111dcc;
+}
+.player-card.special-card .card-stat-cell span,
+.player-card.premium-art-card .card-stat-cell span,
+.player-card.special-card .card-stat-cell b,
+.player-card.premium-art-card .card-stat-cell b {
+  color: #fff !important;
+  text-shadow: 0 2px 4px #07111de8, 0 0 8px #07111dcc !important;
+}
+/* The full-art image is the only Shawn artwork in this card; hide his old portrait layer. */
+.player-card.premium-art-card .player-art-wrap {
+  display: none !important;
+  visibility: hidden !important;
+}
+/* Duplicate ownership stays in the collection; suppress only the field badge. */
+.pitch .formation-slot .duplicate-dot {
+  display: none !important;
+}
