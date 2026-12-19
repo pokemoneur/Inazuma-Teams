@@ -499,6 +499,17 @@ Total output lines: 367
 @media(max-width:760px){.pitch{height:430px}.pitch-slots{inset:10px 3%}.formation-slot.filled{width:56px;height:76px}.formation-slot.filled .slot-card-mini{width:52px;height:74px}.formation-slot.filled .player-card.compact{padding:4px}.formation-slot.filled .player-card.compact .card-rating b{font-size:15px}.formation-slot.filled .player-card.compact .card-copy b{font-size:7px}.player-card:not(.compact).gold,.player-card:not(.compact).platinum,.player-card:not(.compact).diamond,.player-card:not(.compact).special-card{grid-template-rows:34px minmax(140px,1fr) 38px 55px 23px}}
 @media(prefers-reduced-motion:reduce){.formation-slot.filled .player-card.compact .card-foil,.player-card:not(.compact) .card-foil{animation:none!important}}
 
+/* Touch friendly squad assignment: select a bench copy, then tap a pitch slot. */
+.bench-card{position:relative;flex:none;touch-action:pan-x}
+.bench-select-btn{position:absolute;z-index:8;top:3px;right:3px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:2px solid #eaffab;border-radius:50%;background:#10252ded;color:#eaffab;font:900 23px/1 var(--font);box-shadow:0 2px 8px #0009;touch-action:manipulation}
+.bench-select-btn.active,.bench-card.selected-for-field .bench-select-btn{background:#d9f572;color:#14221b;box-shadow:0 0 0 3px #d9f57255,0 2px 8px #0009}
+.bench-card.selected-for-field .player-card{outline:2px solid #d9f572;outline-offset:2px}
+.formation-slot.filled{position:relative}
+.field-remove-btn{position:absolute;z-index:9;top:-8px;right:-8px;display:grid;place-items:center;width:25px;height:25px;padding:0;border:1px solid #ffd8d8;border-radius:50%;background:#a82f46;color:#fff;font:800 17px/1 var(--font);box-shadow:0 2px 7px #0009;touch-action:manipulation}
+.bench-mobile-hint{display:none;margin:-5px 0 8px;color:#c5d58b}
+.formation-slot[data-slot]{touch-action:manipulation}
+@media(max-width:760px){.bench-mobile-hint{display:block}.bench-select-btn{width:38px;height:38px;top:2px;right:2px;font-size:26px}.formation-slot:not(.filled){min-width:40px;min-height:58px}.formation-slot.filled{touch-action:manipulation}.field-remove-btn{width:30px;height:30px;top:-9px;right:-9px;font-size:19px}}
+
 /* Hakuren Wolf Legend: premium full-art finish, isolated to Shawn's Hakuren attack card. */
 .player-card.wolf-legend-full-art:not(.compact){--tier-glow:#b8eaff;background:linear-gradient(145deg,#effaff 0%,#6aa8e8 28%,#324b9d 66%,#10152d 100%);box-shadow:0 20px 46px #000b,inset 0 0 0 2px #f7fdff,inset 0 0 0 5px #93d9ff,0 0 42px #71caffaa}
 .player-card.wolf-legend-full-art:not(.compact)::before{background:repeating-linear-gradient(128deg,transparent 0 20px,#e6fbff35 21px 22px,transparent 23px 43px),radial-gradient(ellipse at 50% 32%,#b5eaff52,transparent 58%),linear-gradient(118deg,#fff8,transparent 18%,#8fe6ff18 49%,transparent 73%,#fff5);z-index:2;mix-blend-mode:screen}
