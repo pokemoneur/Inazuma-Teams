@@ -5,3 +5,25 @@
 .tree-trophy{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:2px;max-width:12%;padding:7px;background:#10223d;border:1px solid #a6c4fc;border-radius:12px;color:#f9dd89;box-shadow:0 0 22px #6089cf60;text-align:center}.tree-trophy b{font-size:26px}.tree-trophy small{font-size:9px;font-weight:800;overflow-wrap:anywhere}.tree-third{font-size:11px;color:#afbdd2;margin-top:8px}.tournament-live>.knockout-display{margin-bottom:14px}@keyframes tree-advance{from{opacity:.35;filter:brightness(1.7)}to{opacity:1;filter:brightness(1)}}
 @media(max-width:600px){.knockout-display{padding:10px}.knockout-heading>span{display:none}.knockout-scroll{margin-inline:-4px}.tree-team{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.tree-team.is-advanced.is-known{animation:none}}
+.tree-exit{display:none;border:1px solid #82a8ef66;background:#142b46;color:#dceaff;border-radius:6px;padding:8px 12px;font:700 12px var(--font,sans-serif)}
+@media(min-width:761px){
+  .tree-exit{display:block}.knockout-heading>span{margin-left:auto}
+  .large-tree .tree-team{padding:2px 4px;font-size:clamp(8px,.75vw,12px);gap:2px}
+  .large-tree .tree-team-mark{display:none}
+  .large-tree .tree-team>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+/* Give the active bracket the available viewport, including the sidebar space. */
+@media(min-width:761px){
+  body:has(.knockout-display) .sidebar{display:none}
+  body:has(.knockout-display) .main-area{margin-left:0;width:100%;min-width:0}
+  body:has(.knockout-display) .view-root{width:100%;max-width:none;padding:12px clamp(14px,2vw,36px) 20px}
+  .view-root:has(.knockout-display)>.page-head,.view-root:has(.knockout-display)>.mode-switch,.view-root:has(.knockout-display)>.tournament-setup{display:none}
+  .tournament-live:has(.knockout-display){padding:12px 16px}
+  .knockout-display{padding:clamp(10px,1.3vw,24px);margin:8px 0}
+  .knockout-scroll{overflow:visible;padding:0}
+  .knockout-board{width:100%;min-width:0;padding:4px 0 8px}
+  .tree-stage{height:clamp(280px,calc(100dvh - 310px),1100px)}
+  .tree-team{min-height:0;padding:4px 7px;font-size:clamp(9px,.95vw,16px);gap:5px}
+  .tree-team-mark{font-size:.9em}
+  .tree-trophy{max-width:10%}
+}
