@@ -87,3 +87,32 @@ for (const [slug, move] of Object.entries(openingMoves)) {
 assert.notEqual(evaluate("PLAYER_CARD_ART_FILES['captain-xavier-meteor-v2']"),
   evaluate("PLAYER_CARD_ART_FILES['world-inazumajapanffiopening-xavierfoster']"));
 console.log('Opening moves and separate Xavier artwork verified.');
+
+assert.equal(evaluate("ROSTER_MAP['mark-megaton-holo'].pos"),'DF');
+assert.equal(evaluate("signatureMove(ROSTER_MAP['mark-megaton-holo']).name"),'Megaton Head');
+const scoring = evaluate(`(()=>{
+ const oldRandom=Math.random;let seed=123456,solo=0,group=0,saves=0,groupSaves=0;
+ Math.random=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
+ state.cards.push({uid:'test-group-shot',ref:'twin-boost',type:'move'});
+ try{
+  const home=['mark','jack','nathan','axel','kevin','jude'].map(id=>ROSTER_MAP[id]);
+  const away=['mark','jack','nathan','axel','kevin','jude'].map(id=>ROSTER_MAP[id]);
+  const groupName=MOVES.find(m=>m.id==='twin-boost').name;
+  for(let i=0;i<60;i++){
+   const events=makeMatchEvents({name:'Test',moves:['test-group-shot']},home,'Test Rival',away,75,75);
+   for(const e of events.filter(e=>e.copy==='hissatsuSave')){
+    if(!e.args.a||!e.args.shot||!e.args.keeper||!e.args.saveMove)throw Error('Incomplete hissatsu save log');
+    saves++;if(e.args.shot===groupName)groupSaves++;
+   }
+   for(const e of events.filter(e=>e.goal&&e.side==='home')){
+    if(e.args.move===groupName)group++;
+    else if(e.args.move==='Fire Tornado'||e.args.move==='Dragon Crash'||e.args.move==='Illusion Ball')solo++;
+   }
+  }
+  return {solo,group,saves,groupSaves};
+ }finally{Math.random=oldRandom;state.cards=state.cards.filter(c=>c.uid!=='test-group-shot')}
+})()`);
+assert.ok(scoring.saves>0&&scoring.groupSaves>0,'Solo and group hissatsu saves must be logged');
+assert.ok(scoring.solo>0,'Individual hissatsu must score');
+assert.ok(scoring.group>0,'Group hissatsu must score');
+console.log('Individual and group scoring verified.',scoring);

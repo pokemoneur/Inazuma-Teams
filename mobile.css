@@ -1,0 +1,18 @@
+.mobile-more-button,.mobile-more-panel{display:none}
+@media(max-width:760px){
+  .sidebar{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible!important;gap:0;touch-action:manipulation}
+  .sidebar .nav-item{width:100%!important;min-width:0!important;height:56px!important;flex:none!important}
+  .sidebar .nav-item[data-view="settings"],.sidebar .nav-item[data-view="match"],.sidebar .nav-item[data-view="tournaments"],.sidebar .nav-item[data-view="leagues"],.sidebar .nav-item[data-view="teams"],.sidebar .nav-item[data-view="leaderboard"]{display:none!important}
+  .mobile-more-button{display:grid;place-content:center;justify-items:center;gap:2px;height:56px;min-width:0;border:0;border-radius:8px;background:transparent;color:#a6bbc1}
+  .mobile-more-button span{font-size:20px;line-height:23px}
+  .mobile-more-button small{font-size:10px}
+  .mobile-more-button[aria-expanded="true"]{color:#d9f572;background:#d9f57212}
+  .mobile-more-panel:not([hidden]){position:fixed;z-index:60;display:block;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 90px - env(safe-area-inset-bottom,0px));overflow:auto;padding:16px;border:1px solid #d9f57240;border-radius:14px;background:#0a1c24;box-shadow:0 10px 40px #0009}
+  .mobile-more-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .mobile-more-close{border:0;background:transparent;color:#dce9d8;font-size:26px;min-width:44px;min-height:44px}
+  .mobile-more-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mobile-more-links button{min-height:46px;padding:8px;border:1px solid #dce8df26;border-radius:8px;background:#102832;color:#e5efdf;text-align:left;font-size:14px}
+  .auth-form-gated input{font-size:16px!important;min-height:44px}
+  .auth-note{font-size:12px;line-height:1.4}
+  .auth-form-gated .field-label{font-size:13px}
+}
