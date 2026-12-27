@@ -45,3 +45,45 @@ console.log('Tournament smoke tests passed.');
 assert.equal(evaluate("PLAYERS.filter(p=>p.worldRosterVariant).every(p=>cardDef(p.id)===p&&!!signatureMove(p))"), true);
 assert.equal(evaluate("PLAYERS.filter(p=>p.worldRosterVariant).every(p=>rarityWeightedPlayer('gold',PLAYERS.filter(q=>q.id!==p.id).map(q=>q.id))===p)"), true);
 console.log('Tournament cards are available in pack draws.');
+
+const artIds = evaluate("Object.keys(PLAYER_CARD_ART_FILES).filter(id=>id.startsWith('world-inazumajapanffiopening-'))");
+assert.equal(artIds.length, 15);
+for (const id of artIds) {
+  assert.equal(evaluate("!!ROSTER_MAP[" + JSON.stringify(id) + "]"), true);
+  assert.equal(fs.existsSync(evaluate("PLAYER_CARD_ART_FILES[" + JSON.stringify(id) + "]")), true);
+}
+console.log('Inazuma Japan opening artwork verified.');
+
+const rareCards = [
+  ['captain-xavier-meteor-v2', 87, 'Meteor Blade V2'],
+  ['captain-nathan-wind-god', 86, "Wind God's Dance"],
+  ['go-xavier-meteor-v3', 95, 'Meteor Blade V3'],
+  ['go-jude-emperor-penguin-2', 93, 'Emperor Penguin No. 2'],
+  ['go-jack-the-wall', 90, 'The Wall']
+];
+for (const [id, rating, move] of rareCards) {
+  const expression = 'ROSTER_MAP[' + JSON.stringify(id) + ']';
+  assert.equal(evaluate('getRating(' + expression + ')'), rating);
+  assert.equal(evaluate('signatureMove(' + expression + ').name'), move);
+  assert.equal(evaluate(expression + '.limitedEdition'), true);
+  assert.equal(evaluate('Object.values(normalizedStats(' + expression + ')).every(Number.isFinite)'), true);
+  assert.equal(fs.existsSync(evaluate('PLAYER_CARD_ART_FILES[' + JSON.stringify(id) + ']')), true);
+}
+console.log('Five separate rare cards verified.');
+
+const openingMoves = {
+  thorstoutberg:'Super Sumo Stomp', darrenlachance:'Infinity Hands G3',
+  todironside:'Phantom Dribble', nathanswift:'Flurry Dash',
+  judesharp:'Illusion Ball', jordangreenway:'Astro Break',
+  scottbanyan:'Whirlwind Force (Senpuujin)', hurleykane:'Tsunami Boost',
+  jackwallside:'The Wall', austinhobbes:'Tiger Drive',
+  axelblaze:'Bakinetsu Storm', markevans:'Fist of Justice G3',
+  xavierfoster:'Meteor Blade'
+};
+for (const [slug, move] of Object.entries(openingMoves)) {
+  const id = 'world-inazumajapanffiopening-' + slug;
+  assert.equal(evaluate('signatureMove(ROSTER_MAP[' + JSON.stringify(id) + ']).name'), move);
+}
+assert.notEqual(evaluate("PLAYER_CARD_ART_FILES['captain-xavier-meteor-v2']"),
+  evaluate("PLAYER_CARD_ART_FILES['world-inazumajapanffiopening-xavierfoster']"));
+console.log('Opening moves and separate Xavier artwork verified.');
