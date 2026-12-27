@@ -63,3 +63,42 @@
  .collection-card-library .other-card .pending-badge,
  .collection-card-library .other-card .other-type{font-size:7px;overflow-wrap:anywhere}
 }
+
+/* Collection preview typography. Full card dialogs retain their own styles. */
+.collection-card-library>.player-card:not(.compact) .card-copy{
+ min-width:0;align-content:center;justify-items:center;gap:3px;
+ padding:4px 3px 2px;text-align:center
+}
+.collection-card-library>.player-card:not(.compact) .card-copy>b{
+ display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+ overflow:hidden;white-space:normal;overflow-wrap:normal;
+ font-size:clamp(11px,1vw,16px);font-weight:800;line-height:1.12;letter-spacing:.01em
+}
+.collection-card-library>.player-card:not(.compact) .card-copy>span{
+ max-width:100%;font-size:clamp(7px,.55vw,10px);line-height:1.25;
+ letter-spacing:.025em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+.collection-card-library .card-rating b{font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.collection-card-library .card-stat-cell span{letter-spacing:.025em}
+.collection-card-library>.other-card>b{
+ display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+ overflow:hidden;font-size:clamp(10px,1vw,16px);line-height:1.15;text-align:center
+}
+@media(max-width:760px){
+ .collection-card-library>.player-card:not(.compact) .card-copy{padding:2px 0 0;gap:1px}
+ .collection-card-library>.player-card:not(.compact) .card-copy>b{
+  font-size:clamp(8px,2.25vw,12px);line-height:1.1;letter-spacing:0;
+  overflow-wrap:normal;text-shadow:0 1px 3px #0008
+ }
+ .collection-card-library .player-card.premium-art-card .card-copy{
+  background:#071426df;border:0;border-radius:3px;backdrop-filter:none
+ }
+ .collection-card-library .player-card:not(.compact) .card-rating b{
+  font-size:clamp(12px,3.8vw,22px);line-height:1
+ }
+ .collection-card-library .player-card:not(.compact) .card-pos-box b,
+ .collection-card-library .collection-nature{
+  font-size:clamp(7px,1.8vw,10px);line-height:1.1
+ }
+ .collection-card-library>.other-card>b{font-size:clamp(8px,2.25vw,12px);line-height:1.1}
+}
