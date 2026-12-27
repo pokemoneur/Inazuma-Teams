@@ -25,6 +25,12 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
   await evaluate("document.querySelector('#mobile-more-panel [data-view=tournaments]').click()");
   assert.equal(await evaluate("document.querySelector('#mobile-more-panel').hidden"),true);
   assert.equal(await evaluate("currentView"),'tournaments');
+  // Legacy saves may contain unknown staff and obsolete formation names.
+  await evaluate("window.testSavedState=JSON.stringify(state);state.teams[0].formation='obsolete';state.cards=[{uid:'legacy-staff',ref:'missing-staff',type:'staff'},{uid:'legacy-player',ref:'mark',type:'player'}];migrateState();go('squad')");
+  assert.ok(await evaluate("!!document.querySelector('.pitch-slots')"));
+  await evaluate("go('collection')");
+  assert.ok(await evaluate("document.querySelectorAll('#collection-card-track>article').length===2"));
+  await evaluate("state=JSON.parse(window.testSavedState);delete window.testSavedState;go('home')");
   for(const width of [320,390,600]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:2,mobile:true});
    for(const view of ['home','squad','collection','shop','tournaments','match']){
