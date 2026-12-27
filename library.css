@@ -139,3 +139,46 @@
  .collection-card-library>.player-card:not(.compact) .card-copy{padding:3px 1px;border-radius:3px}
  .collection-card-library>.player-card:not(.compact) .card-crest{display:none}
 }
+
+/* Hissatsu power is centered in a single diamond, with its label below. */
+.move-card:not(.compact) .move-card-head{
+ display:grid;place-items:center;position:relative;inset:auto;width:100%;padding:0
+}
+.move-card:not(.compact) .move-power{
+ display:grid;justify-items:center;align-content:center;gap:4px;width:100%;text-align:center
+}
+.move-card:not(.compact) .move-power b{
+ position:relative;display:grid;place-items:center;isolation:isolate;
+ width:64px;max-width:90%;aspect-ratio:1;line-height:1;
+ font-size:24px;color:#f5f8e9;letter-spacing:-.03em
+}
+.move-card:not(.compact) .move-power b::before,
+.move-card:not(.compact) .move-power b::after{
+ content:"";position:absolute;inset:0;z-index:-1;
+ clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)
+}
+.move-card:not(.compact) .move-power b::before{background:#d7f870}
+.move-card:not(.compact) .move-power b::after{inset:3px;background:#19353c}
+.move-card:not(.compact) .move-power span{
+ display:block;max-width:100%;font-size:9px;line-height:1.15;
+ letter-spacing:.06em;color:#c2d4d0;white-space:normal
+}
+.move-card:not(.compact) .move-card-art.art-unavailable>span{display:none}
+.move-card-art small{display:none}
+.collection-card-library>.move-card:not(.compact){container-type:inline-size}
+.collection-card-library>.move-card:not(.compact) .move-power b{
+ width:clamp(28px,45cqw,64px);font-size:clamp(12px,20cqw,24px)
+}
+.collection-card-library>.move-card:not(.compact) .move-power span{
+ font-size:clamp(7px,8cqw,10px);letter-spacing:.025em
+}
+@media(max-width:760px){
+ .collection-card-library>.move-card:not(.compact){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px 3px}
+ .collection-card-library>.move-card:not(.compact) .move-card-head{margin:0}
+ .collection-card-library>.move-card:not(.compact) .move-power{gap:2px}
+ .collection-card-library>.move-card:not(.compact) .other-type,
+ .collection-card-library>.move-card:not(.compact)>b,
+ .collection-card-library>.move-card:not(.compact)>span:not(.collection-quantity){
+  max-width:100%;overflow-wrap:anywhere;letter-spacing:0;line-height:1.15
+ }
+}
