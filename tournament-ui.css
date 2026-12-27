@@ -1,0 +1,24 @@
+.tournament-page-head { margin-bottom:22px; }
+.tournament-setup { padding:clamp(18px,3vw,36px); border:1px solid #31505a; border-radius:18px; }
+.tournament-setup-heading,.tournament-setup .tournament-team-head,.tournament-setup .tournament-create-row { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.tournament-setup-heading { margin-bottom:24px; }
+.tournament-setup-heading p,.tournament-setup .tournament-team-head p { color:#a0b5bb; margin:5px 0 0; }
+.tournament-format-badge { border:1px solid #567681; border-radius:30px; padding:6px 12px; color:#c6e0e5; font-size:12px; white-space:nowrap; }
+.tournament-setup .tournament-fields { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.tournament-setup .field-label { display:flex; flex-direction:column; gap:8px; min-width:0; }
+.tournament-setup .select-control { width:100%; min-width:0; }
+.tournament-setup .difficulty-note { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; margin:20px 0 26px; padding:14px 16px; background:#17343b; border:1px solid #36545d; border-radius:12px; }
+.tournament-setup .difficulty-note b { color:#d5f571; }
+.tournament-setup .difficulty-note small { flex-basis:100%; color:#a6b9be; }
+.tournament-setup .tournament-team-head { margin:0 0 14px; }
+.tournament-setup .tournament-team-head h3 { margin:0; }
+.tournament-setup .tournament-team-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; max-height:440px; overflow:auto; padding:3px 5px 3px 3px; }
+.tournament-setup .tournament-team-option { display:flex; align-items:flex-start; gap:10px; min-width:0; padding:13px; background:#12272e; border:1px solid #304953; border-radius:12px; cursor:pointer; }
+.tournament-setup .tournament-team-option:has(input:checked) { background:#203c36; border-color:#a9cc59; }
+.tournament-setup .tournament-team-option input { accent-color:#c5ed42; margin:3px 0 0; flex-shrink:0; }
+.tournament-setup .tournament-team-option span { display:grid; gap:4px; min-width:0; }
+.tournament-setup .tournament-team-option small { color:#a4b8be; font-size:12px; line-height:1.35; }
+.tournament-setup .rival-techniques { overflow-wrap:anywhere; }
+.tournament-setup .tournament-create-row { margin-top:22px; padding-top:18px; border-top:1px solid #304953; flex-wrap:wrap; }
+@media(max-width:850px){.tournament-setup .tournament-fields,.tournament-setup .tournament-team-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:500px){.tournament-setup .tournament-fields,.tournament-setup .tournament-team-grid{grid-template-columns:1fr}.tournament-setup-heading,.tournament-setup .tournament-team-head{align-items:flex-start;flex-wrap:wrap}.tournament-setup .tournament-team-grid{max-height:360px}.tournament-setup .tournament-create-row .primary-btn{width:100%}}
