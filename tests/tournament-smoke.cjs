@@ -160,3 +160,25 @@ assert.equal(evaluate(`(()=>{
  }finally{state.recentPlayerPulls=previous}
 })()`),true);
 console.log('Pack guarantees and progressive special-card rarity verified.');
+
+assert.equal(evaluate("planOpponentHalftimeSubstitutions(Array.from({length:11},(_,i)=>({id:'s'+i,name:'Starter '+i,pos:'DF',showRating:70,total:650})),[],()=>0).length"),0);
+assert.equal(evaluate(`(()=>{
+ const starters=['GK','DF','DF','DF','DF','MF','MF','MF','FW','FW','FW'].map((pos,i)=>({id:'starter-'+i,name:'Starter '+i,pos,showRating:65,total:650}));
+ const bench=['GK','DF','MF','FW'].map((pos,i)=>({id:'reserve-'+i,name:'Reserve '+i,pos,showRating:85,total:650}));
+ const plan=planOpponentHalftimeSubstitutions(starters,bench,()=>0);
+ return plan.length===3&&new Set(plan.map(p=>p.slot)).size===3&&new Set(plan.map(p=>p.incoming.id)).size===3&&plan.every(p=>pitchPositionBand(p.outgoing)===pitchPositionBand(p.incoming));
+})()`),true);
+assert.equal(evaluate(`(()=>{
+ const old=Math.random;Math.random=()=>0;
+ try{
+  const rival='Inazuma Japan (FFI Opening)',xi=opponentStartingXI(rival),events=makeMatchEvents({name:'Test',moves:[]},xi,rival,xi,75,75);
+  const subs=events.filter(e=>e.type==='substitution');
+  return subs.length>0&&subs.length<=3&&subs.every(e=>e.at===60000&&e.side==='away'&&e.substitution&&e.args.a!==e.args.b)&&events.findIndex(e=>e.type==='halftime')<events.findIndex(e=>e.type==='substitution');
+ }finally{Math.random=old}
+})()`),true);
+console.log('Position-aware opposing halftime substitutions verified.');
+
+assert.equal(evaluate("matchesCardSearch({ref:'axel',type:'player'},'Axel FW')"),true);
+assert.equal(evaluate("matchesCardSearch({ref:'axel',type:'player'},'Fire Tornado')"),true);
+assert.equal(evaluate("matchesCardSearch({ref:'axel',type:'player'},'Darren')"),false);
+console.log('Collection and squad search matching verified.');

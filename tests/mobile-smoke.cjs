@@ -35,6 +35,17 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
     assert.ok(result.root,view+' is empty');
    }
   }
+  await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+  await evaluate("state.cards=PLAYERS.slice(0,160).map((p,i)=>({uid:'library-test-'+i,ref:p.id,type:'player',rating:getRating(p)}));go('collection')");
+  assert.equal(await evaluate("getComputedStyle(document.querySelector('.collection-card-library')).gridTemplateColumns.split(' ').length"),7);
+  assert.equal(await evaluate("document.querySelectorAll('#collection-card-track>article').length"),70);
+  await evaluate("appendCollectionCards();appendCollectionCards()");
+  assert.equal(await evaluate("document.querySelectorAll('#collection-card-track>article').length"),160);
+  await evaluate("(()=>{const e=document.querySelector('#collection-search');e.value='Axel Blaze';e.dispatchEvent(new Event('input',{bubbles:true}))})()");
+  assert.ok(await evaluate("document.querySelectorAll('#collection-card-track>article').length>0 && document.querySelectorAll('#collection-card-track>article').length<160"));
+  await evaluate("go('squad')");
+  await evaluate("(()=>{const e=document.querySelector('#squad-search');e.value='Axel Blaze';e.dispatchEvent(new Event('input',{bubbles:true}))})()");
+  assert.ok(await evaluate("document.querySelectorAll('#bench-card-track .bench-card').length>0"));
   assert.deepEqual(errors,[]);
   console.log('Mobile sign-in initialization and six screens passed at 320, 390 and 600 pixels.');
  }finally{

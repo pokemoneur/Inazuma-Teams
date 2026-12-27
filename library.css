@@ -1,0 +1,12 @@
+.library-search{display:grid;gap:6px;max-width:520px;margin:16px 0;color:#a8bdb9;font-size:13px;font-weight:700}
+.library-search input{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:10px 13px;border:1px solid #dce8df35;border-radius:8px;background:#0b1c25;color:#eff8ed;font:400 16px var(--font, sans-serif)}
+.library-search input:focus{outline:2px solid #c8f34a;outline-offset:2px}
+.collection-card-library{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:start;gap:clamp(8px,1vw,16px);width:100%;min-width:0;padding:8px 0 16px}
+.collection-card-library>.player-card:not(.compact){width:100%;height:auto;min-width:0;min-height:0;max-height:none;aspect-ratio:0.69}
+.collection-card-library>.staff-card,.collection-card-library>.move-card,.collection-card-library>.other-card{width:100%;min-width:0}
+.collection-card-library>.empty-state{grid-column:1/-1}
+.collection-more{display:flex;justify-content:center;padding:12px}
+.collection-more[hidden]{display:none}
+@media(min-width:761px) and (max-width:1100px){.collection-card-library{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:760px){.collection-card-library{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.collection-card-library{grid-template-columns:repeat(2,minmax(0,1fr))}}
