@@ -31,6 +31,12 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
   await evaluate("go('collection')");
   assert.ok(await evaluate("document.querySelectorAll('#collection-card-track>article').length===2"));
   await evaluate("state=JSON.parse(window.testSavedState);delete window.testSavedState;go('home')");
+  // Render a real mixed collection and an equipped hissatsu in the squad builder.
+  await evaluate("window.mixedSavedState=JSON.stringify(state);state.cards=[{uid:'mixed-p',ref:PLAYERS[0].id,type:'player'},{uid:'mixed-s',ref:STAFF[0].id,type:'staff'},{uid:'mixed-m',ref:MOVES.find(isGroupMove).id,type:'move'}];state.teams[0].moves=['mixed-m',null,null];state.teams[0].staff=['mixed-s',null];go('squad')");
+  assert.ok(await evaluate("!!document.querySelector('.kit-slot .move-card') && !!document.querySelector('.kit-slot .staff-card')"));
+  await evaluate("go('collection')");
+  assert.ok(await evaluate("['.player-card','.staff-card','.move-card'].every(s=>!!document.querySelector('#collection-card-track '+s))"));
+  await evaluate("state=JSON.parse(window.mixedSavedState);delete window.mixedSavedState;go('home')");
   for(const width of [320,390,600]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:2,mobile:true});
    for(const view of ['home','squad','collection','shop','tournaments','match']){

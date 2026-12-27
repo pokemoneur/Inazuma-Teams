@@ -32,6 +32,8 @@ assert.equal(evaluate("Object.keys(WORLD_TEAM_IDS).length"), 8);
 assert.equal(evaluate("Object.keys(WORLD_TEAM_IDS).every(n=>opponentStartingXI(n).length===11&&opponentStartingXI(n).filter(p=>p.pos==='GK').length===1)"), true);
 assert.equal(evaluate("SOLO_RIVALS.every(n=>Object.keys(TOURNAMENT_DIFFICULTY_BONUS).every(d=>{const m=rivalMoves(n,d);return m.length===3&&new Set(m.map(x=>x.id)).size===3&&m.every(isGroupMove)}))"), true);
 assert.equal(evaluate("DEFAULT_TEAM().moves.length"), 3);
+assert.equal(evaluate("PLAYERS.every(p=>!!cardMarkup({uid:'test-player',ref:p.id,type:'player'}))&&STAFF.every(p=>!!cardMarkup({uid:'test-staff',ref:p.id,type:'staff'}))&&MOVES.every(p=>!!cardMarkup({uid:'test-move',ref:p.id,type:'move'}))"),true,'Every card type must render');
+assert.equal(evaluate("(()=>{const saved=state.cards;try{state.cards=[{uid:'p',ref:PLAYERS[0].id,type:'player'},{uid:'s',ref:STAFF[0].id,type:'staff'},{uid:'m',ref:MOVES.find(isGroupMove).id,type:'move'}];renderCollection();return true}finally{state.cards=saved}})()"),true,'Mixed collection must render');
 assert.equal(evaluate("SOLO_RIVALS.every(n=>singlePlayerLineup(n).length===11&&singlePlayerLineup(n).filter(p=>p.assignedPos==='GK').length===1)"),true);
 assert.equal(evaluate("singlePlayerFormation('Inazuma Japan (FFI Opening)')"),'4-4-2');
 assert.equal(evaluate("Object.keys(WORLD_TEAM_IDS).every(n=>{const xi=opponentStartingXI(n),f=previewFormation(xi),slots=previewFormationSlots(xi,f);return slots.filter(Boolean).length===11&&new Set(slots.filter(Boolean).map(p=>p.id)).size===11&&slots[slots.length-1]?.pos==='GK'})"),true);
