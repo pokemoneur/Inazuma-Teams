@@ -1,0 +1,40 @@
+.match-rosters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.match-rosters>section{min-width:0}
+.preview-pitch{
+ position:relative;isolation:isolate;overflow:hidden;border:1px solid #78af8e70;
+ border-radius:12px;padding:12px 6px;background:repeating-linear-gradient(180deg,#205b42 0%,#205b42 12.5%,#24664b 12.5%,#24664b 25%)
+}
+.preview-pitch-lines{position:absolute;inset:8px;z-index:-1;border:1px solid #d4efcf75;border-radius:4px;pointer-events:none}
+.preview-pitch-lines:before{content:"";position:absolute;top:50%;left:0;right:0;border-top:1px solid #d4efcf75}
+.preview-pitch-lines i{position:absolute;top:50%;left:50%;width:24%;aspect-ratio:1;border:1px solid #d4efcf75;border-radius:50%;transform:translate(-50%,-50%)}
+.preview-pitch-lines:after{content:"";position:absolute;bottom:0;left:25%;width:50%;height:13%;border:1px solid #d4efcf75;border-bottom:0}
+.preview-pitch-players{display:grid;gap:12px}
+.preview-pitch-row{display:flex;justify-content:center;align-items:center;gap:4px;min-width:0}
+.preview-player{
+ box-sizing:border-box;position:relative;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+ flex:0 1 18%;width:18%;max-width:84px;min-width:0;overflow:hidden;
+ border:1px solid #b2d8ca85;border-radius:6px;background:linear-gradient(155deg,#23434e,#101f2a);
+ box-shadow:0 2px 6px #081c2580;color:#f5f8ee
+}
+.preview-player-top{display:flex;align-items:baseline;justify-content:space-between;gap:1px;padding:3px 3px 0}
+.preview-player-top b{font:900 clamp(11px,2.4vw,18px)/1 var(--display)}
+.preview-player-top span{font-size:clamp(7px,1.4vw,10px);font-weight:800;color:#d4f38b}
+.preview-player-image{aspect-ratio:1;min-height:0;overflow:hidden;background:radial-gradient(ellipse at center,#527570,#1b333c)}
+.preview-player-image img{display:block;width:100%;height:100%;object-fit:contain}
+.preview-player-name{padding:3px 2px;background:#102333;text-align:center;font-size:clamp(8px,1.1vw,12px);font-weight:750;line-height:1.12;overflow-wrap:anywhere}
+.preview-player.empty{opacity:.7;text-align:center}
+.preview-player.empty b{font-size:20px;padding:12px}
+.preview-shape{margin:5px 0;color:#b9c9c4;font-size:10px;text-align:center;font-weight:700}
+.preview-bench{margin-top:8px;color:#c6d6d3;font-size:12px}
+.preview-bench summary{cursor:pointer}
+.preview-bench>div{display:flex;gap:5px;overflow-x:auto;padding:8px 0}
+.preview-bench .preview-player{flex:0 0 65px;width:65px}
+@media(max-width:720px){
+ .match-rosters{grid-template-columns:minmax(0,1fr)}
+ .preview-pitch{padding:10px 4px}
+ .preview-pitch-players{gap:9px}
+ .preview-pitch-row{gap:3px}
+ .preview-player{max-width:70px}
+}
+
+.match-rosters .rival-roster-grid{display:block;max-height:none;overflow:visible}
