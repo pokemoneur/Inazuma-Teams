@@ -50,6 +50,7 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
   assert.equal(await evaluate("document.querySelectorAll('#collection-card-track>article').length"),161);
   assert.equal(await evaluate("document.querySelector('.collection-quantity')?.textContent"),'×2');
   assert.ok(await evaluate("(()=>{const c=document.querySelector('.collection-card .card-head');return c.querySelector('.card-pos-box').getBoundingClientRect().top>=c.querySelector('.card-rating').getBoundingClientRect().bottom && getComputedStyle(c.querySelector('.collection-nature')).display!=='none'})()"));
+  assert.ok(await evaluate("(()=>{const c=document.querySelector('.collection-card.player-card');const p=c.querySelector('.card-pos-box').getBoundingClientRect(),a=c.querySelector('.player-art-wrap').getBoundingClientRect(),n=c.querySelector('.card-copy b');return p.bottom<=a.top+1 && getComputedStyle(n).color==='rgb(245, 248, 255)' && getComputedStyle(c.querySelector('.card-pos-box>span')).display!=='none'})()"));
   await evaluate("go('squad')");
   await evaluate("(()=>{const e=document.querySelector('#squad-search');e.value='Axel Blaze';e.dispatchEvent(new Event('input',{bubbles:true}))})()");
   assert.ok(await evaluate("document.querySelectorAll('#bench-card-track .bench-card').length>0"));
