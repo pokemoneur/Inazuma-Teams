@@ -116,3 +116,47 @@ assert.ok(scoring.saves>0&&scoring.groupSaves>0,'Solo and group hissatsu saves m
 assert.ok(scoring.solo>0,'Individual hissatsu must score');
 assert.ok(scoring.group>0,'Group hissatsu must score');
 console.log('Individual and group scoring verified.',scoring);
+
+(async()=>{
+ const memory=new Map();
+ context.localStorage.getItem=k=>memory.get(k)??null;
+ context.localStorage.setItem=(k,v)=>memory.set(k,String(v));
+ context.localStorage.removeItem=k=>memory.delete(k);
+ await evaluate(`(async()=>{await loadAccountSave({id:'daily-test',email:'daily@example.invalid'});})()`);
+ assert.equal(evaluate('state.lastDaily===dateKey()'),true);
+ assert.equal(evaluate('state.streakDay'),1);
+ const first=evaluate('state.coins');
+ assert.equal(JSON.parse(memory.get('inazumaUltimateSave:daily-test')).coins,first);
+ await evaluate(`(async()=>{activeUser=null;dailyRewardsAccountReady=false;await loadAccountSave({id:'daily-test',email:'daily@example.invalid'});})()`);
+ assert.equal(evaluate('state.coins'),first,'Same-day login must not duplicate reward');
+ await evaluate(`(async()=>{
+  const saved=JSON.parse(localStorage.getItem(activeSaveKey)),yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
+  saved.lastDaily=dateKey(yesterday);saved.streakDay=5;localStorage.setItem(activeSaveKey,JSON.stringify(saved));
+  activeUser=null;dailyRewardsAccountReady=false;await loadAccountSave({id:'daily-test',email:'daily@example.invalid'});
+ })()`);
+ assert.equal(evaluate('state.streakDay'),6);
+ assert.equal(evaluate("state.ownedPacks.filter(p=>p.source==='daily'&&p.type==='bronze').length"),1);
+ assert.equal(evaluate('claimDaily({persist:false})'),false);
+ console.log('Daily rewards verified for first login, repeat login and next-day pack.');
+})().catch(error=>{console.error(error);process.exitCode=1});
+
+assert.equal(evaluate("USER_HOLO_CARDS.every(c=>ROSTER_MAP[c.id].limitedEdition)"),true);
+for(const tier of ['bronze','silver','gold']){
+ const weights=evaluate(`[60,70,80,90,95,100].map(r=>playerDrawWeight({id:'test-'+r,total:650,showRating:r},${JSON.stringify(tier)}))`);
+ assert.ok(weights.every((w,i)=>i===0||w<weights[i-1]),'Higher OVR must be rarer');
+ assert.equal(evaluate(`playerDrawWeight({id:'test-special',total:650,showRating:90,special:'Shining Ruby'},${JSON.stringify(tier)}) / playerDrawWeight({id:'test-normal',total:650,showRating:90},${JSON.stringify(tier)})`),0.04);
+}
+assert.equal(evaluate(`(()=>{
+ const previous=state.recentPlayerPulls;
+ try{
+  for(const tier of ['bronze','silver','gold'])for(let i=0;i<30;i++){
+   const cards=generatePackCards(tier).filter(c=>c.type==='player'),ratings=cards.map(c=>c.rating);
+   if(new Set(cards.map(c=>c.ref)).size!==3)return false;
+   if(tier==='gold'&&ratings.filter(r=>r>=80).length<2)return false;
+   if(tier==='silver'&&!ratings.some(r=>r>=70&&r<=79))return false;
+   if(tier==='bronze'&&!ratings.some(r=>r>=40&&r<=69))return false;
+  }
+  return true;
+ }finally{state.recentPlayerPulls=previous}
+})()`),true);
+console.log('Pack guarantees and progressive special-card rarity verified.');
