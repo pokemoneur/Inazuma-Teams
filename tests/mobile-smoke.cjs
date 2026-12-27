@@ -33,6 +33,7 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
     assert.equal(result.width,width);
     assert.ok(result.scrollWidth<=width+1,view+' overflows at '+width+': '+result.scrollWidth);
     assert.ok(result.root,view+' is empty');
+    if(view==='collection')assert.equal(await evaluate("getComputedStyle(document.querySelector('.collection-card-library')).gridTemplateColumns.split(' ').length"),5);
    }
   }
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
@@ -43,6 +44,12 @@ const sleep=n=>new Promise(r=>setTimeout(r,n));
   assert.equal(await evaluate("document.querySelectorAll('#collection-card-track>article').length"),160);
   await evaluate("(()=>{const e=document.querySelector('#collection-search');e.value='Axel Blaze';e.dispatchEvent(new Event('input',{bubbles:true}))})()");
   assert.ok(await evaluate("document.querySelectorAll('#collection-card-track>article').length>0 && document.querySelectorAll('#collection-card-track>article').length<160"));
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:2,mobile:true});
+  await evaluate("collectionSearch='';filter='all';state.cards=[...state.cards,{...state.cards[0],uid:'duplicate-test'},{...state.cards[0],uid:'variant-test',rating:99}];go('collection')");
+  await evaluate("appendCollectionCards();appendCollectionCards()");
+  assert.equal(await evaluate("document.querySelectorAll('#collection-card-track>article').length"),161);
+  assert.equal(await evaluate("document.querySelector('.collection-quantity')?.textContent"),'×2');
+  assert.ok(await evaluate("(()=>{const c=document.querySelector('.collection-card .card-head');return c.querySelector('.card-pos-box').getBoundingClientRect().top>=c.querySelector('.card-rating').getBoundingClientRect().bottom && getComputedStyle(c.querySelector('.collection-nature')).display!=='none'})()"));
   await evaluate("go('squad')");
   await evaluate("(()=>{const e=document.querySelector('#squad-search');e.value='Axel Blaze';e.dispatchEvent(new Event('input',{bubbles:true}))})()");
   assert.ok(await evaluate("document.querySelectorAll('#bench-card-track .bench-card').length>0"));

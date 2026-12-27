@@ -10,3 +10,56 @@
 @media(min-width:761px) and (max-width:1100px){.collection-card-library{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:760px){.collection-card-library{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){.collection-card-library{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Collection cards keep the rating, position and element together on every screen. */
+.collection-nature{display:none}
+.collection-card-library .player-card:not(.compact) .card-head{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:start;gap:3px 4px}
+.collection-card-library .player-card:not(.compact) .card-rating{grid-column:1;grid-row:1;justify-self:start}
+.collection-card-library .player-card:not(.compact) .card-pos-box{grid-column:1;grid-row:2;justify-self:start;display:flex;align-items:center;gap:3px;margin:0;text-align:left;flex-wrap:wrap}
+.collection-card-library .player-card:not(.compact) .card-crest{grid-column:2;grid-row:1;justify-self:end}
+.collection-card-library .collection-nature{display:inline;font-size:clamp(8px,.75vw,11px);font-weight:700;line-height:1.1}
+.collection-card-library .collection-quantity{position:absolute;top:8px;right:8px;z-index:8;display:grid;place-items:center;min-width:27px;padding:3px 6px;border:1px solid #d5ef88;border-radius:20px;background:#10252e;color:#e5ff9b;font-size:12px;font-weight:800;pointer-events:none}
+.collection-card-library .player-card .collection-quantity{top:36px}
+@media(max-width:480px){.collection-card-library .collection-nature{font-size:9px}.collection-card-library .player-card:not(.compact) .card-pos-box{gap:2px}}
+
+/* Five columns on phones, with a compact preview that opens the full card. */
+@media(max-width:760px){
+ .collection-card-library{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+ .collection-card-library>.player-card:not(.compact){
+  display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:2px;
+  width:100%;height:auto;min-width:0;min-height:0;max-height:none;
+  aspect-ratio:.63;padding:5px 3px 4px;overflow:hidden
+ }
+ .collection-card-library .player-card:not(.compact) .card-head{
+  grid-row:1;display:block;width:100%;padding:0;min-height:0;z-index:4
+ }
+ .collection-card-library .player-card:not(.compact) .card-rating{
+  min-width:0;padding:0;display:flex;align-items:baseline;gap:2px;line-height:1
+ }
+ .collection-card-library .player-card:not(.compact) .card-rating b{font-size:clamp(12px,3.8vw,22px)}
+ .collection-card-library .player-card:not(.compact) .card-rating span{font-size:6px;margin:0}
+ .collection-card-library .player-card:not(.compact) .card-pos-box{
+  display:flex;flex-wrap:wrap;gap:2px;margin:2px 0 0;line-height:1
+ }
+ .collection-card-library .player-card:not(.compact) .card-pos-box b,
+ .collection-card-library .collection-nature{font-size:clamp(6px,1.8vw,10px)}
+ .collection-card-library .card-pos-box>span,.collection-card-library .card-crest,
+ .collection-card-library .card-stats-grid,.collection-card-library .card-stat-pending,
+ .collection-card-library .card-bottom,.collection-card-library .card-copy>span{display:none!important}
+ .collection-card-library .player-card:not(.compact) .player-art-wrap{
+  grid-row:2;position:relative;inset:auto;width:100%;height:100%;min-height:0;min-width:0;overflow:hidden
+ }
+ .collection-card-library .player-art{width:100%;height:100%;object-fit:contain}
+ .collection-card-library .player-card:not(.compact) .card-copy{
+  grid-row:3;position:relative;inset:auto;width:100%;height:auto;min-height:0;
+  padding:0;margin:0;text-align:center;line-height:1.05;z-index:4
+ }
+ .collection-card-library .card-copy>b{font-size:clamp(7px,2vw,12px);overflow-wrap:anywhere}
+ .collection-card-library .player-card .collection-quantity,
+ .collection-card-library .collection-quantity{top:3px;right:3px;min-width:0;padding:2px 3px;font-size:8px}
+ .collection-card-library>.other-card{min-height:0;min-width:0;padding:5px 3px;overflow:hidden;font-size:8px}
+ .collection-card-library .other-card .other-art,
+ .collection-card-library .other-card .move-card-art{min-height:0}
+ .collection-card-library .other-card .pending-badge,
+ .collection-card-library .other-card .other-type{font-size:7px;overflow-wrap:anywhere}
+}
