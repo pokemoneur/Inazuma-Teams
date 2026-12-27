@@ -41,3 +41,7 @@ assert.match(elements['view-root'].innerHTML, /Fire Dragon/);
 evaluate("makeMatchEvents(DEFAULT_TEAM(),opponentStartingXI('Raimon (Season 1 Finale)'),'Fire Dragon',opponentStartingXI('Fire Dragon'),64,96)");
 evaluate("tournamentFixture({teams:['Desert Lion','Fire Dragon']},{userTeamName:'Club',difficulty:'legendary'})");
 console.log('Tournament smoke tests passed.');
+
+assert.equal(evaluate("PLAYERS.filter(p=>p.worldRosterVariant).every(p=>cardDef(p.id)===p&&!!signatureMove(p))"), true);
+assert.equal(evaluate("PLAYERS.filter(p=>p.worldRosterVariant).every(p=>rarityWeightedPlayer('gold',PLAYERS.filter(q=>q.id!==p.id).map(q=>q.id))===p)"), true);
+console.log('Tournament cards are available in pack draws.');
